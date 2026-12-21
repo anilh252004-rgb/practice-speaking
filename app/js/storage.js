@@ -12,6 +12,7 @@
     SHOW_VI: 'ps_show_vi',
     THEME: 'ps_theme',
     SPEED: 'ps_video_speed',
+    CUSTOM: 'ps_custom_words',
   };
 
   // Mốc lặp lại theo hộp Leitner (box 0..5 -> 0, 1, 3, 7, 14, 30 ngày)
@@ -201,7 +202,8 @@
     const unsureIds = [];
 
     lessons.forEach((lesson) => {
-      (lesson.lex || []).forEach((_, idx) => {
+      (lesson.lex || []).forEach((lx, idx) => {
+        if (lx && lx.deleted) return; // từ tự thêm đã xóa
         totalCards++;
         const id = makeCardId(lesson.code, idx);
         const st = cardsMap[id];
@@ -246,6 +248,7 @@
 
     lessons.forEach((lesson) => {
       (lesson.lex || []).forEach((lexItem, idx) => {
+        if (lexItem && lexItem.deleted) return; // từ tự thêm đã xóa
         const id = makeCardId(lesson.code, idx);
         allItems.push({
           id,
@@ -314,6 +317,49 @@
     return added;
   }
 
+  // ---------- Từ tự thêm (bôi đen trong bài) ----------
+  // Lưu thành "bài ảo" mã MY; thẻ có id MY::<chỉ số>. Xóa = đánh dấu deleted để
+  // không làm lệch chỉ số (lịch ôn của các thẻ khác giữ nguyên).
+  function getCustomWords() {
+    const arr = readJSON(KEYS.CUSTOM, []);
+    return Array.isArray(arr) ? arr : [];
+  }
+
+  function findCustomWord(phrase) {
+    const key = String(phrase || '').trim().toLowerCase();
+    return getCustomWords().findIndex((w) => !w.deleted && w.phrase.toLowerCase() === key);
+  }
+
+  function addCustomWord(word) {
+    const arr = getCustomWords();
+    arr.push(Object.assign({ tone: 'Từ tự thêm', added: todayStr() }, word));
+    writeJSON(KEYS.CUSTOM, arr);
+    const id = makeCardId('MY', arr.length - 1);
+    // Thẻ mới: đến hạn ôn ngay hôm nay + tự vào Bộ thẻ của tôi
+    const map = getCardsMap();
+    map[id] = { box: 0, due: todayStr(), unsure: false, okStreak: 0, reviews: 1, lastReviewed: null };
+    writeJSON(KEYS.CARDS, map);
+    if (!isInMyDeck(id)) toggleMyDeck(id);
+    return id;
+  }
+
+  function deleteCustomWord(idx) {
+    const arr = getCustomWords();
+    if (!arr[idx]) return;
+    arr[idx].deleted = true;
+    writeJSON(KEYS.CUSTOM, arr);
+    const id = makeCardId('MY', idx);
+    if (isInMyDeck(id)) toggleMyDeck(id);
+    const map = getCardsMap();
+    delete map[id];
+    writeJSON(KEYS.CARDS, map);
+  }
+
+  // Bài ảo chứa từ tự thêm, để dùng chung cơ chế ôn tập
+  function getCustomLesson() {
+    return { code: 'MY', group: 'M', groupName: 'Từ của tôi', title: 'Từ tự thêm', lex: getCustomWords() };
+  }
+
   // ---------- Cài đặt giao diện ----------
   function getShowVi() {
     const val = localStorage.getItem(KEYS.SHOW_VI);
@@ -372,6 +418,11 @@
     getMyDeck,
     isInMyDeck,
     toggleMyDeck,
+    getCustomWords,
+    findCustomWord,
+    addCustomWord,
+    deleteCustomWord,
+    getCustomLesson,
     getShowVi,
     setShowVi,
     getTheme,

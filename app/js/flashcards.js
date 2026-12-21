@@ -90,7 +90,7 @@
               <span style="color:var(--text-3); font-weight:500;">(còn ${remaining} lượt trong phiên)</span>
             </div>
             <div style="display:flex; gap:8px; align-items:center;">
-              ${showLessonTag ? `<a href="#/lesson/${cur.code}/cards" class="code-badge code-${cur.group}">${escapeHtml(cur.code)}</a>` : ''}
+              ${showLessonTag ? (cur.code === 'MY' ? `<a href="#/mywords" class="code-badge code-M">📒 Từ của tôi</a>` : `<a href="#/lesson/${cur.code}/cards" class="code-badge code-${cur.group}">${escapeHtml(cur.code)}</a>`) : ''}
               <span class="card-badge ${badge.cls}">${badge.label}${cardState.unsure && cardState.okStreak === 1 ? ' (1/2 ✅)' : ''}</span>
             </div>
           </div>

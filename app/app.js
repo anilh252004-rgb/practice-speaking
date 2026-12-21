@@ -39,6 +39,16 @@
       .replace(/"/g, '&quot;');
   }
 
+  // 23 bài + "bài ảo" từ tự thêm (MY) — dùng cho thống kê và ôn thẻ
+  function deckLessons() {
+    return state.lessons.concat([window.PS.storage.getCustomLesson()]);
+  }
+  function deckViData() {
+    const words = window.PS.storage.getCustomWords();
+    return Object.assign({}, state.viData, { MY: { ex: words.map((w) => w.exVi || '') } });
+  }
+  window.PS.refreshNavBadge = () => refreshNavBadge();
+
   // ---------- Toast thông báo nổi ----------
   function toast(msg) {
     const root = document.getElementById('toast-root');
@@ -117,7 +127,7 @@
   function refreshNavBadge() {
     const badge = document.getElementById('nav-due-badge');
     if (!badge || !state.lessons.length) return;
-    const summary = window.PS.storage.getReviewSummary(state.lessons);
+    const summary = window.PS.storage.getReviewSummary(deckLessons());
     if (summary.dueCount > 0) {
       badge.textContent = String(summary.dueCount);
       badge.hidden = false;
@@ -231,7 +241,7 @@
   function renderHome(main) {
     const storage = window.PS.storage;
     const progressMap = storage.getProgressMap();
-    const summary = storage.getReviewSummary(state.lessons);
+    const summary = storage.getReviewSummary(deckLessons());
 
     const total = state.lessons.length;
     let doneCount = 0;
@@ -645,8 +655,11 @@
       renderLesson(main, parts[1].toUpperCase(), parts[2] || 'video');
     } else if (parts[0] === 'review') {
       updateActiveNav('review');
-      const ctrl = window.PS.flashcards.mountGlobalReview(main, state.lessons, state.viData, parts[1] || 'today');
+      const ctrl = window.PS.flashcards.mountGlobalReview(main, deckLessons(), deckViData(), parts[1] || 'today');
       state.activeCleanup = ctrl.cleanup;
+    } else if (parts[0] === 'mywords') {
+      updateActiveNav('mywords');
+      window.PS.selection.renderMyWords(main);
     } else {
       updateActiveNav('home');
       renderHome(main);
@@ -671,6 +684,7 @@
       state.lessons.forEach((l) => {
         state.lessonMap[l.code.toUpperCase()] = l;
       });
+      window.PS.app = { lessons: state.lessons };
     } catch (err) {
       main.innerHTML = `
         <div class="empty-state">

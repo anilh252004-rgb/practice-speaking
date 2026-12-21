@@ -3,10 +3,10 @@
 > **Mục tiêu hệ thống:** Lộ trình học dài hạn, **lộ trình mở không giới hạn thời gian** (không chia theo ngày hay tuần), kết hợp **Listening-first** để kéo kỹ năng Nghe và Nói lên song song trong **Đời sống hằng ngày** và **Môi trường công sở** (định hướng Thu mua / Chuỗi cung ứng / Logistics).
 >
 > **Cấu trúc tài liệu liên quan:**
-> - Khung chuẩn 5 Block mỗi phiên học: `01_Mau_phien_hoc.md`
-> - Nhật ký tiến độ & quy tắc chọn bài tiếp theo: `02_STATE_LOG.md`
-> - Phiên học mẫu hoàn chỉnh: `Phien_hoc/C01_Bao_cao_tien_do_standup.md`
-> - Sổ tay bổ trợ (36 tình huống + 6 bài phát âm): `../So_tay_Speaking_B1_B2.md`
+> - Khung chuẩn 5 Block mỗi phiên học: [01_Mau_phien_hoc.md](01_Mau_phien_hoc.md)
+> - Nhật ký tiến độ & quy tắc chọn bài tiếp theo: [02_STATE_LOG.md](02_STATE_LOG.md)
+> - Phiên học mẫu hoàn chỉnh: [Phien_hoc/C01_Bao_cao_tien_do_standup.md](Phien_hoc/C01_Bao_cao_tien_do_standup.md)
+> - Sổ tay bổ trợ (36 tình huống + 6 bài phát âm): [../So_tay_Speaking_B1_B2.md](../So_tay_Speaking_B1_B2.md)
 
 ---
 

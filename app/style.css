@@ -2502,20 +2502,20 @@ details.collapsible-card[open] summary::after {
 .voc-layout { display: grid; grid-template-columns: 250px 1fr; gap: 18px; align-items: start; margin-top: 18px; }
 .voc-side { position: sticky; top: 84px; padding: 12px; max-height: calc(100vh - 110px); overflow: auto; }
 .voc-area { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-3); margin: 12px 8px 4px; font-weight: 700; }
-.voc-tlink { display: flex; justify-content: space-between; gap: 8px; padding: 7px 10px; border-radius: 10px; color: var(--text-1, inherit); text-decoration: none; font-size: .9rem; }
+.voc-tlink { display: flex; justify-content: space-between; gap: 8px; padding: 7px 10px; border-radius: 10px; color: var(--text); text-decoration: none; font-size: .9rem; }
 .voc-tlink small { color: var(--text-3); font-variant-numeric: tabular-nums; }
 .voc-tlink:hover { background: var(--grp-S-soft); }
 .voc-tlink.on { background: linear-gradient(90deg, var(--grp-S), var(--grp-S-2)); color: #fff; }
 .voc-tlink.on small { color: rgba(255,255,255,.85); }
 .voc-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px; position: sticky; top: 72px; z-index: 5; }
-.voc-tools input[type=search] { flex: 1 1 220px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border, #ddd); background: var(--surface, #fff); color: inherit; font: inherit; }
+.voc-tools input[type=search] { flex: 1 1 220px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-elevated); color: inherit; font: inherit; }
 .voc-star { display: inline-flex; gap: 6px; align-items: center; font-size: .9rem; cursor: pointer; }
 .voc-topic { margin-top: 22px; }
 .voc-topic-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
 .voc-topic-head h2 { font-size: 1.15rem; margin: 0; }
 .voc-topic-head h2 small { font-weight: 500; color: var(--text-3); font-size: .8rem; margin-left: 6px; }
 .voc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
-.voc-card { background: var(--surface, #fff); border: 1px solid var(--border, #e5e7eb); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; transition: transform .18s, box-shadow .18s; }
+.voc-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; transition: transform .18s, box-shadow .18s; }
 .voc-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
 .voc-card.is-star { border-color: rgba(245,158,11,.55); box-shadow: inset 3px 0 0 #f59e0b; }
 .voc-card-top { display: flex; justify-content: space-between; gap: 8px; align-items: start; }
@@ -2539,3 +2539,10 @@ details.collapsible-card[open] summary::after {
   .voc-tlink small { display: none; }
   .voc-tools { position: static; }
 }
+[data-theme="dark"] .voc-lv { background: rgba(255,255,255,.1); color: var(--text-2); }
+[data-theme="dark"] .voc-card:hover { box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+[data-theme="dark"] .voc-type { background: rgba(129,140,248,.18); color: #a5b4fc; }
+[data-theme="dark"] .voc-type.t-collocation { background: rgba(45,212,191,.16); color: #5eead4; }
+[data-theme="dark"] .voc-type.t-phrasal-verb { background: rgba(251,146,60,.16); color: #fdba74; }
+[data-theme="dark"] .voc-type.t-idiom { background: rgba(244,114,182,.16); color: #f9a8d4; }
+[data-theme="dark"] .voc-type.t-expression { background: rgba(96,165,250,.16); color: #93c5fd; }

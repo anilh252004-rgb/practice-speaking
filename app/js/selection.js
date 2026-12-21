@@ -24,6 +24,8 @@
   function toast(msg) { if (window.PS.toast) window.PS.toast(msg); }
 
   function currentLessonCode() {
+    const y = (location.hash || '').match(/^#\/yt\/([\w-]+)/);
+    if (y) return 'yt:' + y[1]; // bài video YouTube của tôi
     const m = (location.hash || '').match(/^#\/lesson\/([A-Za-z]\d\d)/);
     return m ? m[1].toUpperCase() : '';
   }
@@ -281,7 +283,7 @@
                   <div class="mw-phrase">${esc(w.phrase)}</div>
                   ${w.ipa ? `<div class="mw-ipa">${esc(w.ipa)}</div>` : ''}
                 </div>
-                ${w.src ? `<a class="code-badge code-${esc(w.src[0])}" href="#/lesson/${esc(w.src)}/video">${esc(w.src)}</a>` : ''}
+                ${w.src ? (w.src.startsWith('yt:') ? `<a class="code-badge code-M" href="#/yt/${esc(w.src.slice(3))}">▶ Video</a>` : `<a class="code-badge code-${esc(w.src[0])}" href="#/lesson/${esc(w.src)}/video">${esc(w.src)}</a>`) : ''}
               </div>
               ${w.vi ? `<div class="mw-vi vi-text">${esc(w.vi)}</div>` : ''}
               ${w.en ? `<div class="mw-en">${esc(w.en)}</div>` : ''}

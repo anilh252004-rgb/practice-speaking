@@ -657,6 +657,11 @@
       updateActiveNav('review');
       const ctrl = window.PS.flashcards.mountGlobalReview(main, deckLessons(), deckViData(), parts[1] || 'today');
       state.activeCleanup = ctrl.cleanup;
+    } else if (parts[0] === 'yt') {
+      updateActiveNav('yt');
+      if (parts[1]) window.PS.youtube.renderLesson(main, parts[1]);
+      else window.PS.youtube.renderList(main);
+      state.activeCleanup = window.PS.youtube.cleanup;
     } else if (parts[0] === 'mywords') {
       updateActiveNav('mywords');
       window.PS.selection.renderMyWords(main);

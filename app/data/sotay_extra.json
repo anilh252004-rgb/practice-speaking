@@ -1,0 +1,1982 @@
+{
+ "S01": {
+  "qvi": [
+   "Cuối tuần của bạn thế nào?",
+   "Các bạn có phải quay lại không?",
+   "Chuyến đi vẫn đáng chứ?",
+   "Bạn có đi lại cung đường đó nữa không? Vì sao có hoặc vì sao không?"
+  ],
+  "lex": [
+   {
+    "phrase": "get caught in the rain",
+    "ipa": "/ɡet kɔːt ɪn ðə reɪn/",
+    "en": "To be outside when it suddenly starts raining and have nowhere to shelter immediately.",
+    "vi": "Bất ngờ mắc mưa khi đang ở ngoài trời.",
+    "tone": "Informal (giao tiếp hằng ngày)",
+    "ex": "We didn't bring umbrellas and got caught in the rain on our way to the station.",
+    "exVi": "Bọn mình không mang ô nên bị mắc mưa trên đường ra ga."
+   },
+   {
+    "phrase": "turn back",
+    "ipa": "/tɜːn bæk/",
+    "en": "To stop going forward and return the way you came, usually because of a problem.",
+    "vi": "Quay đầu, quay trở lại giữa chừng.",
+    "tone": "Neutral",
+    "ex": "The fog grew so thick that the climbers decided to turn back before reaching the summit.",
+    "exVi": "Sương mù dày đặc đến mức nhóm leo núi quyết định quay lại trước khi lên tới đỉnh."
+   },
+   {
+    "phrase": "luckily",
+    "ipa": "/ˈlʌkɪli/",
+    "en": "Used to introduce a detail that made a difficult situation turn out better than expected.",
+    "vi": "May thay, may mà.",
+    "tone": "Neutral (kể chuyện tự nhiên)",
+    "ex": "My battery died during the trip, but luckily I had written down the hotel address.",
+    "exVi": "Điện thoại mình hết pin giữa chuyến đi, nhưng may mà mình đã ghi sẵn địa chỉ khách sạn."
+   },
+   {
+    "phrase": "(be) worth it",
+    "ipa": "/wɜːθ ɪt/",
+    "en": "Good or rewarding enough to justify the time, effort, or money spent.",
+    "vi": "Đáng công, đáng tiền, bõ công.",
+    "tone": "Informal – Neutral",
+    "ex": "The queue for the museum lasted an hour, yet the exhibition was definitely worth it.",
+    "exVi": "Xếp hàng vào bảo tàng mất cả tiếng, nhưng triển lãm chắc chắn rất đáng công."
+   },
+   {
+    "phrase": "on the way down",
+    "ipa": "/ɒn ðə weɪ daʊn/",
+    "en": "During the journey going back down from a higher place such as a hill or mountain.",
+    "vi": "Trên đường đi xuống (núi, dốc, cầu thang).",
+    "tone": "Neutral",
+    "ex": "Our knees started aching on the way down because the steps were quite steep.",
+    "exVi": "Đầu gối tụi mình bắt đầu mỏi trên đường xuống núi vì bậc thang khá dốc."
+   }
+  ]
+ },
+ "S02": {
+  "qvi": [
+   "Linh đấy à? Từ hồi đại học đến giờ mình chưa gặp lại bạn!",
+   "Khỏe lắm! Mình vừa chuyển về lại Hà Nội. Còn bạn thì sao?",
+   "Hôm nào tụi mình phải gặp nói chuyện cho đàng hoàng mới được.",
+   "Từ lần cuối hai đứa gặp nhau đến giờ, điều gì đã thay đổi nhiều nhất?"
+  ],
+  "lex": [
+   {
+    "phrase": "How have you been?",
+    "ipa": "/haʊ həv juː biːn/",
+    "en": "A friendly greeting asking how someone's life has been since you last met.",
+    "vi": "Dạo này bạn thế nào rồi? (dùng khi lâu ngày mới gặp lại)",
+    "tone": "Informal – Neutral (thân thiện)",
+    "ex": "Long time no see! How have you been since you left the marketing department?",
+    "exVi": "Lâu quá không gặp! Từ hồi rời phòng marketing đến giờ bạn thế nào rồi?"
+   },
+   {
+    "phrase": "move back",
+    "ipa": "/muːv bæk/",
+    "en": "To return to live in a city, country, or house where you lived before.",
+    "vi": "Chuyển về sống lại nơi cũ.",
+    "tone": "Neutral",
+    "ex": "After five years working abroad, she plans to move back to be closer to her parents.",
+    "exVi": "Sau năm năm làm việc ở nước ngoài, cô ấy dự định chuyển về để ở gần bố mẹ hơn."
+   },
+   {
+    "phrase": "catch up",
+    "ipa": "/kætʃ ʌp/",
+    "en": "To spend time talking with someone you have not seen recently to share news.",
+    "vi": "Gặp gỡ trò chuyện, cập nhật tình hình sau thời gian xa cách.",
+    "tone": "Informal (bạn bè, đồng nghiệp thân)",
+    "ex": "Let's grab lunch next week so we can catch up on everything that's happened.",
+    "exVi": "Tuần sau đi ăn trưa nhé để tụi mình hàn huyên mọi chuyện vừa qua."
+   },
+   {
+    "phrase": "properly",
+    "ipa": "/ˈprɒpəli/",
+    "en": "Thoroughly, completely, or in a satisfactory way rather than briefly.",
+    "vi": "Đàng hoàng, kỹ lưỡng, cho ra trò.",
+    "tone": "Neutral",
+    "ex": "We only had five minutes at the conference, so we didn't get to talk properly.",
+    "exVi": "Ở hội thảo tụi mình chỉ có năm phút nên chưa kịp nói chuyện cho đàng hoàng."
+   },
+   {
+    "phrase": "I'd love to",
+    "ipa": "/aɪd lʌv tuː/",
+    "en": "A warm, enthusiastic way to accept an invitation or suggestion.",
+    "vi": "Mình rất sẵn lòng / Mình cũng rất muốn.",
+    "tone": "Informal – Neutral (lịch sự, nhiệt tình)",
+    "ex": "Would you like to join us for dinner on Friday? — I'd love to, thanks for asking.",
+    "exVi": "Thứ Sáu bạn có muốn ăn tối cùng bọn mình không? — Mình rất sẵn lòng, cảm ơn đã mời nhé."
+   }
+  ]
+ },
+ "S03": {
+  "qvi": [
+   "Mình vừa mới đi Đà Lạt cuối tuần về.",
+   "Tụi mình tìm được một quán cà phê bé xíu trên đồi.",
+   "Một người bạn giới thiệu cho tụi mình. Bạn có hay đi Đà Lạt không?",
+   "Nếu mình chỉ có một ngày ở Đà Lạt thì bạn sẽ gợi ý gì?"
+  ],
+  "lex": [
+   {
+    "phrase": "get back from",
+    "ipa": "/ɡet bæk frɒm/",
+    "en": "To return home or to work after a trip or event.",
+    "vi": "Vừa trở về từ một chuyến đi hay hoạt động nào đó.",
+    "tone": "Informal – Neutral",
+    "ex": "He just got back from a three-day business trip in Da Nang this morning.",
+    "exVi": "Sáng nay anh ấy vừa trở về sau chuyến công tác ba ngày ở Đà Nẵng."
+   },
+   {
+    "phrase": "highlight",
+    "ipa": "/ˈhaɪlaɪt/",
+    "en": "The best, most interesting, or most memorable part of an experience or event.",
+    "vi": "Điểm nhấn, khoảnh khắc đáng nhớ nhất.",
+    "tone": "Neutral",
+    "ex": "Visiting the night market was definitely the highlight of our coastal road trip.",
+    "exVi": "Ghé thăm chợ đêm chắc chắn là điểm nhấn trong chuyến đi biển của tụi mình."
+   },
+   {
+    "phrase": "tiny",
+    "ipa": "/ˈtaɪni/",
+    "en": "Extremely small in size.",
+    "vi": "Nhỏ xíu, bé tí.",
+    "tone": "Neutral – Informal",
+    "ex": "They opened a tiny bakery down the alley, yet the bread sells out every morning.",
+    "exVi": "Họ mở một tiệm bánh nhỏ xíu trong hẻm nhưng sáng nào bánh cũng bán sạch."
+   },
+   {
+    "phrase": "sound lovely",
+    "ipa": "/saʊnd ˈlʌvli/",
+    "en": "Used to react warmly when someone describes a pleasant plan or place.",
+    "vi": "Nghe thật thích / Nghe dễ thương quá.",
+    "tone": "Informal – Friendly (rất hay dùng trong tiếng Anh-Anh)",
+    "ex": "A quiet weekend by the lake? That sounds lovely—you really deserve a break.",
+    "exVi": "Cuối tuần yên tĩnh bên hồ à? Nghe thích thật đấy, bạn xứng đáng được nghỉ ngơi."
+   },
+   {
+    "phrase": "recommend",
+    "ipa": "/ˌrekəˈmend/",
+    "en": "To suggest that someone try a place, product, or activity because you think it is good.",
+    "vi": "Gợi ý, giới thiệu, đề xuất.",
+    "tone": "Neutral",
+    "ex": "Could you recommend a reliable hotel within walking distance of the exhibition centre?",
+    "exVi": "Bạn có thể giới thiệu giúp một khách sạn uy tín gần trung tâm triển lãm không?"
+   }
+  ]
+ },
+ "S04": {
+  "qvi": [
+   "Chắc bạn là Linh. Tuần trước chúng ta đã trao đổi qua điện thoại.",
+   "Bạn có gặp khó khăn gì khi tìm địa điểm không?",
+   "Bạn có quen ai khác ở đây không?",
+   "Bạn muốn trao đổi điều gì với Mai?"
+  ],
+  "lex": [
+   {
+    "phrase": "You must be",
+    "ipa": "/juː mʌst biː/",
+    "en": "A polite phrase used when greeting someone you expect to meet for the first time.",
+    "vi": "Chắc bạn/anh/chị là... (khi đoán đúng người mình hẹn gặp).",
+    "tone": "Neutral – Polite (gặp đối tác, đồng nghiệp mới)",
+    "ex": "You must be the new operations coordinator—welcome to the Ho Chi Minh City office.",
+    "exVi": "Chắc bạn là điều phối viên vận hành mới — chào mừng đến văn phòng TP.HCM."
+   },
+   {
+    "phrase": "meet in person",
+    "ipa": "/miːt ɪn ˈpɜːsn/",
+    "en": "To see and talk to someone physically in the same place, not online or by phone.",
+    "vi": "Gặp mặt trực tiếp ngoài đời.",
+    "tone": "Neutral (công sở và hằng ngày)",
+    "ex": "After months of video calls, it's great to finally meet our overseas suppliers in person.",
+    "exVi": "Sau nhiều tháng họp trực tuyến, thật vui khi cuối cùng cũng được gặp trực tiếp các nhà cung cấp nước ngoài."
+   },
+   {
+    "phrase": "have any trouble",
+    "ipa": "/hæv ˈeni ˈtrʌbl/",
+    "en": "To experience difficulty doing something (followed by an -ing verb).",
+    "vi": "Gặp khó khăn, trục trặc khi làm gì đó.",
+    "tone": "Neutral – Polite",
+    "ex": "Did you have any trouble logging into the new portal this morning?",
+    "exVi": "Sáng nay bạn có gặp khó khăn gì khi đăng nhập vào cổng thông tin mới không?"
+   },
+   {
+    "phrase": "venue",
+    "ipa": "/ˈvenjuː/",
+    "en": "The place where an organised event, meeting, or conference takes place.",
+    "vi": "Địa điểm tổ chức (sự kiện, hội thảo, cuộc họp).",
+    "tone": "Neutral – Formal (công sở, sự kiện)",
+    "ex": "We chose a central venue so that guests travelling from the airport could arrive easily.",
+    "exVi": "Chúng tôi chọn một địa điểm ở trung tâm để khách từ sân bay đến dễ dàng."
+   },
+   {
+    "phrase": "Not at all",
+    "ipa": "/nɒt ət ɔːl/",
+    "en": "A polite, reassuring way to say 'no' or respond to thanks or apologies.",
+    "vi": "Không hề / Không có gì đâu ạ.",
+    "tone": "Neutral – Polite",
+    "ex": "Sorry to keep you waiting at reception. — Not at all, I only got here five minutes ago.",
+    "exVi": "Xin lỗi để bạn phải đợi ở quầy lễ tân. — Không sao đâu ạ, tôi cũng mới tới cách đây năm phút."
+   }
+  ]
+ },
+ "S05": {
+  "qvi": [
+   "Này, bạn cần gì thế?",
+   "Được chứ. Mình cần xem phần nào?",
+   "Khi nào bạn cần mình phản hồi?",
+   "Mình chỉ có năm phút thôi. Mình nên kiểm tra phần nào trước?"
+  ],
+  "lex": [
+   {
+    "phrase": "Have you got a minute",
+    "ipa": "/hæv juː ɡɒt ə ˈmɪnɪt/",
+    "en": "A polite, natural way to ask if someone has a short amount of free time right now.",
+    "vi": "Bạn có rảnh một chút không? / Cho mình xin một phút được không?",
+    "tone": "Informal – Neutral (công sở, đồng nghiệp)",
+    "ex": "Have you got a minute to look through this quotation before I send it to the manager?",
+    "exVi": "Bạn có rảnh một phút xem qua bảng báo giá này trước khi mình gửi sếp không?"
+   },
+   {
+    "phrase": "review",
+    "ipa": "/rɪˈvjuː/",
+    "en": "To examine a document, plan, or piece of work carefully to give comments or spot errors.",
+    "vi": "Xem xét, rà soát và góp ý.",
+    "tone": "Neutral – Formal (công sở)",
+    "ex": "Our legal team needs two days to review the draft contract before signing.",
+    "exVi": "Bộ phận pháp chế cần hai ngày để rà soát bản thảo hợp đồng trước khi ký."
+   },
+   {
+    "phrase": "feedback",
+    "ipa": "/ˈfiːdbæk/",
+    "en": "Comments, advice, or criticism about how good or useful someone's work is.",
+    "vi": "Phản hồi, nhận xét, góp ý (danh từ không đếm được).",
+    "tone": "Neutral (công sở)",
+    "ex": "Thanks for your detailed feedback on the slides—I've updated all the charts.",
+    "exVi": "Cảm ơn góp ý chi tiết của bạn cho bộ slide — mình đã cập nhật lại toàn bộ biểu đồ rồi."
+   },
+   {
+    "phrase": "if possible",
+    "ipa": "/ɪf ˈpɒsəbl/",
+    "en": "Used to soften a request or deadline so it sounds polite rather than demanding.",
+    "vi": "Nếu có thể / Nếu được.",
+    "tone": "Neutral – Polite",
+    "ex": "Could you confirm the shipping schedule by noon tomorrow, if possible?",
+    "exVi": "Nếu có thể, bạn xác nhận giúp mình lịch giao hàng trước trưa mai được không?"
+   },
+   {
+    "phrase": "help out",
+    "ipa": "/help aʊt/",
+    "en": "To assist someone with a task, especially when they are busy or under pressure.",
+    "vi": "Giúp một tay, hỗ trợ.",
+    "tone": "Informal – Neutral",
+    "ex": "I really appreciate you helping out with the inventory check at short notice.",
+    "exVi": "Mình rất cảm kích vì bạn đã hỗ trợ kiểm kê kho dù được báo gấp."
+   }
+  ]
+ },
+ "S06": {
+  "qvi": [
+   "Mình vừa xem xong lịch trình rồi.",
+   "Ừ, tụi mình đã dời sang ngày 18.",
+   "Đúng rồi. Tụi mình cần bản nội dung cuối trước đó hai ngày.",
+   "Bạn sẽ làm gì nếu đến ngày 16 vẫn chưa xong phần nội dung?"
+  ],
+  "lex": [
+   {
+    "phrase": "go over",
+    "ipa": "/ɡəʊ ˈəʊvə/",
+    "en": "To examine, check, or review details or a plan step by step.",
+    "vi": "Rà soát lại, xem kỹ lại.",
+    "tone": "Neutral (họp hành, công sở)",
+    "ex": "Let's quickly go over the main numbers before the client joins the call.",
+    "exVi": "Mình rà soát nhanh các con số chính trước khi khách hàng vào cuộc gọi nhé."
+   },
+   {
+    "phrase": "launch date",
+    "ipa": "/lɔːntʃ deɪt/",
+    "en": "The official date when a new product, service, or campaign begins.",
+    "vi": "Ngày ra mắt chính thức.",
+    "tone": "Neutral (kinh doanh, marketing)",
+    "ex": "We had to push the launch date back by a week due to a delay in packaging.",
+    "exVi": "Chúng tôi phải lùi ngày ra mắt một tuần vì bao bì giao trễ."
+   },
+   {
+    "phrase": "Just to check",
+    "ipa": "/dʒʌst tə tʃek/",
+    "en": "A polite opener used before asking a question to confirm you understood correctly.",
+    "vi": "Cho mình xác nhận lại một chút / Hỏi lại cho chắc nhé.",
+    "tone": "Neutral – Polite (công sở)",
+    "ex": "Just to check, does this price include delivery to our Binh Duong warehouse?",
+    "exVi": "Cho mình xác nhận lại, mức giá này đã bao gồm giao hàng tới kho Bình Dương chưa?"
+   },
+   {
+    "phrase": "go live",
+    "ipa": "/ɡəʊ laɪv/",
+    "en": "To start operating publicly, especially a website, system, or campaign.",
+    "vi": "Chính thức chạy / lên sóng / đưa vào vận hành.",
+    "tone": "Neutral (công nghệ, marketing, công sở)",
+    "ex": "The new ordering system will go live next Monday after one last round of testing.",
+    "exVi": "Hệ thống đặt hàng mới sẽ chính thức vận hành vào thứ Hai tuần tới sau vòng chạy thử cuối."
+   },
+   {
+    "phrase": "copy",
+    "ipa": "/ˈkɒpi/",
+    "en": "Written text prepared for an advertisement, website, brochure, or campaign.",
+    "vi": "Nội dung chữ, văn bản (dùng cho quảng cáo, truyền thông).",
+    "tone": "Neutral (chuyên ngành marketing/truyền thông)",
+    "ex": "The designer is waiting for the approved copy before finishing the homepage banner.",
+    "exVi": "Bạn thiết kế đang chờ phần nội dung chữ được duyệt để hoàn thiện ảnh bìa trang chủ."
+   }
+  ]
+ },
+ "S07": {
+  "qvi": [
+   "Anh/chị đang đi đâu ạ?",
+   "Có một chuyến lúc 4 giờ 10, nhưng anh/chị sẽ phải đổi tàu.",
+   "Ở ga Leeds. Anh/chị sẽ có 12 phút.",
+   "Một tiếng sau có chuyến đi thẳng. Anh/chị có muốn đi chuyến đó hơn không?"
+  ],
+  "lex": [
+   {
+    "phrase": "change (trains)",
+    "ipa": "/tʃeɪndʒ treɪnz/",
+    "en": "To get off one train, bus, or plane and get onto another to continue your journey.",
+    "vi": "Đổi tàu / chuyển tuyến.",
+    "tone": "Neutral",
+    "ex": "You'll need to change trains at Manchester if you're travelling north during the evening.",
+    "exVi": "Bạn sẽ cần đổi tàu ở Manchester nếu đi về phía bắc vào buổi tối."
+   },
+   {
+    "phrase": "how long do I have",
+    "ipa": "/haʊ lɒŋ duː aɪ hæv/",
+    "en": "A practical question asking how much time remains before a deadline or departure.",
+    "vi": "Tôi có bao lâu / Tôi còn bao nhiêu thời gian?",
+    "tone": "Neutral",
+    "ex": "How long do I have to reach Platform 9 before the doors close?",
+    "exVi": "Tôi có bao lâu để chạy ra sân ga số 9 trước khi cửa tàu đóng?"
+   },
+   {
+    "phrase": "original ticket",
+    "ipa": "/əˈrɪdʒənl ˈtɪkɪt/",
+    "en": "The first ticket you originally bought before any change or delay occurred.",
+    "vi": "Vé ban đầu (vé đã mua trước đó).",
+    "tone": "Neutral (đi lại, dịch vụ)",
+    "ex": "Please keep your original ticket in case the inspector asks to check it on the next train.",
+    "exVi": "Vui lòng giữ lại vé ban đầu phòng khi nhân viên soát vé yêu cầu kiểm tra ở chuyến sau."
+   },
+   {
+    "phrase": "cover",
+    "ipa": "/ˈkʌvə/",
+    "en": "To be valid for, include, or be enough to pay for a cost or journey.",
+    "vi": "Bao gồm, áp dụng cho, đủ trang trải cho.",
+    "tone": "Neutral",
+    "ex": "Does this travel insurance cover flight delays and lost luggage as well?",
+    "exVi": "Gói bảo hiểm du lịch này có chi trả cho trường hợp trễ chuyến bay và thất lạc hành lý không?"
+   },
+   {
+    "phrase": "direct train",
+    "ipa": "/dəˈrekt treɪn/",
+    "en": "A train that takes you all the way to your destination without needing to change.",
+    "vi": "Chuyến tàu đi thẳng (không phải chuyển tàu).",
+    "tone": "Neutral",
+    "ex": "I prefer taking the direct train even if it costs slightly more, because I have heavy bags.",
+    "exVi": "Tôi thích đi tàu thẳng hơn dù đắt hơn một chút vì tôi mang theo nhiều hành lý nặng."
+   }
+  ]
+ },
+ "S08": {
+  "qvi": [
+   "Ngày mai tụi mình vẫn đi dã ngoại chứ?",
+   "Nếu lúc đó trời vẫn đang mưa thì sao?",
+   "Mình có nên báo cho mọi người ngay bây giờ không?",
+   "Nếu khu chợ đó cũng đóng cửa thì mình nên làm gì?"
+  ],
+  "lex": [
+   {
+    "phrase": "might",
+    "ipa": "/maɪt/",
+    "en": "Used to say that something is possible, though not certain.",
+    "vi": "Có thể, biết đâu (chưa chắc chắn).",
+    "tone": "Neutral",
+    "ex": "Traffic might be heavy around five, so let's leave the office a bit earlier.",
+    "exVi": "Tầm năm giờ đường có thể kẹt xe, nên tụi mình rời văn phòng sớm hơn một chút nhé."
+   },
+   {
+    "phrase": "What if",
+    "ipa": "/wɒt ɪf/",
+    "en": "Used to introduce a possible problem or scenario and ask how to deal with it.",
+    "vi": "Nhỡ đâu... thì sao? / Nếu... thì thế nào?",
+    "tone": "Neutral – Informal",
+    "ex": "What if the supplier can't deliver the full quantity before Friday?",
+    "exVi": "Nhỡ nhà cung cấp không giao kịp đủ số lượng trước thứ Sáu thì sao?"
+   },
+   {
+    "phrase": "covered market",
+    "ipa": "/ˈkʌvəd ˈmɑːkɪt/",
+    "en": "A market with a roof over it so shoppers are protected from rain or sun.",
+    "vi": "Chợ có mái che, chợ trong nhà.",
+    "tone": "Neutral",
+    "ex": "We walked around the covered market to buy local snacks while waiting for the storm to pass.",
+    "exVi": "Tụi mình đi dạo quanh khu chợ có mái che mua đặc sản trong lúc chờ cơn mưa tạnh."
+   },
+   {
+    "phrase": "nearby",
+    "ipa": "/ˌnɪəˈbaɪ/",
+    "en": "Not far away; close to the place you are talking about.",
+    "vi": "Ở gần đây, gần đó.",
+    "tone": "Neutral",
+    "ex": "There is a quiet bookshop café nearby where we can finish our presentation.",
+    "exVi": "Gần đây có một quán cà phê sách yên tĩnh để tụi mình hoàn thiện bài thuyết trình."
+   },
+   {
+    "phrase": "both options",
+    "ipa": "/bəʊθ ˈɒpʃnz/",
+    "en": "Both of the two possible choices or plans being considered.",
+    "vi": "Cả hai phương án / cả hai lựa chọn.",
+    "tone": "Neutral",
+    "ex": "Let's compare the cost and travel time of both options before booking.",
+    "exVi": "Mình hãy so sánh chi phí và thời gian di chuyển của cả hai phương án trước khi đặt chỗ."
+   }
+  ]
+ },
+ "S09": {
+  "qvi": [
+   "Bạn xem xong mùa phim mới chưa?",
+   "Mùa này có hay bằng mùa đầu không?",
+   "Mình có nên xem thử không?",
+   "Bạn đã thay đổi suy nghĩ về nhân vật nào và vì sao?"
+  ],
+  "lex": [
+   {
+    "phrase": "in one go",
+    "ipa": "/ɪn wʌn ɡəʊ/",
+    "en": "All at one time, without stopping or taking a break.",
+    "vi": "Liền một mạch, một lèo không nghỉ.",
+    "tone": "Informal – Neutral",
+    "ex": "The novel was so gripping that I read the final five chapters in one go.",
+    "exVi": "Cuốn tiểu thuyết cuốn hút đến mức mình đọc liền một mạch năm chương cuối."
+   },
+   {
+    "phrase": "as good as",
+    "ipa": "/əz ɡʊd əz/",
+    "en": "Of the same level of quality as another thing.",
+    "vi": "Hay bằng, tốt ngang bằng với.",
+    "tone": "Neutral",
+    "ex": "The sequel has great music, though the script isn't quite as good as the original.",
+    "exVi": "Phần tiếp theo có nhạc rất hay, dù kịch bản chưa thực sự hay bằng phần gốc."
+   },
+   {
+    "phrase": "early on",
+    "ipa": "/ˈɜːli ɒn/",
+    "en": "Near the beginning of a story, process, or period of time.",
+    "vi": "Ngay từ đầu, từ rất sớm.",
+    "tone": "Neutral",
+    "ex": "Setting clear goals early on helped the team avoid confusion later in the project.",
+    "exVi": "Đặt mục tiêu rõ ràng ngay từ đầu giúp nhóm tránh nhầm lẫn về sau trong dự án."
+   },
+   {
+    "phrase": "give it a try",
+    "ipa": "/ɡɪv ɪt ə traɪ/",
+    "en": "To test or experience something to see if you like it or if it works.",
+    "vi": "Thử xem sao, dùng thử / xem thử.",
+    "tone": "Informal – Neutral",
+    "ex": "I wasn't sure about podcasts at first, but I decided to give it a try during my commute.",
+    "exVi": "Lúc đầu mình không chắc có hợp nghe podcast không, nhưng vẫn quyết định thử trên đường đi làm."
+   },
+   {
+    "phrase": "change your mind",
+    "ipa": "/tʃeɪndʒ jɔː maɪnd/",
+    "en": "To alter your decision or opinion about someone or something.",
+    "vi": "Đổi ý, thay đổi suy nghĩ.",
+    "tone": "Neutral",
+    "ex": "I thought the course looked too basic, but the practical exercises made me change my mind.",
+    "exVi": "Mình cứ tưởng khóa học hơi cơ bản, nhưng các bài tập thực hành đã khiến mình đổi ý."
+   }
+  ]
+ },
+ "S10": {
+  "qvi": [
+   "Bạn có thể gửi số liệu đã chỉnh sửa trước buổi rà soát không?",
+   "Chậm nhất sáng thứ Năm, trước khi cả nhóm họp.",
+   "Chỉ cần kết quả chiến dịch của tháng Năm thôi.",
+   "Bạn có thể gửi cho mình bản tóm tắt những gì tụi mình vừa thống nhất không?"
+  ],
+  "lex": [
+   {
+    "phrase": "revised figures",
+    "ipa": "/rɪˈvaɪzd ˈfɪɡəz/",
+    "en": "Updated numbers or statistics that have been corrected or changed.",
+    "vi": "Số liệu đã chỉnh sửa / số liệu cập nhật lại.",
+    "tone": "Neutral – Formal (công sở, báo cáo)",
+    "ex": "Finance will email the revised figures once the latest warehouse invoices are entered.",
+    "exVi": "Phòng tài chính sẽ gửi email số liệu đã cập nhật sau khi nhập xong các hóa đơn kho mới nhất."
+   },
+   {
+    "phrase": "I missed the last part",
+    "ipa": "/aɪ mɪst ðə lɑːst pɑːt/",
+    "en": "A clear, polite way to say you did not hear or catch the end of what someone said.",
+    "vi": "Mình chưa nghe rõ đoạn cuối / Mình bị lỡ phần cuối.",
+    "tone": "Neutral (gọi điện, họp trực tuyến)",
+    "ex": "Sorry, the line broke up and I missed the last part—could you repeat the deadline?",
+    "exVi": "Xin lỗi, đường truyền bị gián đoạn nên mình nghe chưa rõ đoạn cuối — bạn nhắc lại hạn nộp giúp nhé?"
+   },
+   {
+    "phrase": "Do you mean",
+    "ipa": "/duː juː miːn/",
+    "en": "Used to ask for clarification when a statement could refer to more than one thing.",
+    "vi": "Ý bạn là... (hỏi làm rõ).",
+    "tone": "Neutral",
+    "ex": "Do you mean the unit price before tax or the total cost including freight?",
+    "exVi": "Ý bạn là đơn giá trước thuế hay tổng chi phí đã bao gồm cước vận chuyển?"
+   },
+   {
+    "phrase": "campaign results",
+    "ipa": "/kæmˈpeɪn rɪˈzʌlts/",
+    "en": "The measurable outcomes or performance data of a marketing or sales campaign.",
+    "vi": "Kết quả chiến dịch.",
+    "tone": "Neutral (marketing, kinh doanh)",
+    "ex": "We're presenting the Q2 campaign results to senior management this Friday.",
+    "exVi": "Thứ Sáu này chúng tôi sẽ trình bày kết quả chiến dịch quý 2 cho ban giám đốc."
+   },
+   {
+    "phrase": "summary",
+    "ipa": "/ˈsʌməri/",
+    "en": "A short statement that gives only the main points of a discussion or document.",
+    "vi": "Bản tóm tắt, phần tổng hợp ý chính.",
+    "tone": "Neutral – Formal",
+    "ex": "After every client call, I send a brief summary by email so both sides stay aligned.",
+    "exVi": "Sau mỗi cuộc gọi với khách hàng, tôi đều gửi email tóm tắt ngắn để hai bên nắm thống nhất."
+   }
+  ]
+ },
+ "S11": {
+  "qvi": [
+   "Bên tôi có thể xin thêm một tuần để thanh toán hóa đơn được không?",
+   "Là hóa đơn số 306, đến hạn thứ Sáu tuần này.",
+   "Chính xác. Như vậy có được không?",
+   "Nếu bộ phận tài chính chỉ cho gia hạn thêm ba ngày thì sao?"
+  ],
+  "lex": [
+   {
+    "phrase": "pay the invoice",
+    "ipa": "/peɪ ði ˈɪnvɔɪs/",
+    "en": "To transfer the money owed for goods or services listed on an official bill.",
+    "vi": "Thanh toán hóa đơn.",
+    "tone": "Neutral – Formal (tài chính, thu mua)",
+    "ex": "Under our standard terms, buyers have thirty days to pay the invoice after delivery.",
+    "exVi": "Theo điều khoản tiêu chuẩn, bên mua có ba mươi ngày để thanh toán hóa đơn sau khi nhận hàng."
+   },
+   {
+    "phrase": "due",
+    "ipa": "/djuː/",
+    "en": "Expected to be paid, completed, or delivered by a specific date or time.",
+    "vi": "Đến hạn (thanh toán, nộp bài, giao hàng).",
+    "tone": "Neutral – Formal",
+    "ex": "The final payment for the container shipment is due on the tenth of next month.",
+    "exVi": "Khoản thanh toán cuối cho lô hàng container đến hạn vào ngày mười tháng sau."
+   },
+   {
+    "phrase": "is that right",
+    "ipa": "/ɪz ðæt raɪt/",
+    "en": "A polite tag question used to confirm that you have understood details accurately.",
+    "vi": "Có đúng như vậy không? / Đúng không ạ?",
+    "tone": "Neutral – Polite",
+    "ex": "You'd like us to split the order into two deliveries, is that right?",
+    "exVi": "Anh muốn bên tôi chia đơn hàng thành hai đợt giao, đúng không ạ?"
+   },
+   {
+    "phrase": "Would that be possible",
+    "ipa": "/wʊd ðæt biː ˈpɒsəbl/",
+    "en": "A very polite way to ask whether a request or change can be arranged.",
+    "vi": "Như vậy có được không ạ? / Liệu có thể sắp xếp như thế không?",
+    "tone": "Formal – Polite (khách hàng, đối tác)",
+    "ex": "We'd prefer to move the inspection to Thursday morning. Would that be possible?",
+    "exVi": "Chúng tôi muốn dời buổi kiểm hàng sang sáng thứ Năm. Như vậy có được không ạ?"
+   },
+   {
+    "phrase": "check with",
+    "ipa": "/tʃek wɪð/",
+    "en": "To ask a colleague, manager, or department before giving a final answer.",
+    "vi": "Hỏi lại / kiểm tra với (ai đó, bộ phận nào đó).",
+    "tone": "Neutral (công sở)",
+    "ex": "I'll check with the warehouse team and let you know if we can dispatch it today.",
+    "exVi": "Tôi sẽ hỏi lại đội kho và báo cho anh biết liệu hôm nay có xuất hàng được không."
+   }
+  ]
+ },
+ "S12": {
+  "qvi": [
+   "Bạn có hay kiểm tra tin nhắn sau giờ làm không?",
+   "Nếu khách hàng cần phản hồi gấp thì sao?",
+   "Còn những việc khác thì thế nào?",
+   "Chúng ta nên dựa vào đâu để xác định việc nào được coi là gấp?"
+  ],
+  "lex": [
+   {
+    "phrase": "used to",
+    "ipa": "/ˈjuːst tuː/",
+    "en": "Used to talk about a past habit or situation that is no longer true.",
+    "vi": "Đã từng (thói quen trước đây nhưng giờ không còn nữa).",
+    "tone": "Neutral",
+    "ex": "I used to answer work emails late at night, but it left me exhausted the next day.",
+    "exVi": "Trước đây mình hay trả lời email công việc lúc khuya, nhưng hôm sau lúc nào cũng kiệt sức."
+   },
+   {
+    "phrase": "switch off",
+    "ipa": "/swɪtʃ ɒf/",
+    "en": "To turn off a device or alert, or to stop thinking about work.",
+    "vi": "Tắt (thiết bị, thông báo); ngắt kết nối công việc để nghỉ ngơi.",
+    "tone": "Neutral – Informal",
+    "ex": "Remember to switch off group chat alerts on weekends so you can properly recharge.",
+    "exVi": "Nhớ tắt thông báo nhóm chat vào cuối tuần để có thể nạp lại năng lượng đúng nghĩa."
+   },
+   {
+    "phrase": "deal with",
+    "ipa": "/diːl wɪð/",
+    "en": "To handle or take action to solve a task, request, or problem.",
+    "vi": "Xử lý, giải quyết (công việc, vấn đề).",
+    "tone": "Neutral (công sở và hằng ngày)",
+    "ex": "Our customer service desk deals with dozens of shipping enquiries every day.",
+    "exVi": "Bộ phận chăm sóc khách hàng của chúng tôi xử lý hàng chục thắc mắc vận chuyển mỗi ngày."
+   },
+   {
+    "phrase": "first thing",
+    "ipa": "/fɜːst θɪŋ/",
+    "en": "At the very start of the morning or working day, before anything else.",
+    "vi": "Ngay đầu giờ (sáng), việc đầu tiên trong ngày.",
+    "tone": "Informal – Neutral (công sở)",
+    "ex": "Don't worry about the report tonight—I'll review it first thing tomorrow.",
+    "exVi": "Tối nay đừng lo về báo cáo đó — sáng mai vào làm việc đầu tiên mình sẽ xem ngay."
+   },
+   {
+    "phrase": "count as",
+    "ipa": "/kaʊnt æz/",
+    "en": "To be considered, accepted, or classified as a particular type of thing.",
+    "vi": "Được tính là, được coi là.",
+    "tone": "Neutral",
+    "ex": "Does attending an industry webinar count as part of our annual training hours?",
+    "exVi": "Tham dự hội thảo trực tuyến của ngành có được tính vào giờ đào tạo hằng năm không?"
+   }
+  ]
+ },
+ "S13": {
+  "qvi": [
+   "Mình lỡ gửi tin nhắn thoại vào nhầm nhóm rồi.",
+   "Rồi, nhưng có vài người đã kịp nghe mất rồi.",
+   "Cũng hơi riêng tư. Mình không biết phải nói gì với họ nữa.",
+   "Nếu ngày mai có ai nhắc lại chuyện đó thì bạn sẽ nói thế nào?"
+  ],
+  "lex": [
+   {
+    "phrase": "voice message",
+    "ipa": "/vɔɪs ˈmesɪdʒ/",
+    "en": "A recorded audio clip sent through a messaging app instead of typed text.",
+    "vi": "Tin nhắn thoại.",
+    "tone": "Neutral",
+    "ex": "She was driving, so she sent a quick voice message to confirm the meeting time.",
+    "exVi": "Cô ấy đang lái xe nên gửi nhanh một tin nhắn thoại để xác nhận giờ họp."
+   },
+   {
+    "phrase": "I can see why",
+    "ipa": "/aɪ kən siː waɪ/",
+    "en": "A supportive expression showing that you understand someone's feelings or reaction.",
+    "vi": "Mình hiểu vì sao bạn thấy vậy.",
+    "tone": "Neutral – Empathetic",
+    "ex": "I can see why you're frustrated after spending the whole morning fixing that spreadsheet.",
+    "exVi": "Mình hiểu vì sao bạn bực mình sau khi mất cả buổi sáng để sửa bảng tính đó."
+   },
+   {
+    "phrase": "upset",
+    "ipa": "/ʌpˈset/",
+    "en": "Unhappy, worried, or disappointed because something unpleasant happened.",
+    "vi": "Buồn bã, khó chịu, bất an.",
+    "tone": "Neutral",
+    "ex": "He looked really upset when he realised his parcel had been sent to the wrong address.",
+    "exVi": "Anh ấy trông rất buồn khi nhận ra bưu kiện của mình bị gửi nhầm địa chỉ."
+   },
+   {
+    "phrase": "keep it to themselves",
+    "ipa": "/kiːp ɪt tə ðəmˈselvz/",
+    "en": "Not to tell anyone else about a private piece of information (dictionary form: keep something to oneself).",
+    "vi": "Giữ kín chuyện đó, không kể cho ai khác.",
+    "tone": "Informal – Neutral",
+    "ex": "We told the project team about the office move early, but asked them to keep it to themselves.",
+    "exVi": "Chúng tôi báo sớm cho nhóm dự án về việc chuyển văn phòng nhưng nhờ mọi người giữ kín."
+   },
+   {
+    "phrase": "bring it up",
+    "ipa": "/brɪŋ ɪt ʌp/",
+    "en": "To mention a subject or start talking about it, especially something awkward or sensitive.",
+    "vi": "Nhắc lại, khơi chuyện đó ra.",
+    "tone": "Neutral – Informal",
+    "ex": "Nobody mentioned the budget mistake during lunch, and I didn't want to bring it up.",
+    "exVi": "Không ai nhắc tới lỗi ngân sách trong bữa trưa, và mình cũng không muốn khơi ra."
+   }
+  ]
+ },
+ "S14": {
+  "qvi": [
+   "Mình trúng tuyển công việc mình ứng tuyển rồi!",
+   "Tháng sau. Điểm trừ duy nhất là mình sẽ phải chuyển chỗ ở.",
+   "Mình thấy buồn vì phải xa bạn bè ở đây.",
+   "Lần trước khi chuyển chỗ ở, điều gì đã giúp bạn sớm ổn định cuộc sống?"
+  ],
+  "lex": [
+   {
+    "phrase": "apply for",
+    "ipa": "/əˈplaɪ fɔː/",
+    "en": "To make a formal request for a job, course, scholarship, or permit.",
+    "vi": "Ứng tuyển, nộp đơn xin (việc làm, học bổng, khóa học).",
+    "tone": "Neutral",
+    "ex": "She decided to apply for a graduate buyer role at a manufacturing company in Dong Nai.",
+    "exVi": "Cô ấy quyết định ứng tuyển vị trí nhân viên thu mua mới tốt nghiệp tại một công ty sản xuất ở Đồng Nai."
+   },
+   {
+    "phrase": "downside",
+    "ipa": "/ˈdaʊnsaɪd/",
+    "en": "The disadvantage or negative aspect of a situation or choice.",
+    "vi": "Mặt hạn chế, điểm trừ, bất lợi.",
+    "tone": "Neutral",
+    "ex": "Working remotely saves commuting time, though the downside is feeling isolated from colleagues.",
+    "exVi": "Làm việc từ xa tiết kiệm thời gian đi lại, nhưng điểm trừ là dễ thấy tách biệt với đồng nghiệp."
+   },
+   {
+    "phrase": "How do you feel about",
+    "ipa": "/haʊ duː juː fiːl əˈbaʊt/",
+    "en": "An open question inviting someone to share their emotions or honest opinion.",
+    "vi": "Bạn cảm thấy thế nào về...?",
+    "tone": "Neutral – Warm",
+    "ex": "How do you feel about taking over the supplier presentation next Tuesday?",
+    "exVi": "Bạn cảm thấy thế nào về việc phụ trách phần trình bày với nhà cung cấp vào thứ Ba tới?"
+   },
+   {
+    "phrase": "I'm sorry to hear that",
+    "ipa": "/aɪm ˈsɒri tə hɪə ðæt/",
+    "en": "A standard expression of sympathy when someone tells you bad or sad news.",
+    "vi": "Mình rất tiếc khi nghe điều đó (thể hiện sự cảm thông).",
+    "tone": "Neutral – Polite",
+    "ex": "I'm sorry to hear that your grandfather isn't well—let me know if you need any help.",
+    "exVi": "Mình rất tiếc khi nghe tin ông của bạn không khỏe — cứ nhắn nếu bạn cần giúp gì nhé."
+   },
+   {
+    "phrase": "settle in",
+    "ipa": "/ˈsetl ɪn/",
+    "en": "To become comfortable and familiar with a new home, city, or workplace.",
+    "vi": "Ổn định cuộc sống, hòa nhập, quen dần với môi trường mới.",
+    "tone": "Neutral",
+    "ex": "It took me about a month to settle in after moving to a new district for work.",
+    "exVi": "Mình mất khoảng một tháng để quen dần sau khi chuyển sang quận mới để đi làm."
+   }
+  ]
+ },
+ "S15": {
+  "qvi": [
+   "Mình nghĩ tụi mình nên tiếp tục học trực tuyến thôi.",
+   "Ít ra tụi mình đỡ phải chạy xe xuyên thành phố.",
+   "Có cách nào kết hợp được cả hai không?",
+   "Nếu lịch học đó không hiệu quả thì bạn sẽ điều chỉnh gì?"
+  ],
+  "lex": [
+   {
+    "phrase": "stick to",
+    "ipa": "/stɪk tuː/",
+    "en": "To continue using or following an existing plan, rule, or method without changing it.",
+    "vi": "Giữ nguyên, kiên trì theo (kế hoạch, cách làm cũ).",
+    "tone": "Neutral – Informal",
+    "ex": "Since the current timetable works well for everyone, let's stick to it until next month.",
+    "exVi": "Vì thời khóa biểu hiện tại phù hợp với mọi người, mình cứ giữ nguyên đến tháng sau nhé."
+   },
+   {
+    "phrase": "I see why",
+    "ipa": "/aɪ siː waɪ/",
+    "en": "Used to acknowledge another person's reasoning before politely giving a different view.",
+    "vi": "Mình hiểu vì sao... (công nhận một phần lý do của đối phương).",
+    "tone": "Neutral – Polite",
+    "ex": "I see why you prefer email for updates, yet a quick call avoids misunderstandings.",
+    "exVi": "Mình hiểu vì sao bạn thích cập nhật qua email, nhưng gọi nhanh một cuộc sẽ tránh hiểu nhầm."
+   },
+   {
+    "phrase": "face to face",
+    "ipa": "/ˌfeɪs tə ˈfeɪs/",
+    "en": "In the same physical room or place, looking directly at each other while talking.",
+    "vi": "Trực tiếp, mặt đối mặt.",
+    "tone": "Neutral",
+    "ex": "Complex price negotiations usually go much more smoothly when we talk face to face.",
+    "exVi": "Những buổi đàm phán giá phức tạp thường diễn ra suôn sẻ hơn nhiều khi trao đổi trực tiếp."
+   },
+   {
+    "phrase": "find it easier to",
+    "ipa": "/faɪnd ɪt ˈiːziə tuː/",
+    "en": "To experience a particular way of doing something as less difficult from personal experience.",
+    "vi": "Thấy dễ hơn khi làm gì đó.",
+    "tone": "Neutral",
+    "ex": "I find it easier to remember new phrases when I practise saying them out loud.",
+    "exVi": "Mình thấy dễ nhớ cụm từ mới hơn khi luyện nói thành tiếng."
+   },
+   {
+    "phrase": "in between",
+    "ipa": "/ˌɪn bɪˈtwiːn/",
+    "en": "During the period of time separating two events, meetings, or sessions.",
+    "vi": "Ở khoảng thời gian giữa hai mốc/buổi đó.",
+    "tone": "Neutral",
+    "ex": "We meet every fortnight and exchange short progress notes in between.",
+    "exVi": "Chúng tôi họp hai tuần một lần và trao đổi ghi chú tiến độ ngắn trong khoảng giữa hai buổi."
+   }
+  ]
+ },
+ "S16": {
+  "qvi": [
+   "Trong các cuộc họp của mình, chỉ có vài người nói là chủ yếu.",
+   "Bạn đang nghĩ đến cách nào?",
+   "Nếu có người không muốn phát biểu thì sao?",
+   "Chúng ta có thể thu hút ý kiến của những người không dự họp được bằng cách nào?"
+  ],
+  "lex": [
+   {
+    "phrase": "do most of the talking",
+    "ipa": "/duː məʊst əv ðə ˈtɔːkɪŋ/",
+    "en": "To speak far more than other people during a conversation or meeting.",
+    "vi": "Nói gần hết buổi / chiếm phần lớn thời lượng nói.",
+    "tone": "Informal – Neutral",
+    "ex": "Good interviewers listen carefully instead of doing most of the talking themselves.",
+    "exVi": "Người phỏng vấn giỏi sẽ lắng nghe kỹ thay vì tự mình nói phần lớn thời gian."
+   },
+   {
+    "phrase": "format",
+    "ipa": "/ˈfɔːmæt/",
+    "en": "The general arrangement, structure, or plan of a meeting, course, or event.",
+    "vi": "Cấu trúc, hình thức tổ chức.",
+    "tone": "Neutral (công sở, sự kiện)",
+    "ex": "Switching to a fifteen-minute stand-up format made our weekly briefings much sharper.",
+    "exVi": "Chuyển sang hình thức họp đứng mười lăm phút giúp buổi giao ban tuần gọn gàng hơn hẳn."
+   },
+   {
+    "phrase": "What do you have in mind",
+    "ipa": "/wɒt duː juː hæv ɪn maɪnd/",
+    "en": "A natural question inviting someone to explain their idea or suggestion in detail.",
+    "vi": "Bạn đang nghĩ đến ý tưởng/phương án nào?",
+    "tone": "Neutral (họp nhóm, trao đổi)",
+    "ex": "You mentioned improving our supplier onboarding—what do you have in mind?",
+    "exVi": "Bạn có nhắc đến việc cải thiện quy trình tiếp nhận nhà cung cấp — bạn đang tính làm thế nào?"
+   },
+   {
+    "phrase": "instead",
+    "ipa": "/ɪnˈsted/",
+    "en": "As an alternative or replacement for something mentioned previously.",
+    "vi": "Thay vào đó.",
+    "tone": "Neutral",
+    "ex": "If the conference room is booked, we can use the small training room instead.",
+    "exVi": "Nếu phòng họp lớn đã kín lịch, chúng ta có thể dùng phòng đào tạo nhỏ thay vào đó."
+   },
+   {
+    "phrase": "attend",
+    "ipa": "/əˈtend/",
+    "en": "To be present at an official event, class, workshop, or meeting.",
+    "vi": "Tham dự, có mặt tại (cuộc họp, hội thảo, sự kiện).",
+    "tone": "Neutral – Formal (công sở)",
+    "ex": "Over forty local logistics managers attended the seminar on green supply chains.",
+    "exVi": "Hơn bốn mươi quản lý logistics trong nước đã tham dự hội thảo về chuỗi cung ứng xanh."
+   }
+  ]
+ },
+ "S17": {
+  "qvi": [
+   "Mình nghĩ tụi mình nên thêm chữ lên tấm áp phích.",
+   "Còn cách nào khác để giải thích ưu đãi này không?",
+   "Bạn có giữ mức giá trên áp phích không?",
+   "Nếu không gian còn ít hơn nữa thì bạn sẽ bỏ bớt phần nào?"
+  ],
+  "lex": [
+   {
+    "phrase": "I see your point",
+    "ipa": "/aɪ siː jɔː pɔɪnt/",
+    "en": "A polite phrase showing you understand someone's argument before stating a concern.",
+    "vi": "Mình hiểu ý của bạn (dùng trước khi góp ý ngược lại).",
+    "tone": "Neutral – Polite (công sở)",
+    "ex": "I see your point about lowering costs, but cheaper boxes might get damaged in transit.",
+    "exVi": "Mình hiểu ý bạn về việc giảm chi phí, nhưng thùng rẻ hơn có thể bị móp méo khi vận chuyển."
+   },
+   {
+    "phrase": "busy",
+    "ipa": "/ˈbɪzi/",
+    "en": "Containing too many colours, words, or visual details, making a design hard to read.",
+    "vi": "Rối mắt, quá nhiều chi tiết (dùng khi nhận xét thiết kế, bố cục).",
+    "tone": "Neutral (thiết kế, thuyết trình)",
+    "ex": "That slide looks a bit busy—let's remove two charts so the main message stands out.",
+    "exVi": "Slide đó trông hơi rối mắt — mình bỏ bớt hai biểu đồ để thông điệp chính nổi bật hơn nhé."
+   },
+   {
+    "phrase": "How else",
+    "ipa": "/haʊ els/",
+    "en": "Used to ask for alternative methods when the first idea may not work.",
+    "vi": "Còn cách nào khác để...?",
+    "tone": "Neutral",
+    "ex": "How else can we notify customers about the holiday schedule without spamming their inbox?",
+    "exVi": "Còn cách nào khác để báo lịch nghỉ lễ cho khách mà không làm đầy hộp thư của họ không?"
+   },
+   {
+    "phrase": "caption",
+    "ipa": "/ˈkæpʃn/",
+    "en": "The short piece of text accompanying a photo, graphic, or social media post.",
+    "vi": "Chú thích ảnh, nội dung đi kèm bài đăng.",
+    "tone": "Neutral (truyền thông, marketing)",
+    "ex": "Keep the image clean and put the registration link in the caption below.",
+    "exVi": "Giữ phần hình ảnh thoáng gọn và đặt đường dẫn đăng ký ở phần chú thích bên dưới."
+   },
+   {
+    "phrase": "leave out",
+    "ipa": "/liːv aʊt/",
+    "en": "To omit or not include a detail, item, or piece of information.",
+    "vi": "Bỏ bớt, không đưa vào, lược bỏ.",
+    "tone": "Neutral",
+    "ex": "To keep the CV to one page, I decided to leave out my high school activities.",
+    "exVi": "Để giữ CV gọn trong một trang, mình quyết định lược bỏ các hoạt động thời cấp ba."
+   }
+  ]
+ },
+ "S18": {
+  "qvi": [
+   "Mình nên chạy chiến dịch vào thứ Hai hay đợi thêm?",
+   "Sao lại bắt đầu bằng việc chạy thử?",
+   "Được thôi. Ai sẽ là người phụ trách chạy thử?",
+   "Kết quả như thế nào sẽ khiến bạn dừng đợt chạy thử sớm?"
+  ],
+  "lex": [
+   {
+    "phrase": "launch the campaign",
+    "ipa": "/lɔːntʃ ðə kæmˈpeɪn/",
+    "en": "To officially start a planned series of marketing, sales, or awareness activities.",
+    "vi": "Khởi chạy / tung ra chiến dịch.",
+    "tone": "Neutral – Formal (marketing, kinh doanh)",
+    "ex": "We plan to launch the campaign two weeks ahead of the national holiday.",
+    "exVi": "Chúng tôi dự định khởi chạy chiến dịch trước kỳ nghỉ lễ hai tuần."
+   },
+   {
+    "phrase": "start with",
+    "ipa": "/stɑːt wɪð/",
+    "en": "To begin a process or plan by taking a specific first step or small version.",
+    "vi": "Bắt đầu bằng, khởi đầu với.",
+    "tone": "Neutral",
+    "ex": "Let's start with a pilot order of 500 units before signing an annual supply contract.",
+    "exVi": "Mình hãy bắt đầu bằng đơn hàng thử 500 sản phẩm trước khi ký hợp đồng cung ứng cả năm."
+   },
+   {
+    "phrase": "That way",
+    "ipa": "/ðæt weɪ/",
+    "en": "Used to explain the practical benefit or result of the action you just suggested.",
+    "vi": "Như vậy thì, bằng cách đó thì.",
+    "tone": "Neutral (họp hành, lập luận)",
+    "ex": "Let's book the truck a day early. That way, we won't risk missing the port cut-off.",
+    "exVi": "Mình đặt xe tải sớm một ngày đi. Như vậy sẽ không lo bị trễ giờ cắt máng ở cảng."
+   },
+   {
+    "phrase": "run the test",
+    "ipa": "/rʌn ðə test/",
+    "en": "To operate, manage, or carry out an experiment or trial.",
+    "vi": "Tiến hành / vận hành đợt chạy thử.",
+    "tone": "Neutral (công sở, kỹ thuật, marketing)",
+    "ex": "Our analyst will run the test across two regions and compare conversion rates.",
+    "exVi": "Chuyên viên phân tích sẽ chạy thử ở hai khu vực và so sánh tỷ lệ chuyển đổi."
+   },
+   {
+    "phrase": "share the results",
+    "ipa": "/ʃeə ðə rɪˈzʌlts/",
+    "en": "To present or send the findings and data from a test, survey, or project to others.",
+    "vi": "Chia sẻ / báo cáo lại kết quả.",
+    "tone": "Neutral (công sở)",
+    "ex": "Once the quality audit finishes, we'll share the results with every department.",
+    "exVi": "Ngay khi đợt kiểm tra chất lượng kết thúc, chúng tôi sẽ chia sẻ kết quả với tất cả phòng ban."
+   }
+  ]
+ },
+ "S19": {
+  "qvi": [
+   "Dạo này thấy bạn trầm lắng quá. Mọi chuyện vẫn ổn chứ?",
+   "Do lớp học buổi tối hay do công việc tình nguyện thế?",
+   "Nếu tạm nghỉ một trong hai việc thì có đỡ hơn không?",
+   "Bạn có thể giao bớt việc gì thay vì bỏ hẳn một hoạt động?"
+  ],
+  "lex": [
+   {
+    "phrase": "take on",
+    "ipa": "/teɪk ɒn/",
+    "en": "To accept a new task, project, or responsibility.",
+    "vi": "Nhận thêm (việc, trách nhiệm, dự án).",
+    "tone": "Neutral",
+    "ex": "I shouldn't have taken on two freelance projects while preparing for my final exams.",
+    "exVi": "Lẽ ra mình không nên nhận thêm hai dự án tự do trong lúc ôn thi cuối kỳ."
+   },
+   {
+    "phrase": "to be honest",
+    "ipa": "/tə biː ˈɒnɪst/",
+    "en": "Used to introduce a candid, personal admission or frank opinion.",
+    "vi": "Thú thật là, nói thật lòng thì.",
+    "tone": "Informal – Neutral",
+    "ex": "To be honest, I felt nervous during my first mock interview, but the feedback really helped.",
+    "exVi": "Thú thật là buổi phỏng vấn thử đầu tiên mình khá run, nhưng phần nhận xét lại rất hữu ích."
+   },
+   {
+    "phrase": "fall behind",
+    "ipa": "/fɔːl bɪˈhaɪnd/",
+    "en": "To fail to keep up with a schedule, workload, or expected pace.",
+    "vi": "Bị tụt lại, bị chậm tiến độ.",
+    "tone": "Neutral",
+    "ex": "Because two staff were off sick, the warehouse fell behind on packing export orders.",
+    "exVi": "Do hai nhân viên nghỉ ốm, kho bị chậm tiến độ đóng gói đơn hàng xuất khẩu."
+   },
+   {
+    "phrase": "bring that up",
+    "ipa": "/brɪŋ ðæt ʌp/",
+    "en": "To raise a sensitive topic or request in conversation (dictionary form: bring something up).",
+    "vi": "Mở lời đề cập chuyện đó, nêu vấn đề đó ra.",
+    "tone": "Neutral – Conversational",
+    "ex": "I know the deadline is tight, so I'm going to bring that up at tomorrow's check-in.",
+    "exVi": "Mình biết thời hạn khá gấp, nên ngày mai họp cập nhật mình sẽ nêu vấn đề đó ra."
+   },
+   {
+    "phrase": "delegate",
+    "ipa": "/ˈdelɪɡeɪt/",
+    "en": "To give part of your work or responsibility to another team member.",
+    "vi": "Ủy quyền, giao bớt việc cho người khác.",
+    "tone": "Neutral – Formal (quản lý, làm việc nhóm)",
+    "ex": "Learning to delegate routine data entry freed up four hours a week for planning.",
+    "exVi": "Biết cách giao bớt phần nhập liệu định kỳ giúp tôi dư ra bốn tiếng mỗi tuần cho việc lập kế hoạch."
+   }
+  ]
+ },
+ "S20": {
+  "qvi": [
+   "Bạn cùng phòng của mình cứ rủ bạn bè sang chơi vào các tối trong tuần suốt.",
+   "Mình không muốn bạn ấy cảm thấy mất tự nhiên ngay trong nhà của mình.",
+   "Nếu là bạn thì bạn sẽ diễn đạt thế nào?",
+   "Bạn sẽ phản ứng ra sao nếu bạn cùng nhà cho rằng yêu cầu đó không công bằng?"
+  ],
+  "lex": [
+   {
+    "phrase": "Have you considered",
+    "ipa": "/hæv juː kənˈsɪdəd/",
+    "en": "A gentle, diplomatic way to suggest an idea (followed by an -ing verb or noun).",
+    "vi": "Bạn đã cân nhắc đến việc... chưa?",
+    "tone": "Neutral – Polite (góp ý khéo léo)",
+    "ex": "Have you considered consolidating orders from two vendors to save on delivery fees?",
+    "exVi": "Bạn đã cân nhắc việc gom đơn từ hai nhà cung cấp để tiết kiệm phí giao hàng chưa?"
+   },
+   {
+    "phrase": "unwelcome",
+    "ipa": "/ʌnˈwelkəm/",
+    "en": "Not wanted or made to feel uncomfortable in a place or situation.",
+    "vi": "Không được chào đón, thấy lạc lõng / mất tự nhiên.",
+    "tone": "Neutral",
+    "ex": "We always greet new interns warmly on day one so nobody feels unwelcome.",
+    "exVi": "Chúng tôi luôn đón tiếp thực tập sinh mới nồng nhiệt ngay ngày đầu để không ai thấy lạc lõng."
+   },
+   {
+    "phrase": "In that case",
+    "ipa": "/ɪn ðæt keɪs/",
+    "en": "Used to introduce a logical response or adjustment based on what the other person just said.",
+    "vi": "Nếu vậy thì / Trong trường hợp đó thì.",
+    "tone": "Neutral",
+    "ex": "The air freight rate doubled this week? In that case, let's check sea freight options.",
+    "exVi": "Cước hàng không tuần này tăng gấp đôi à? Nếu vậy thì mình kiểm tra phương án đường biển nhé."
+   },
+   {
+    "phrase": "How would you put it?",
+    "ipa": "/haʊ wʊd juː pʊt ɪt/",
+    "en": "A natural question asking how someone would phrase a delicate message in words.",
+    "vi": "Nếu là bạn, bạn sẽ diễn đạt câu đó thế nào?",
+    "tone": "Neutral – Conversational",
+    "ex": "I need to turn down their price increase politely—how would you put it in an email?",
+    "exVi": "Mình cần từ chối đề nghị tăng giá của họ một cách lịch sự — bạn sẽ diễn đạt trong email thế nào?"
+   },
+   {
+    "phrase": "keep it down",
+    "ipa": "/kiːp ɪt daʊn/",
+    "en": "To make less noise or speak more quietly.",
+    "vi": "Giữ trật tự, nói nhỏ lại, giảm tiếng ồn.",
+    "tone": "Informal – Neutral",
+    "ex": "Could you please keep it down near the meeting room? They're recording a client call.",
+    "exVi": "Mọi người gần phòng họp nói nhỏ một chút được không? Bên trong đang ghi âm cuộc gọi khách hàng."
+   }
+  ]
+ },
+ "S21": {
+  "qvi": [
+   "Bạn có muốn đăng ký gói thành viên theo năm của bên mình không?",
+   "Các lớp học nhóm đã bao gồm sẵn, nhưng tập với huấn luyện viên riêng sẽ tính thêm phí.",
+   "Không, nhưng bên mình cần báo trước một tháng nếu bạn muốn hủy.",
+   "Mức phí hằng tháng thấp hơn có khiến một hợp đồng dài hạn trở nên đáng chọn không?"
+  ],
+  "lex": [
+   {
+    "phrase": "sign up for",
+    "ipa": "/saɪn ʌp fɔː/",
+    "en": "To officially register or join a service, membership, course, or event.",
+    "vi": "Đăng ký tham gia (gói dịch vụ, khóa học, sự kiện).",
+    "tone": "Neutral – Informal",
+    "ex": "Before you sign up for a software subscription, check whether it renews automatically.",
+    "exVi": "Trước khi đăng ký gói phần mềm, hãy kiểm tra xem nó có tự động gia hạn không."
+   },
+   {
+    "phrase": "commit",
+    "ipa": "/kəˈmɪt/",
+    "en": "To make a firm promise or binding agreement to a plan, contract, or purchase.",
+    "vi": "Cam kết, chốt chắc, gắn bó (với hợp đồng, kế hoạch).",
+    "tone": "Neutral – Formal",
+    "ex": "Let's test the product samples thoroughly before we commit to a twelve-month contract.",
+    "exVi": "Mình hãy kiểm tra kỹ hàng mẫu trước khi cam kết ký hợp đồng mười hai tháng."
+   },
+   {
+    "phrase": "clarify",
+    "ipa": "/ˈklærəfaɪ/",
+    "en": "To make a rule, condition, or statement clearer and easier to understand.",
+    "vi": "Làm rõ, giải thích rõ ràng hơn.",
+    "tone": "Formal – Neutral (công sở, hợp đồng)",
+    "ex": "Could you clarify whether customs clearance is included in your DDP quotation?",
+    "exVi": "Anh có thể làm rõ liệu thủ tục hải quan đã nằm trong báo giá DDP của bên anh chưa?"
+   },
+   {
+    "phrase": "minimum term",
+    "ipa": "/ˈmɪnɪməm tɜːm/",
+    "en": "The shortest period of time you must stay in a contract or membership.",
+    "vi": "Thời hạn cam kết tối thiểu (của hợp đồng, gói dịch vụ).",
+    "tone": "Formal – Neutral (hợp đồng, dịch vụ)",
+    "ex": "Our office internet provider requires a minimum term of six months for business accounts.",
+    "exVi": "Nhà mạng văn phòng yêu cầu thời hạn cam kết tối thiểu sáu tháng đối với gói doanh nghiệp."
+   },
+   {
+    "phrase": "give notice",
+    "ipa": "/ɡɪv ˈnəʊtɪs/",
+    "en": "To formally inform someone in advance that you intend to cancel a contract or leave a job.",
+    "vi": "Thông báo trước (khi hủy hợp đồng, nghỉ việc, trả nhà).",
+    "tone": "Formal – Neutral",
+    "ex": "Tenants must give at least thirty days' notice before moving out of the apartment.",
+    "exVi": "Người thuê nhà phải báo trước ít nhất ba mươi ngày trước khi chuyển khỏi căn hộ."
+   }
+  ]
+ },
+ "S22": {
+  "qvi": [
+   "Tại sao lượt đăng ký sáng nay lại giảm mạnh như vậy?",
+   "Như vậy nghĩa là chúng ta đã mất toàn bộ lượt đăng ký sáng nay sao?",
+   "Chúng ta đang làm gì để hạn chế ảnh hưởng?",
+   "Bạn sẽ xác định những người đã thử đăng ký nhưng không thành công bằng cách nào?"
+  ],
+  "lex": [
+   {
+    "phrase": "sharply",
+    "ipa": "/ˈʃɑːpli/",
+    "en": "Suddenly and by a large amount (often used with verbs like drop, fall, or rise).",
+    "vi": "Mạnh, đột ngột (dùng khi mô tả số liệu tăng/giảm).",
+    "tone": "Neutral – Formal (báo cáo, phân tích dữ liệu)",
+    "ex": "Container freight rates rose sharply after bad weather delayed vessels at key ports.",
+    "exVi": "Giá cước container tăng mạnh sau khi thời tiết xấu làm tàu bị trễ tại các cảng chính."
+   },
+   {
+    "phrase": "Not necessarily",
+    "ipa": "/nɒt ˌnesəˈserəli/",
+    "en": "A cautious reply meaning something might not be true, even if it seems likely.",
+    "vi": "Chưa chắc đã vậy / Không nhất thiết phải như thế.",
+    "tone": "Neutral – Professional (công sở)",
+    "ex": "Does a higher quote mean better quality? — Not necessarily; we need to inspect the specs.",
+    "exVi": "Báo giá cao hơn có đồng nghĩa chất lượng tốt hơn không? — Chưa chắc; mình cần kiểm tra thông số kỹ thuật."
+   },
+   {
+    "phrase": "come through",
+    "ipa": "/kʌm θruː/",
+    "en": "To arrive or be received successfully, such as a message, payment, or order.",
+    "vi": "Được chuyển tới, ghi nhận thành công (đơn hàng, thanh toán, dữ liệu).",
+    "tone": "Neutral (công sở)",
+    "ex": "Please let me know as soon as the bank transfer comes through so we can release the goods.",
+    "exVi": "Vui lòng báo tôi ngay khi khoản chuyển khoản tới tài khoản để bên tôi xuất hàng."
+   },
+   {
+    "phrase": "limit the impact",
+    "ipa": "/ˈlɪmɪt ði ˈɪmpækt/",
+    "en": "To take quick action so that a problem causes as little damage or disruption as possible.",
+    "vi": "Hạn chế tác động / giảm thiểu ảnh hưởng xấu.",
+    "tone": "Formal – Neutral (xử lý sự cố, quản trị rủi ro)",
+    "ex": "Splitting orders across two suppliers helps limit the impact if one factory faces a shutdown.",
+    "exVi": "Chia đơn hàng cho hai nhà cung cấp giúp giảm thiểu ảnh hưởng nếu một nhà máy phải dừng hoạt động."
+   },
+   {
+    "phrase": "backup",
+    "ipa": "/ˈbækʌp/",
+    "en": "An extra copy, plan, or system kept ready to use if the main one fails.",
+    "vi": "Phương án dự phòng, bản sao lưu.",
+    "tone": "Neutral (công sở, vận hành)",
+    "ex": "Always keep a backup carrier on your approved list before peak shipping season starts.",
+    "exVi": "Luôn giữ sẵn một đơn vị vận tải dự phòng trong danh sách duyệt trước khi vào mùa cao điểm."
+   }
+  ]
+ },
+ "S23": {
+  "qvi": [
+   "Địa điểm vẫn còn trống, nhưng phần lắp đặt sẽ tính thêm phí.",
+   "Phần lớn là chi phí cho đội ngũ đến lắp đặt từ tối hôm trước.",
+   "Bên tôi có thể làm vậy, với điều kiện có thể vào địa điểm trước 6 giờ sáng.",
+   "Nếu không thể vào trước 8 giờ thì bạn sẽ cắt giảm hạng mục nào?"
+  ],
+  "lex": [
+   {
+    "phrase": "cost extra",
+    "ipa": "/kɒst ˈekstrə/",
+    "en": "To require an additional payment beyond the basic quoted price.",
+    "vi": "Tính thêm phí, tốn thêm tiền ngoài giá gốc.",
+    "tone": "Neutral",
+    "ex": "Express delivery and weekend unloading both cost extra under this carrier's tariff.",
+    "exVi": "Giao hàng hỏa tốc và bốc dỡ cuối tuần đều bị tính thêm phí theo biểu giá của hãng vận tải này."
+   },
+   {
+    "phrase": "break down",
+    "ipa": "/breɪk daʊn/",
+    "en": "To separate a total cost, figure, or complex process into smaller detailed parts.",
+    "vi": "Tách nhỏ, bóc tách chi tiết từng khoản mục.",
+    "tone": "Neutral – Formal (thương lượng, phân tích chi phí)",
+    "ex": "Before approving the invoice, we asked the forwarder to break down the local port fees.",
+    "exVi": "Trước khi duyệt hóa đơn, chúng tôi yêu cầu bên giao nhận bóc tách chi tiết các phí tại cảng."
+   },
+   {
+    "phrase": "additional charges",
+    "ipa": "/əˈdɪʃənl ˈtʃɑːdʒɪz/",
+    "en": "Extra fees added on top of the main price for special services or conditions.",
+    "vi": "Các khoản phí phát sinh / phụ phí.",
+    "tone": "Formal – Neutral (báo giá, hợp đồng)",
+    "ex": "Please confirm in writing that there are no hidden or additional charges upon arrival.",
+    "exVi": "Vui lòng xác nhận bằng văn bản rằng sẽ không có chi phí ẩn hay phụ phí nào khi hàng cập cảng."
+   },
+   {
+    "phrase": "provided",
+    "ipa": "/prəˈvaɪdɪd/",
+    "en": "On the condition that; only if a specific requirement is met.",
+    "vi": "Với điều kiện là, miễn là.",
+    "tone": "Formal – Neutral (đàm phán, hợp đồng)",
+    "ex": "We can offer a five per cent discount, provided you confirm the full order by Friday.",
+    "exVi": "Chúng tôi có thể giảm năm phần trăm, với điều kiện bên anh xác nhận toàn bộ đơn hàng trước thứ Sáu."
+   },
+   {
+    "phrase": "revise the quote",
+    "ipa": "/rɪˈvaɪz ðə kwəʊt/",
+    "en": "To update and reissue a price estimate after changing quantities, scope, or terms.",
+    "vi": "Điều chỉnh / cập nhật lại bảng báo giá.",
+    "tone": "Neutral – Formal (thu mua, kinh doanh)",
+    "ex": "Once we removed the rush delivery option, the vendor agreed to revise the quote.",
+    "exVi": "Sau khi chúng tôi bỏ tùy chọn giao gấp, nhà cung cấp đồng ý cập nhật lại bảng báo giá."
+   }
+  ]
+ },
+ "S24": {
+  "qvi": [
+   "Bên thiết kế cứ đổi bố cục vào phút chót suốt thôi.",
+   "Hôm qua khách hàng mới yêu cầu tụi mình thêm logo nhà tài trợ.",
+   "Đúng thế. Tụi mình không thể cứ để lỡ hạn in ấn mãi được.",
+   "Nếu hai nhóm vẫn chưa thống nhất được thì ai sẽ là người đưa ra quyết định cuối cùng?"
+  ],
+  "lex": [
+   {
+    "phrase": "at the last minute",
+    "ipa": "/ət ðə lɑːst ˈmɪnɪt/",
+    "en": "At the latest possible moment, leaving very little time to prepare or react.",
+    "vi": "Vào phút chót, sát giờ mới làm/đổi.",
+    "tone": "Neutral",
+    "ex": "Changing the packaging artwork at the last minute usually causes costly production delays.",
+    "exVi": "Thay đổi thiết kế bao bì vào phút chót thường gây trễ sản xuất rất tốn kém."
+   },
+   {
+    "phrase": "prompt",
+    "ipa": "/prɒmpt/",
+    "en": "To cause someone to take a particular action or make a decision.",
+    "vi": "Thúc đẩy, dẫn tới, là nguyên nhân khiến (ai đó làm gì).",
+    "tone": "Formal – Neutral",
+    "ex": "Several customer complaints prompted the team to review the entire delivery checklist.",
+    "exVi": "Một vài phàn nàn từ khách hàng đã khiến cả nhóm rà soát lại toàn bộ bảng kiểm giao hàng."
+   },
+   {
+    "phrase": "Is that fair?",
+    "ipa": "/ɪz ðæt feə/",
+    "en": "A diplomatic check asking whether your summary or proposal sounds balanced and accurate.",
+    "vi": "Mình tóm tắt/đề xuất vậy có hợp lý và công bằng không?",
+    "tone": "Neutral – Professional (điều phối, hòa giải)",
+    "ex": "So sales will send forecasts on Monday and warehouse will confirm stock by Tuesday—is that fair?",
+    "exVi": "Vậy phòng kinh doanh gửi dự báo vào thứ Hai còn kho xác nhận tồn vào thứ Ba — như vậy hợp lý chứ?"
+   },
+   {
+    "phrase": "cut-off",
+    "ipa": "/ˈkʌt ɒf/",
+    "en": "A strict final time or point after which requests, changes, or entries are no longer accepted.",
+    "vi": "Mốc khóa sổ / hạn chót tiếp nhận yêu cầu.",
+    "tone": "Neutral – Professional (vận hành, logistics, công sở)",
+    "ex": "Any purchase requests submitted after the 4 p.m. cut-off will be processed the next morning.",
+    "exVi": "Mọi yêu cầu mua hàng gửi sau mốc 4 giờ chiều sẽ được xử lý vào sáng hôm sau."
+   },
+   {
+    "phrase": "make the final call",
+    "ipa": "/meɪk ðə ˈfaɪnl kɔːl/",
+    "en": "To have the authority to make the ultimate decision when opinions differ.",
+    "vi": "Đưa ra quyết định cuối cùng / chốt hạ.",
+    "tone": "Neutral – Conversational (công sở)",
+    "ex": "Both teams gave strong arguments, so the operations director had to make the final call.",
+    "exVi": "Cả hai nhóm đều có lý lẽ thuyết phục, nên giám đốc vận hành phải đưa ra quyết định cuối cùng."
+   }
+  ]
+ },
+ "S25": {
+  "qvi": [
+   "Ai cũng có vẻ mê bộ phim đó. Phim có hay đúng như lời đồn không?",
+   "Có điểm nào bạn thấy chưa ổn?",
+   "Bạn vẫn sẽ khuyên người khác đi xem chứ?",
+   "Nếu là đạo diễn, bạn sẽ bảo vệ cái kết của bộ phim đó như thế nào?"
+  ],
+  "lex": [
+   {
+    "phrase": "live up to the hype",
+    "ipa": "/lɪv ʌp tə ðə haɪp/",
+    "en": "To be as impressive or enjoyable as all the public praise and excitement promised.",
+    "vi": "Hay / xứng đáng đúng như lời đồn thổi và sự tung hô.",
+    "tone": "Informal – Neutral",
+    "ex": "Everyone talked about that new coffee roastery for months, and it really lived up to the hype.",
+    "exVi": "Mọi người bàn tán về tiệm rang cà phê mới đó mấy tháng trời, và chất lượng đúng thật như lời đồn."
+   },
+   {
+    "phrase": "convinced by",
+    "ipa": "/kənˈvɪnst baɪ/",
+    "en": "Persuaded to believe or feel satisfied by an argument, story, or piece of evidence.",
+    "vi": "Bị thuyết phục bởi (cốt truyện, lập luận, số liệu).",
+    "tone": "Neutral",
+    "ex": "I wasn't completely convinced by the vendor's forecast, so I asked for last year's data.",
+    "exVi": "Tôi chưa hoàn toàn bị thuyết phục bởi dự báo của nhà cung cấp nên đã xin thêm số liệu năm ngoái."
+   },
+   {
+    "phrase": "work for you",
+    "ipa": "/wɜːk fə juː/",
+    "en": "To feel effective, satisfying, or suitable from your personal point of view.",
+    "vi": "Ổn với bạn / thuyết phục được bạn / phù hợp với bạn.",
+    "tone": "Informal – Neutral",
+    "ex": "The soundtrack was brilliant, though the comic relief didn't really work for me.",
+    "exVi": "Nhạc phim rất xuất sắc, dù những đoạn hài hước không thực sự hợp gu mình lắm."
+   },
+   {
+    "phrase": "feel rushed",
+    "ipa": "/fiːl rʌʃt/",
+    "en": "To seem hurried, incomplete, or done too quickly without enough care or buildup.",
+    "vi": "Có cảm giác vội vàng, gấp gáp, làm chưa tới.",
+    "tone": "Neutral",
+    "ex": "Because we only had twenty minutes for Q&A, the end of the workshop felt rushed.",
+    "exVi": "Vì phần hỏi đáp chỉ có hai mươi phút nên đoạn cuối buổi hội thảo có cảm giác hơi vội."
+   },
+   {
+    "phrase": "given",
+    "ipa": "/ˈɡɪvn/",
+    "en": "Considering or taking into account a particular fact or context.",
+    "vi": "Xét đến việc, nếu tính đến bối cảnh là.",
+    "tone": "Neutral – Formal",
+    "ex": "The team delivered impressive accuracy, given how little time they had to clean the data.",
+    "exVi": "Cả nhóm đạt độ chính xác rất ấn tượng, xét đến việc họ có rất ít thời gian để làm sạch dữ liệu."
+   }
+  ]
+ },
+ "S26": {
+  "qvi": [
+   "Xin lỗi, mình vẫn đang nghe mà. Mình chỉ cần trả lời tin nhắn này thôi.",
+   "Mình không thể vừa theo dõi câu chuyện vừa nhắn tin cùng lúc được sao?",
+   "Cho mình hai phút thôi, rồi mình cất điện thoại ngay.",
+   "Bạn sẽ cho phép ngoại lệ nào đối với quy tắc không dùng điện thoại?"
+  ],
+  "lex": [
+   {
+    "phrase": "lose my train of thought",
+    "ipa": "/luːz maɪ treɪn əv θɔːt/",
+    "en": "To forget what you were saying or planning to say next because of an interruption.",
+    "vi": "Bị đứt mạch suy nghĩ, quên mất mình đang định nói gì.",
+    "tone": "Neutral – Conversational",
+    "ex": "Every time a loud notification pops up during a presentation, I lose my train of thought.",
+    "exVi": "Mỗi lần có thông báo kêu to giữa lúc thuyết trình là mình lại bị đứt mạch suy nghĩ."
+   },
+   {
+    "phrase": "follow the conversation",
+    "ipa": "/ˈfɒləʊ ðə ˌkɒnvəˈseɪʃn/",
+    "en": "To listen carefully and keep track of what people are saying.",
+    "vi": "Theo kịp, nắm bắt mạch cuộc trò chuyện.",
+    "tone": "Neutral",
+    "ex": "It was so noisy in the café that I struggled to follow the conversation.",
+    "exVi": "Trong quán cà phê ồn quá nên mình rất khó theo kịp câu chuyện."
+   },
+   {
+    "phrase": "I'd rather",
+    "ipa": "/aɪd ˈrɑːðə/",
+    "en": "A polite, calm way to state what you would prefer to do instead of another option.",
+    "vi": "Mình thích... hơn / Mình muốn... hơn (nêu lựa chọn nhẹ nhàng).",
+    "tone": "Neutral – Polite",
+    "ex": "I'd rather review the contract carefully tomorrow morning than rush through it tonight.",
+    "exVi": "Mình muốn đọc kỹ hợp đồng vào sáng mai hơn là xem vội tối nay."
+   },
+   {
+    "phrase": "put it away",
+    "ipa": "/pʊt ɪt əˈweɪ/",
+    "en": "To put an object out of sight in a bag, pocket, or drawer so it is no longer in use.",
+    "vi": "Cất nó đi (vào túi, ngăn kéo).",
+    "tone": "Neutral",
+    "ex": "Once the briefing began, everyone silenced their laptops and put their phones away.",
+    "exVi": "Khi buổi họp bắt đầu, mọi người tắt tiếng máy tính và cất hết điện thoại đi."
+   },
+   {
+    "phrase": "That works",
+    "ipa": "/ðæt wɜːks/",
+    "en": "A brief, natural way to agree to a suggested time, plan, or compromise.",
+    "vi": "Được đấy / Cách đó ổn đấy.",
+    "tone": "Informal – Neutral (giao tiếp hằng ngày, công sở thân thiện)",
+    "ex": "Shall we move our call to 3:30 so you can finish your class first? — Yes, that works.",
+    "exVi": "Mình dời cuộc gọi sang 3 giờ 30 để bạn học xong trước nhé? — Ừ, vậy ổn đấy."
+   }
+  ]
+ },
+ "S27": {
+  "qvi": [
+   "Mình chỉ còn hai chỗ thôi. Có nên mời cả nhóm không?",
+   "Nếu chỉ mời hai người trong số họ thì có ngại không?",
+   "Vậy bạn gợi ý cách nào khác?",
+   "Bạn sẽ xử lý thế nào nếu có người cảm thấy bị bỏ rơi?"
+  ],
+  "lex": [
+   {
+    "phrase": "over the limit",
+    "ipa": "/ˈəʊvə ðə ˈlɪmɪt/",
+    "en": "Exceeding the maximum permitted number, weight, budget, or capacity.",
+    "vi": "Vượt quá giới hạn cho phép.",
+    "tone": "Neutral",
+    "ex": "Adding two extra pallets would put the truck over the legal weight limit.",
+    "exVi": "Chất thêm hai pallet nữa sẽ khiến xe tải vượt quá tải trọng cho phép."
+   },
+   {
+    "phrase": "awkward",
+    "ipa": "/ˈɔːkwəd/",
+    "en": "Causing embarrassment, discomfort, or social difficulty.",
+    "vi": "Ngại ngùng, khó xử, gượng gạo.",
+    "tone": "Neutral",
+    "ex": "It felt awkward turning down the invitation, so I explained my schedule honestly.",
+    "exVi": "Từ chối lời mời hơi ngại một chút, nên mình đã giải thích thẳng lịch trình của mình."
+   },
+   {
+    "phrase": "look as though",
+    "ipa": "/lʊk əz ðəʊ/",
+    "en": "To give the impression or appearance that something is true, even if unintentionally.",
+    "vi": "Trông có vẻ như là, khiến người khác dễ hiểu là.",
+    "tone": "Neutral",
+    "ex": "If we don't reply before Friday, it might look as though we're no longer interested.",
+    "exVi": "Nếu không phản hồi trước thứ Sáu, trông sẽ có vẻ như chúng ta không còn quan tâm nữa."
+   },
+   {
+    "phrase": "pick favourites",
+    "ipa": "/pɪk ˈfeɪvərɪts/",
+    "en": "To treat certain people better than others unfairly based on personal preference.",
+    "vi": "Thiên vị, chọn người mình thích hơn.",
+    "tone": "Informal – Neutral",
+    "ex": "Using a clear scoring matrix ensures our buyer never appears to be picking favourites.",
+    "exVi": "Dùng bảng chấm điểm rõ ràng giúp nhân viên thu mua không bao giờ bị nghĩ là thiên vị."
+   },
+   {
+    "phrase": "feel left out",
+    "ipa": "/fiːl left aʊt/",
+    "en": "To feel sad or ignored because you were not included in a group or activity.",
+    "vi": "Cảm thấy bị cho ra rìa, bị bỏ rơi, không được tham gia cùng.",
+    "tone": "Neutral",
+    "ex": "Make sure to copy the remote teammates on the update so nobody feels left out.",
+    "exVi": "Nhớ gửi bản cập nhật cho cả các đồng nghiệp làm từ xa để không ai cảm thấy bị bỏ quên."
+   }
+  ]
+ },
+ "S28": {
+  "qvi": [
+   "Xu hướng này đang phủ sóng khắp nơi. Mình dùng nó cho đợt ra mắt đi.",
+   "Đối thủ của chúng ta đã thu về hàng nghìn lượt xem nhờ xu hướng đó đấy.",
+   "Chưa biết. Ý bạn là mình nên bỏ luôn ý tưởng này sao?",
+   "Tiêu chí nào sẽ được coi là một phép so sánh công bằng giữa hai video?"
+  ],
+  "lex": [
+   {
+    "phrase": "reach the right people",
+    "ipa": "/riːtʃ ðə raɪt ˈpiːpl/",
+    "en": "To succeed in communicating with the specific target audience you want to attract.",
+    "vi": "Tiếp cận đúng nhóm đối tượng mục tiêu.",
+    "tone": "Neutral (marketing, kinh doanh)",
+    "ex": "A smaller trade journal can sometimes reach the right people better than a viral post.",
+    "exVi": "Một tạp chí chuyên ngành nhỏ đôi khi tiếp cận đúng đối tượng tốt hơn một bài đăng viral."
+   },
+   {
+    "phrase": "competitor",
+    "ipa": "/kəmˈpetɪtə/",
+    "en": "Another company or organisation selling similar products or services in the same market.",
+    "vi": "Đối thủ cạnh tranh.",
+    "tone": "Neutral – Formal (kinh doanh)",
+    "ex": "Our main competitor lowered its shipping fees, so we need to review our service offering.",
+    "exVi": "Đối thủ chính của chúng ta vừa hạ phí giao hàng, nên mình cần xem lại gói dịch vụ hiện tại."
+   },
+   {
+    "phrase": "drop the idea",
+    "ipa": "/drɒp ði aɪˈdɪə/",
+    "en": "To decide to abandon or stop pursuing a plan or suggestion.",
+    "vi": "Bỏ ý tưởng đó, không theo đuổi kế hoạch đó nữa.",
+    "tone": "Neutral – Conversational",
+    "ex": "After seeing the customs duties involved, we decided to drop the idea of importing directly.",
+    "exVi": "Sau khi xem mức thuế nhập khẩu liên quan, chúng tôi quyết định bỏ ý định tự nhập trực tiếp."
+   },
+   {
+    "phrase": "test it against",
+    "ipa": "/test ɪt əˈɡenst/",
+    "en": "To compare one option directly with another in a trial to see which performs better.",
+    "vi": "Thử nghiệm đối chứng / so sánh thử với một phương án khác.",
+    "tone": "Neutral – Professional (công sở, phân tích)",
+    "ex": "Before rolling out the new email template, let's test it against our current one for a week.",
+    "exVi": "Trước khi áp dụng mẫu email mới đại trà, mình hãy chạy thử đối chứng với mẫu cũ trong một tuần."
+   },
+   {
+    "phrase": "fair comparison",
+    "ipa": "/feə kəmˈpærɪsn/",
+    "en": "An evaluation made under equal, consistent conditions so the result is reliable.",
+    "vi": "Sự so sánh công bằng, khách quan (cùng mặt bằng điều kiện).",
+    "tone": "Neutral – Formal",
+    "ex": "To make a fair comparison between suppliers, convert every quote to the same Incoterms.",
+    "exVi": "Để so sánh công bằng giữa các nhà cung cấp, hãy quy đổi mọi báo giá về cùng một điều kiện Incoterms."
+   }
+  ]
+ },
+ "S29": {
+  "qvi": [
+   "Chúng ta nên tổ chức hội thảo trực tuyến hay trực tiếp?",
+   "Mình có thể làm song song cả hai hình thức cùng lúc không?",
+   "Với ngân sách hiện tại thì bạn sẽ chọn phương án nào?",
+   "Nếu ngân sách vẫn giữ nguyên thì điều gì sẽ khiến bạn thay đổi quyết định?"
+  ],
+  "lex": [
+   {
+    "phrase": "cut costs",
+    "ipa": "/kʌt kɒsts/",
+    "en": "To reduce the amount of money a business or project spends.",
+    "vi": "Cắt giảm chi phí.",
+    "tone": "Neutral – Formal (kinh doanh, thu mua)",
+    "ex": "Negotiating annual volume discounts helped the purchasing team cut costs by eight per cent.",
+    "exVi": "Đàm phán chiết khấu theo sản lượng năm đã giúp đội thu mua cắt giảm tám phần trăm chi phí."
+   },
+   {
+    "phrase": "hands-on",
+    "ipa": "/ˌhændz ˈɒn/",
+    "en": "Involving active practical participation rather than just listening or reading theory.",
+    "vi": "Thực hành trực tiếp, cầm tay chỉ việc, mang tính thực tế cao.",
+    "tone": "Neutral (đào tạo, công sở)",
+    "ex": "Graduates gain confidence much faster through hands-on Excel exercises than lectures alone.",
+    "exVi": "Sinh viên mới ra trường tự tin nhanh hơn nhiều nhờ bài tập Excel thực hành thay vì chỉ nghe giảng."
+   },
+   {
+    "phrase": "We could, although",
+    "ipa": "/wiː kʊd ɔːlˈðəʊ/",
+    "en": "A balanced way to admit an option is feasible while introducing an important trade-off.",
+    "vi": "Mình cũng có thể làm vậy, tuy nhiên...",
+    "tone": "Neutral – Professional (thảo luận, cân nhắc)",
+    "ex": "We could ship by air, although that would use up almost half of our monthly logistics budget.",
+    "exVi": "Chúng ta có thể đi đường hàng không, tuy nhiên cách đó sẽ ngốn gần nửa ngân sách logistics tháng này."
+   },
+   {
+    "phrase": "go for",
+    "ipa": "/ɡəʊ fɔː/",
+    "en": "To choose or select a particular option from several possibilities.",
+    "vi": "Chọn, nghiêng về (một phương án).",
+    "tone": "Informal – Neutral",
+    "ex": "Between the two warehouse locations, I'd go for the one closer to Cat Lai Port.",
+    "exVi": "Giữa hai vị trí kho đó, mình sẽ chọn kho gần cảng Cát Lái hơn."
+   },
+   {
+    "phrase": "current budget",
+    "ipa": "/ˈkʌrənt ˈbʌdʒɪt/",
+    "en": "The amount of money presently approved and available for a project or period.",
+    "vi": "Ngân sách hiện tại.",
+    "tone": "Neutral – Formal (công sở, tài chính)",
+    "ex": "Upgrading all ten scanners won't fit within our current budget, so let's replace five first.",
+    "exVi": "Nâng cấp cả mười máy quét không đủ trong ngân sách hiện tại, nên mình thay trước năm máy nhé."
+   }
+  ]
+ },
+ "S30": {
+  "qvi": [
+   "Có gì thay đổi sau khi chúng ta chạy loạt quảng cáo mới?",
+   "Vậy là quảng cáo mang lại toàn bộ hai mươi lượt đăng ký tăng thêm đó sao?",
+   "Bạn sẽ kiểm tra những gì trước khi tăng ngân sách?",
+   "Hiện tại bạn có tăng ngân sách quảng cáo không? Bạn sẽ cần những bằng chứng gì?"
+  ],
+  "lex": [
+   {
+    "phrase": "rise from",
+    "ipa": "/raɪz frɒm/",
+    "en": "To increase from one stated figure or level to a higher one.",
+    "vi": "Tăng từ (mức nào lên mức nào).",
+    "tone": "Neutral – Formal (báo cáo số liệu)",
+    "ex": "Our on-time delivery rate rose from 84 per cent in January to 93 per cent in March.",
+    "exVi": "Tỷ lệ giao hàng đúng hạn của chúng tôi tăng từ 84% vào tháng Một lên 93% vào tháng Ba."
+   },
+   {
+    "phrase": "an increase of",
+    "ipa": "/ən ˈɪŋkriːs əv/",
+    "en": "Used before a number or percentage to report the exact amount by which something grew.",
+    "vi": "Mức tăng là (kèm con số hoặc tỷ lệ phần trăm).",
+    "tone": "Formal – Neutral (báo cáo, thuyết trình)",
+    "ex": "Monthly orders reached 600 units, representing an increase of 20 per cent over last quarter.",
+    "exVi": "Đơn hàng hằng tháng đạt 600 sản phẩm, tương ứng mức tăng 20% so với quý trước."
+   },
+   {
+    "phrase": "responsible for",
+    "ipa": "/rɪˈspɒnsəbl fɔː/",
+    "en": "Being the main cause or reason behind a particular result or change.",
+    "vi": "Là nguyên nhân gây ra / mang lại (một kết quả).",
+    "tone": "Neutral – Formal",
+    "ex": "Heavy congestion at the terminal was responsible for most of last month's delays.",
+    "exVi": "Tình trạng ùn tắc nặng tại cảng là nguyên nhân chính gây ra phần lớn các đợt giao trễ tháng trước."
+   },
+   {
+    "phrase": "send out",
+    "ipa": "/send aʊt/",
+    "en": "To distribute emails, invitations, documents, or goods to many recipients.",
+    "vi": "Gửi đi hàng loạt (bản tin, thư mời, yêu cầu báo giá).",
+    "tone": "Neutral",
+    "ex": "We sent out requests for quotation to six certified packaging suppliers yesterday.",
+    "exVi": "Hôm qua chúng tôi đã gửi yêu cầu báo giá tới sáu nhà cung cấp bao bì đạt chuẩn."
+   },
+   {
+    "phrase": "evidence",
+    "ipa": "/ˈevɪdəns/",
+    "en": "Facts, figures, or proof that show whether a claim or conclusion is actually true.",
+    "vi": "Bằng chứng, dữ liệu chứng minh (danh từ không đếm được).",
+    "tone": "Formal – Neutral",
+    "ex": "Before switching carriers, we need clear evidence that the new route is consistently faster.",
+    "exVi": "Trước khi đổi hãng vận chuyển, chúng ta cần bằng chứng rõ ràng rằng tuyến mới nhanh hơn ổn định."
+   }
+  ]
+ },
+ "S31": {
+  "qvi": [
+   "Cuối tuần không lên mạng của bạn diễn ra thế nào?",
+   "Điều gì khiến bạn phải lên mạng lại vậy?",
+   "Bạn có định thử lại lần nữa không?",
+   "Thói quen trực tuyến nào sẽ khó bỏ nhất đối với bạn và vì sao?"
+  ],
+  "lex": [
+   {
+    "phrase": "last",
+    "ipa": "/lɑːst/",
+    "en": "To continue or manage to stay in a particular state for a period of time.",
+    "vi": "Duy trì được, trụ được (trong bao lâu).",
+    "tone": "Neutral",
+    "ex": "I tried cutting out coffee for a week, but I only lasted three days before buying an iced latte.",
+    "exVi": "Mình thử cai cà phê một tuần nhưng chỉ trụ được ba ngày rồi lại mua một ly latte đá."
+   },
+   {
+    "phrase": "end up",
+    "ipa": "/end ʌp/",
+    "en": "To finally do something or reach a situation that you did not originally plan (followed by -ing).",
+    "vi": "Rốt cuộc lại, cuối cùng hóa ra lại (ngoài dự tính).",
+    "tone": "Neutral – Informal",
+    "ex": "I opened my phone just to check the weather and ended up scrolling videos for an hour.",
+    "exVi": "Mình mở điện thoại chỉ để xem thời tiết mà rốt cuộc lại lướt video suốt một tiếng."
+   },
+   {
+    "phrase": "though",
+    "ipa": "/ðəʊ/",
+    "en": "Although; used to add a contrast or condition after an initial answer.",
+    "vi": "Tuy nhiên, mặc dù, nhưng mà.",
+    "tone": "Informal – Neutral (rất tự nhiên trong văn nói)",
+    "ex": "The internship was intense, though it taught me how real export paperwork works.",
+    "exVi": "Kỳ thực tập khá áp lực, nhưng nó dạy mình cách bộ chứng từ xuất khẩu vận hành ngoài thực tế."
+   },
+   {
+    "phrase": "in advance",
+    "ipa": "/ɪn ədˈvɑːns/",
+    "en": "Before a particular time or event happens, as preparation.",
+    "vi": "Trước, sẵn từ trước.",
+    "tone": "Neutral",
+    "ex": "Booking container space two weeks in advance helps avoid peak-season surcharges.",
+    "exVi": "Đặt chỗ container trước hai tuần giúp tránh được phụ phí mùa cao điểm."
+   },
+   {
+    "phrase": "give up",
+    "ipa": "/ɡɪv ʌp/",
+    "en": "To stop doing a regular habit or activity, especially one that is hard to quit.",
+    "vi": "Từ bỏ (một thói quen).",
+    "tone": "Neutral",
+    "ex": "Checking work chat right before bed was the hardest habit for me to give up.",
+    "exVi": "Kiểm tra tin nhắn công việc ngay trước khi ngủ là thói quen khó bỏ nhất đối với mình."
+   }
+  ]
+ },
+ "S32": {
+  "qvi": [
+   "Bạn có hứng tham gia nhóm luyện nói hằng tuần không?",
+   "Nếu có hơn sáu người tham gia thì sao?",
+   "Làm thế nào để giữ cuộc thảo luận đi đúng trọng tâm?",
+   "Nếu có một người cứ nói lấn át hết cả cuộc trò chuyện thì sao?"
+  ],
+  "lex": [
+   {
+    "phrase": "be up for",
+    "ipa": "/biː ʌp fɔː/",
+    "en": "To be enthusiastic about or willing to take part in a suggested activity.",
+    "vi": "Có hứng thú, sẵn sàng tham gia (một hoạt động).",
+    "tone": "Informal (bạn bè, đồng nghiệp thân)",
+    "ex": "Are you up for practising mock interview questions together this Saturday afternoon?",
+    "exVi": "Chiều thứ Bảy này bạn có hứng cùng luyện các câu hỏi phỏng vấn thử không?"
+   },
+   {
+    "phrase": "as long as",
+    "ipa": "/əz lɒŋ æz/",
+    "en": "Only if a particular condition is satisfied.",
+    "vi": "Miễn là, chỉ cần là.",
+    "tone": "Neutral",
+    "ex": "I'm happy to host the study session at my place, as long as we finish before nine.",
+    "exVi": "Mình rất sẵn lòng cho nhóm học tại nhà mình, miễn là tụi mình xong trước chín giờ."
+   },
+   {
+    "phrase": "split into pairs",
+    "ipa": "/splɪt ˈɪntuː peəz/",
+    "en": "To divide a larger group into teams of two people.",
+    "vi": "Chia thành từng cặp hai người.",
+    "tone": "Neutral (học nhóm, hội thảo)",
+    "ex": "To give everyone more speaking practice, let's split into pairs for the negotiation role-play.",
+    "exVi": "Để ai cũng có nhiều thời gian tập nói hơn, mình chia cặp cho phần nhập vai đàm phán nhé."
+   },
+   {
+    "phrase": "take turns",
+    "ipa": "/teɪk tɜːnz/",
+    "en": "To do a task or role one person after another in a fair rotation.",
+    "vi": "Thay phiên nhau, luân phiên nhau.",
+    "tone": "Neutral",
+    "ex": "In our weekly English club, members take turns choosing the article and leading the warm-up.",
+    "exVi": "Trong câu lạc bộ tiếng Anh hằng tuần, các thành viên luân phiên chọn bài đọc và dẫn phần khởi động."
+   },
+   {
+    "phrase": "dominate the conversation",
+    "ipa": "/ˈdɒmɪneɪt ðə ˌkɒnvəˈseɪʃn/",
+    "en": "To talk so much in a group discussion that others have little chance to speak.",
+    "vi": "Chiếm sóng, nói lấn át toàn bộ cuộc trò chuyện.",
+    "tone": "Neutral – Formal",
+    "ex": "A skilled chairperson steps in gently when one speaker starts to dominate the conversation.",
+    "exVi": "Người chủ trì khéo léo sẽ nhẹ nhàng điều tiết khi một người bắt đầu nói lấn át cả buổi."
+   }
+  ]
+ },
+ "S33": {
+  "qvi": [
+   "Mình rất muốn đi bộ cùng mọi người, nhưng sợ mình làm chậm cả nhóm.",
+   "Nhỡ mình không đi hết được cả chặng đường thì sao?",
+   "Mình vẫn chưa chắc có muốn chốt đi ngay không.",
+   "Bạn sẽ phản hồi thế nào nếu cuối cùng mình vẫn quyết định ở nhà?"
+  ],
+  "lex": [
+   {
+    "phrase": "slow you down",
+    "ipa": "/sləʊ juː daʊn/",
+    "en": "To make someone or a group move or progress more slowly than usual (slow someone down).",
+    "vi": "Làm bạn / cả nhóm bị chậm lại.",
+    "tone": "Neutral",
+    "ex": "Don't worry about asking questions during training—you won't slow us down at all.",
+    "exVi": "Đừng ngại đặt câu hỏi trong buổi đào tạo — bạn không hề làm chúng tôi chậm lại đâu."
+   },
+   {
+    "phrase": "The whole point",
+    "ipa": "/ðə həʊl pɔɪnt/",
+    "en": "The main purpose or most important reason for doing something.",
+    "vi": "Mục đích cốt lõi là / Ý nghĩa quan trọng nhất là.",
+    "tone": "Neutral – Conversational",
+    "ex": "The whole point of a practice session is to make mistakes safely before the real interview.",
+    "exVi": "Mục đích cốt lõi của buổi luyện tập là được phép sai an toàn trước buổi phỏng vấn thật."
+   },
+   {
+    "phrase": "in no rush",
+    "ipa": "/ɪn nəʊ rʌʃ/",
+    "en": "Not needing to hurry; having plenty of time to do something calmly.",
+    "vi": "Không vội, thong thả, có nhiều thời gian.",
+    "tone": "Neutral – Reassuring",
+    "ex": "Take your time reading through the job offer—we're in no rush for an answer today.",
+    "exVi": "Bạn cứ thong thả đọc kỹ thư mời nhận việc — chúng tôi không vội cần câu trả lời ngay hôm nay."
+   },
+   {
+    "phrase": "No pressure",
+    "ipa": "/nəʊ ˈpreʃə/",
+    "en": "A friendly phrase letting someone know they are completely free to decline.",
+    "vi": "Đừng áp lực nhé / Không sao đâu nếu bạn không tham gia.",
+    "tone": "Informal – Friendly",
+    "ex": "You're welcome to join our Sunday run, but no pressure if you'd rather rest.",
+    "exVi": "Chào mừng bạn tham gia buổi chạy bộ Chủ nhật, nhưng đừng áp lực nhé nếu bạn muốn nghỉ ngơi."
+   },
+   {
+    "phrase": "the first stretch",
+    "ipa": "/ðə fɜːst stretʃ/",
+    "en": "The opening section or first part of a route, journey, or period of work.",
+    "vi": "Chặng đầu tiên, đoạn đường đầu.",
+    "tone": "Neutral",
+    "ex": "The first stretch of the coastal trail is completely flat and easy for beginners.",
+    "exVi": "Chặng đầu của cung đường ven biển hoàn toàn bằng phẳng và rất dễ đi cho người mới."
+   }
+  ]
+ },
+ "S34": {
+  "qvi": [
+   "Bạn bén duyên với ngành marketing như thế nào?",
+   "Dự án nào đã dạy cho bạn nhiều điều nhất?",
+   "Bạn đã xử lý ra sao khi địa điểm tổ chức bất ngờ bị hủy?",
+   "Nếu tổ chức lại sự kiện đó, bạn sẽ làm điều gì khác đi?"
+  ],
+  "lex": [
+   {
+    "phrase": "get into",
+    "ipa": "/ɡet ˈɪntuː/",
+    "en": "To begin working in a particular profession or industry, or develop an interest in it.",
+    "vi": "Bắt đầu bước vào, theo đuổi (một ngành nghề, lĩnh vực).",
+    "tone": "Informal – Neutral (phỏng vấn, trò chuyện nghề nghiệp)",
+    "ex": "What first made you want to get into procurement and supply chain management?",
+    "exVi": "Điều gì ban đầu khiến bạn muốn theo đuổi ngành thu mua và quản trị chuỗi cung ứng?"
+   },
+   {
+    "phrase": "intern",
+    "ipa": "/ˈɪntɜːn/",
+    "en": "A student or recent graduate working temporarily at a company to gain practical experience.",
+    "vi": "Thực tập sinh.",
+    "tone": "Neutral (tuyển dụng, công sở)",
+    "ex": "During her final year, she worked as an import-export intern at a freight forwarder.",
+    "exVi": "Vào năm cuối, cô ấy làm thực tập sinh xuất nhập khẩu tại một công ty giao nhận vận tải."
+   },
+   {
+    "phrase": "take over",
+    "ipa": "/teɪk ˈəʊvə/",
+    "en": "To assume control of or responsibility for a task, role, or project from someone else.",
+    "vi": "Tiếp quản, nhận bàn giao phụ trách (công việc, dự án).",
+    "tone": "Neutral",
+    "ex": "When our coordinator went on leave, I had to take over tracking twelve active purchase orders.",
+    "exVi": "Khi điều phối viên nghỉ phép, tôi phải tiếp quản việc theo dõi mười hai đơn mua hàng đang chạy."
+   },
+   {
+    "phrase": "due to",
+    "ipa": "/djuː tuː/",
+    "en": "Scheduled or expected to happen at a specific time (be due to + verb).",
+    "vi": "Theo lịch sẽ, dự kiến sẽ (diễn ra).",
+    "tone": "Neutral – Formal",
+    "ex": "The vessel is due to arrive at Hai Phong Port early Thursday morning.",
+    "exVi": "Con tàu dự kiến sẽ cập cảng Hải Phòng vào sáng sớm thứ Năm."
+   },
+   {
+    "phrase": "fall through",
+    "ipa": "/fɔːl θruː/",
+    "en": "To fail to happen or be cancelled unexpectedly, especially a plan, booking, or deal.",
+    "vi": "Đổ bể, bất ngờ không thành (kế hoạch, thỏa thuận, đặt chỗ).",
+    "tone": "Neutral",
+    "ex": "When our deal with the primary vendor fell through, we contacted our shortlisted backup immediately.",
+    "exVi": "Khi thỏa thuận với nhà cung cấp chính đổ bể, chúng tôi lập tức liên hệ nhà cung cấp dự phòng trong danh sách rút gọn."
+   }
+  ]
+ },
+ "S35": {
+  "qvi": [
+   "Công cụ đặt lịch của bạn giải quyết vấn đề gì?",
+   "Tại sao một chiếc lịch dùng chung lại chưa đủ?",
+   "Bạn có thể cho tôi một ví dụ cụ thể không?",
+   "Điều gì sẽ khiến một khách hàng tiếp tục gắn bó với hệ thống hiện tại của họ?"
+  ],
+  "lex": [
+   {
+    "phrase": "double booking",
+    "ipa": "/ˌdʌbl ˈbʊkɪŋ/",
+    "en": "A scheduling mistake where the same time slot, room, or resource is reserved twice.",
+    "vi": "Lỗi đặt trùng lịch / đặt trùng chỗ.",
+    "tone": "Neutral (dịch vụ, vận hành)",
+    "ex": "Using a live warehouse dock calendar stopped double bookings between incoming delivery trucks.",
+    "exVi": "Dùng lịch cửa kho cập nhật trực tiếp giúp chấm dứt tình trạng xe giao hàng đặt trùng khung giờ."
+   },
+   {
+    "phrase": "shared calendar",
+    "ipa": "/ʃeəd ˈkælɪndə/",
+    "en": "An online calendar that multiple team members can view and edit together.",
+    "vi": "Lịch dùng chung (cho cả nhóm).",
+    "tone": "Neutral (công sở)",
+    "ex": "Everyone adds supplier audit dates to our shared calendar so nothing clashes.",
+    "exVi": "Mọi người đều điền lịch đánh giá nhà cung cấp vào lịch dùng chung để không bị trùng nhau."
+   },
+   {
+    "phrase": "It might be, unless",
+    "ipa": "/ɪt maɪt biː ənˈles/",
+    "en": "A diplomatic pattern agreeing that a simpler option can work, while noting one key exception.",
+    "vi": "Cũng có thể là đủ/được, trừ khi...",
+    "tone": "Neutral – Professional (tư vấn, bán hàng, đàm phán)",
+    "ex": "A spreadsheet might be enough for now, unless you need real-time inventory alerts across three warehouses.",
+    "exVi": "Bảng tính hiện tại có thể là đủ, trừ khi bạn cần cảnh báo tồn kho theo thời gian thực ở cả ba kho."
+   },
+   {
+    "phrase": "free slot",
+    "ipa": "/friː slɒt/",
+    "en": "An open, available period of time in a schedule or booking system.",
+    "vi": "Khung giờ trống, lịch trống.",
+    "tone": "Neutral",
+    "ex": "I have two free slots on Wednesday afternoon if you'd like to review the shipping documents.",
+    "exVi": "Chiều thứ Tư tôi có hai khung giờ trống nếu bạn muốn cùng rà soát bộ chứng từ vận chuyển."
+   },
+   {
+    "phrase": "stick with",
+    "ipa": "/stɪk wɪð/",
+    "en": "To continue using the same system, supplier, or choice instead of switching to a new one.",
+    "vi": "Tiếp tục gắn bó với, giữ nguyên dùng (hệ thống, nhà cung cấp hiện tại).",
+    "tone": "Neutral – Informal",
+    "ex": "Many small firms stick with their existing accounting tool because retraining staff takes time.",
+    "exVi": "Nhiều công ty nhỏ tiếp tục gắn bó với phần mềm kế toán cũ vì đào tạo lại nhân viên mất thời gian."
+   }
+  ]
+ },
+ "S36": {
+  "qvi": [
+   "Tại sao các bạn lại chuyển phần thông tin chi tiết sản phẩm ra mặt sau?",
+   "Làm vậy chẳng phải chúng ta đang bỏ sót những thông tin người mua cần sao?",
+   "Làm sao các bạn biết được bố cục mới có hiệu quả hay không?",
+   "Nếu người đọc tìm thấy giá nhanh nhưng lại bỏ lỡ lợi ích chính thì sao?"
+  ],
+  "lex": [
+   {
+    "phrase": "at a glance",
+    "ipa": "/ət ə ɡlɑːns/",
+    "en": "Immediately after looking briefly, without needing to read closely or search.",
+    "vi": "Chỉ cần liếc qua một cái là thấy ngay.",
+    "tone": "Neutral – Professional (thiết kế, báo cáo, dashboard)",
+    "ex": "A well-designed KPI dashboard lets managers check overdue purchase orders at a glance.",
+    "exVi": "Một bảng điều khiển KPI thiết kế tốt giúp quản lý nhìn qua là thấy ngay các đơn hàng quá hạn."
+   },
+   {
+    "phrase": "Aren't we",
+    "ipa": "/ɑːnt wiː/",
+    "en": "A negative question opener often used to raise a concern or gently challenge a decision.",
+    "vi": "Chẳng phải chúng ta đang... sao? (hàm ý lo ngại, đặt vấn đề).",
+    "tone": "Neutral – Polite (họp hành, phản biện)",
+    "ex": "Aren't we taking on extra risk by relying on a single overseas supplier for this component?",
+    "exVi": "Chẳng phải chúng ta đang gánh thêm rủi ro khi chỉ phụ thuộc vào một nhà cung cấp nước ngoài cho linh kiện này sao?"
+   },
+   {
+    "phrase": "key figures",
+    "ipa": "/kiː ˈfɪɡəz/",
+    "en": "The most important numbers, prices, or statistics that a reader needs first.",
+    "vi": "Các con số chính / số liệu trọng tâm.",
+    "tone": "Neutral – Formal (báo cáo, thuyết trình)",
+    "ex": "Put the key figures on the executive summary page and move the raw tables to the appendix.",
+    "exVi": "Hãy đặt các số liệu trọng tâm ở trang tóm tắt và chuyển bảng dữ liệu thô xuống phần phụ lục."
+   },
+   {
+    "phrase": "up front",
+    "ipa": "/ʌp frʌnt/",
+    "en": "Placed at the front or beginning where it is immediately visible; or stated clearly at the start.",
+    "vi": "Ở ngay mặt trước / ngay từ đầu (dễ thấy, rõ ràng).",
+    "tone": "Neutral",
+    "ex": "Showing delivery lead times up front reduces follow-up questions from buyers.",
+    "exVi": "Hiển thị thời gian giao hàng ngay từ đầu giúp giảm bớt câu hỏi phát sinh từ người mua."
+   },
+   {
+    "phrase": "layout",
+    "ipa": "/ˈleɪaʊt/",
+    "en": "The way text, images, and sections are arranged on a page, screen, or physical space.",
+    "vi": "Bố cục, cách sắp xếp trình bày.",
+    "tone": "Neutral (thiết kế, văn bản, kho vận)",
+    "ex": "Improving the layout of our quotation sheet made comparing three vendors much faster.",
+    "exVi": "Cải thiện bố cục bảng báo giá giúp việc so sánh ba nhà cung cấp nhanh hơn hẳn."
+   }
+  ]
+ }
+}

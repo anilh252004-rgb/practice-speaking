@@ -225,7 +225,11 @@
     cleanup();
     const arr = load();
     const it = arr.find((x) => x.id === id);
-    if (!it) { main.innerHTML = '<div class="empty-state"><h2>Không tìm thấy bài video</h2><a class="btn btn-soft" href="#/yt">← Video của tôi</a></div>'; return; }
+    if (!it) { const vItems = (window.PS.vocab && window.PS.vocab.items()) || [];
+    const hlM = window.PS.video.buildLexMatchers(vItems);
+    hlM.baseCount = 0; hlM.extra = vItems;
+    const hl = (t) => window.PS.video.highlightLexInText(t, hlM);
+    main.innerHTML = '<div class="empty-state"><h2>Không tìm thấy bài video</h2><a class="btn btn-soft" href="#/yt">← Video của tôi</a></div>'; return; }
     const timed = it.lines.some((l) => l.t != null);
     const deck = new Set(window.PS.storage.getCustomWords().filter((w) => !w.deleted).map((w) => w.phrase.toLowerCase()));
     const sugg = suggestWords(it.lines, deck);
@@ -269,7 +273,7 @@
               ${it.lines.map((l, i) => `
                 <li class="yt-line" data-i="${i}">
                   ${l.t != null ? `<button type="button" class="yt-ts" data-seek="${i}">${fmt(l.t)}</button>` : ''}
-                  <div class="yt-txt"><div class="yt-en">${esc(l.text)}</div><div class="yt-vi vi-text">${esc(l.vi || '')}</div></div>
+                  <div class="yt-txt"><div class="yt-en">${hl(l.text)}</div><div class="yt-vi vi-text">${esc(l.vi || '')}</div></div>
                 </li>`).join('')}
             </ol>
           </section>
@@ -277,6 +281,12 @@
       </div>`;
 
     const $ = (s) => main.querySelector(s);
+    main.querySelector('#yt-script').addEventListener('click', (e) => {
+      const b = e.target.closest('.lex-topic');
+      if (!b) return;
+      e.stopPropagation();
+      window.PS.vocab.openItem(hlM.extra[Number(b.dataset.lexIdx)], b.closest('.yt-en').textContent.trim());
+    }, true);
     let player = null, active = -1, loop = false, blind = false;
     const lineEls = [...main.querySelectorAll('.yt-line')];
     const endOf = (i) => {

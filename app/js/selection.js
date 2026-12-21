@@ -283,7 +283,7 @@
                   <div class="mw-phrase">${esc(w.phrase)}</div>
                   ${w.ipa ? `<div class="mw-ipa">${esc(w.ipa)}</div>` : ''}
                 </div>
-                ${w.src ? (w.src.startsWith('yt:') ? `<a class="code-badge code-M" href="#/yt/${esc(w.src.slice(3))}">▶ Video</a>` : `<a class="code-badge code-${esc(w.src[0])}" href="#/lesson/${esc(w.src)}/video">${esc(w.src)}</a>`) : ''}
+                ${w.src ? (w.src.startsWith('topic:') ? `<a class="code-badge code-S" href="#/topics/${esc(w.src.slice(6))}">📚 Chủ đề</a>` : w.src.startsWith('yt:') ? `<a class="code-badge code-M" href="#/yt/${esc(w.src.slice(3))}">▶ Video</a>` : `<a class="code-badge code-${esc(w.src[0])}" href="#/lesson/${esc(w.src)}/video">${esc(w.src)}</a>`) : ''}
               </div>
               ${w.vi ? `<div class="mw-vi vi-text">${esc(w.vi)}</div>` : ''}
               ${w.en ? `<div class="mw-en">${esc(w.en)}</div>` : ''}

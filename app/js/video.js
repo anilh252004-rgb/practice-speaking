@@ -130,7 +130,14 @@
         out += escapeHtml(text.slice(pos, h.start));
       }
       const matched = escapeHtml(text.slice(h.start, h.end));
-      out += `<button type="button" class="lex-hit" data-lex-idx="${h.idx}" title="Bấm để xem nhanh nghĩa & phát âm">${matched}</button>`;
+      const isTopic = matchers.baseCount != null && h.idx >= matchers.baseCount;
+      if (isTopic) {
+        const it = matchers.extra[h.idx - matchers.baseCount];
+        const own = window.PS.vocab && window.PS.vocab.inDeck(it.phrase);
+        out += `<button type="button" class="lex-hit lex-topic${it.priority ? ' lex-star' : ''}${own ? ' in-deck' : ''}" data-lex-idx="${h.idx}" data-phrase="${escapeHtml(it.phrase)}" title="${it.priority ? '⭐ Nên học — ' : ''}Bấm để xem nghĩa & thêm vào thẻ từ">${matched}</button>`;
+      } else {
+        out += `<button type="button" class="lex-hit" data-lex-idx="${h.idx}" title="Bấm để xem nhanh nghĩa & phát âm">${matched}</button>`;
+      }
       pos = h.end;
     });
     if (pos < text.length) {
@@ -169,7 +176,12 @@
     let destroyed = false;
     let nextTurnTimer = null;
 
-    const lexMatchers = buildLexMatchers(lesson.lex || []);
+    // Tô sáng: thẻ từ của bài + từ vựng theo chủ đề (vocab.js) + từ đã tự lưu
+    const baseLex = lesson.lex || [];
+    const extraLex = (window.PS.vocab && window.PS.vocab.items()) || [];
+    const lexMatchers = buildLexMatchers(baseLex.concat(extraLex));
+    lexMatchers.baseCount = baseLex.length;
+    lexMatchers.extra = extraLex;
 
     function getLines() {
       return mode === 'b1' ? (lesson.b1.lines || []) : (lesson.b3.lines || []);
@@ -617,7 +629,11 @@
         if (lexBtn) {
           e.stopPropagation();
           const idx = Number(lexBtn.getAttribute('data-lex-idx'));
-          if (window.PS.openLexPopup) {
+          if (idx >= lexMatchers.baseCount) {
+            const line = lexBtn.closest('.script-item');
+            const ctx = line && line.querySelector('.script-en') ? line.querySelector('.script-en').textContent.trim() : '';
+            window.PS.vocab.openItem(lexMatchers.extra[idx - lexMatchers.baseCount], ctx);
+          } else if (window.PS.openLexPopup) {
             window.PS.openLexPopup(lesson, idx);
           }
           return;
@@ -640,5 +656,5 @@
     };
   }
 
-  window.PS.video = { mount };
+  window.PS.video = { mount, buildLexMatchers, highlightLexInText };
 })();

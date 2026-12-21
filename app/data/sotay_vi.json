@@ -1,0 +1,650 @@
+{
+ "S01": {
+  "b1": [
+   "Cuối tuần của bạn thế nào?",
+   "Bọn mình đi bộ đường dài nhưng gặp mưa giữa đường.",
+   "Các bạn có phải quay lại không?",
+   "Suýt nữa thì phải quay lại. May mà có một quán gần đường mòn.",
+   "Chuyến đi vẫn đáng chứ?",
+   "Có chứ. Tụi mình thấy cầu vồng lúc xuống núi. Còn bạn thì sao?"
+  ],
+  "b3": [],
+  "ex": [
+   "Bọn mình không mang ô nên bị mắc mưa trên đường ra ga.",
+   "Sương mù dày đặc đến mức nhóm leo núi quyết định quay lại trước khi lên tới đỉnh.",
+   "Điện thoại mình hết pin giữa chuyến đi, nhưng may mà mình đã ghi sẵn địa chỉ khách sạn.",
+   "Xếp hàng vào bảo tàng mất cả tiếng, nhưng triển lãm chắc chắn rất đáng công.",
+   "Đầu gối tụi mình bắt đầu mỏi trên đường xuống núi vì bậc thang khá dốc."
+  ]
+ },
+ "S02": {
+  "b1": [
+   "Linh đấy à? Từ hồi đại học đến giờ mình chưa gặp lại bạn!",
+   "Đúng thế! Dạo này bạn thế nào?",
+   "Khỏe lắm! Mình vừa chuyển về lại Hà Nội. Còn bạn thì sao?",
+   "Mình vẫn ở đây. Mình bắt đầu công việc mới hồi tháng Năm.",
+   "Hôm nào tụi mình phải gặp nói chuyện cho đàng hoàng mới được.",
+   "Mình cũng muốn thế. Chủ nhật bạn có rảnh đi cà phê không?"
+  ],
+  "b3": [],
+  "ex": [
+   "Lâu quá không gặp! Từ hồi rời phòng marketing đến giờ bạn thế nào rồi?",
+   "Sau năm năm làm việc ở nước ngoài, cô ấy dự định chuyển về để ở gần bố mẹ hơn.",
+   "Tuần sau đi ăn trưa nhé để tụi mình hàn huyên mọi chuyện vừa qua.",
+   "Ở hội thảo tụi mình chỉ có năm phút nên chưa kịp nói chuyện cho đàng hoàng.",
+   "Thứ Sáu bạn có muốn ăn tối cùng bọn mình không? — Mình rất sẵn lòng, cảm ơn đã mời nhé."
+  ]
+ },
+ "S03": {
+  "b1": [
+   "Mình vừa mới đi Đà Lạt cuối tuần về.",
+   "Hay quá! Bạn thích nhất điều gì trong chuyến đi?",
+   "Tụi mình tìm được một quán cà phê bé xíu trên đồi.",
+   "Nghe thích thế. Sao bạn tìm được quán đó?",
+   "Một người bạn giới thiệu cho tụi mình. Bạn có hay đi Đà Lạt không?",
+   "Mỗi năm mình chỉ đến đó một lần. Lần này bạn ở đâu?"
+  ],
+  "b3": [],
+  "ex": [
+   "Sáng nay anh ấy vừa trở về sau chuyến công tác ba ngày ở Đà Nẵng.",
+   "Ghé thăm chợ đêm chắc chắn là điểm nhấn trong chuyến đi biển của tụi mình.",
+   "Họ mở một tiệm bánh nhỏ xíu trong hẻm nhưng sáng nào bánh cũng bán sạch.",
+   "Cuối tuần yên tĩnh bên hồ à? Nghe thích thật đấy, bạn xứng đáng được nghỉ ngơi.",
+   "Bạn có thể giới thiệu giúp một khách sạn uy tín gần trung tâm triển lãm không?"
+  ]
+ },
+ "S04": {
+  "b1": [
+   "Chắc bạn là Linh. Tuần trước chúng ta đã trao đổi qua điện thoại.",
+   "Đúng rồi ạ. Rất vui vì cuối cùng cũng được gặp anh trực tiếp.",
+   "Bạn có gặp khó khăn gì khi tìm địa điểm không?",
+   "Không ạ. Bản đồ anh gửi rất hữu ích.",
+   "Bạn có quen ai khác ở đây không?",
+   "Tôi đã trao đổi email với Mai vài lần. Anh giới thiệu giúp được không?"
+  ],
+  "b3": [],
+  "ex": [
+   "Chắc bạn là điều phối viên vận hành mới — chào mừng đến văn phòng TP.HCM.",
+   "Sau nhiều tháng họp trực tuyến, thật vui khi cuối cùng cũng được gặp trực tiếp các nhà cung cấp nước ngoài.",
+   "Sáng nay bạn có gặp khó khăn gì khi đăng nhập vào cổng thông tin mới không?",
+   "Chúng tôi chọn một địa điểm ở trung tâm để khách từ sân bay đến dễ dàng.",
+   "Xin lỗi để bạn phải đợi ở quầy lễ tân. — Không sao đâu ạ, tôi cũng mới tới cách đây năm phút."
+  ]
+ },
+ "S05": {
+  "b1": [
+   "Này, bạn cần gì thế?",
+   "Bạn có chút thời gian xem giúp mình một bài đăng ngắn không?",
+   "Được chứ. Mình cần xem phần nào?",
+   "Bạn kiểm tra giúp mình ngày tổ chức và đường dẫn được không?",
+   "Khi nào bạn cần mình phản hồi?",
+   "Nếu được thì chậm nhất là 3 giờ. Cảm ơn bạn đã giúp mình."
+  ],
+  "b3": [],
+  "ex": [
+   "Bạn có rảnh một phút xem qua bảng báo giá này trước khi mình gửi sếp không?",
+   "Bộ phận pháp chế cần hai ngày để rà soát bản thảo hợp đồng trước khi ký.",
+   "Cảm ơn góp ý chi tiết của bạn cho bộ slide — mình đã cập nhật lại toàn bộ biểu đồ rồi.",
+   "Nếu có thể, bạn xác nhận giúp mình lịch giao hàng trước trưa mai được không?",
+   "Mình rất cảm kích vì bạn đã hỗ trợ kiểm kê kho dù được báo gấp."
+  ]
+ },
+ "S06": {
+  "b1": [
+   "Mình vừa xem xong lịch trình rồi.",
+   "Xin lỗi mình vào muộn. Ngày ra mắt có thay đổi không?",
+   "Ừ, tụi mình đã dời sang ngày 18.",
+   "Cho mình xác nhận lại, đó là ngày mình chính thức ra mắt phải không?",
+   "Đúng rồi. Tụi mình cần bản nội dung cuối trước đó hai ngày.",
+   "Mình rõ rồi. Mình sẽ gửi bản cuối chậm nhất ngày 16."
+  ],
+  "b3": [],
+  "ex": [
+   "Mình rà soát nhanh các con số chính trước khi khách hàng vào cuộc gọi nhé.",
+   "Chúng tôi phải lùi ngày ra mắt một tuần vì bao bì giao trễ.",
+   "Cho mình xác nhận lại, mức giá này đã bao gồm giao hàng tới kho Bình Dương chưa?",
+   "Hệ thống đặt hàng mới sẽ chính thức vận hành vào thứ Hai tuần tới sau vòng chạy thử cuối.",
+   "Bạn thiết kế đang chờ phần nội dung chữ được duyệt để hoàn thiện ảnh bìa trang chủ."
+  ]
+ },
+ "S07": {
+  "b1": [
+   "Anh/chị đang đi đâu ạ?",
+   "Tôi vừa lỡ tàu đi York. Mấy giờ có chuyến tiếp theo ạ?",
+   "Có một chuyến lúc 4 giờ 10, nhưng anh/chị sẽ phải đổi tàu.",
+   "Tôi phải đổi tàu ở đâu và có bao lâu để chuyển tàu?",
+   "Ở ga Leeds. Anh/chị sẽ có 12 phút.",
+   "Vé ban đầu của tôi có dùng được cho cả hai chặng không?"
+  ],
+  "b3": [],
+  "ex": [
+   "Bạn sẽ cần đổi tàu ở Manchester nếu đi về phía bắc vào buổi tối.",
+   "Tôi có bao lâu để chạy ra sân ga số 9 trước khi cửa tàu đóng?",
+   "Vui lòng giữ lại vé ban đầu phòng khi nhân viên soát vé yêu cầu kiểm tra ở chuyến sau.",
+   "Gói bảo hiểm du lịch này có chi trả cho trường hợp trễ chuyến bay và thất lạc hành lý không?",
+   "Tôi thích đi tàu thẳng hơn dù đắt hơn một chút vì tôi mang theo nhiều hành lý nặng."
+  ]
+ },
+ "S08": {
+  "b1": [
+   "Ngày mai tụi mình vẫn đi dã ngoại chứ?",
+   "Sáng mai có thể mưa nên mình nghĩ chờ đến trưa sẽ hơn.",
+   "Nếu lúc đó trời vẫn đang mưa thì sao?",
+   "Gần đó có chợ có mái che. Mình có thể ăn ở đấy.",
+   "Mình có nên báo cho mọi người ngay bây giờ không?",
+   "Mình báo cả hai phương án rồi chốt lúc 11 giờ nhé."
+  ],
+  "b3": [],
+  "ex": [
+   "Tầm năm giờ đường có thể kẹt xe, nên tụi mình rời văn phòng sớm hơn một chút nhé.",
+   "Nhỡ nhà cung cấp không giao kịp đủ số lượng trước thứ Sáu thì sao?",
+   "Tụi mình đi dạo quanh khu chợ có mái che mua đặc sản trong lúc chờ cơn mưa tạnh.",
+   "Gần đây có một quán cà phê sách yên tĩnh để tụi mình hoàn thiện bài thuyết trình.",
+   "Mình hãy so sánh chi phí và thời gian di chuyển của cả hai phương án trước khi đặt chỗ."
+  ]
+ },
+ "S09": {
+  "b1": [
+   "Bạn xem xong mùa phim mới chưa?",
+   "Rồi, mình xem liền một mạch hai tập cuối.",
+   "Mùa này có hay bằng mùa đầu không?",
+   "Diễn xuất tốt hơn, nhưng mình đoán được kết phim từ sớm.",
+   "Mình có nên xem thử không?",
+   "Mình nghĩ nên xem, nhất là nếu bạn thích phim về gia đình."
+  ],
+  "b3": [],
+  "ex": [
+   "Cuốn tiểu thuyết cuốn hút đến mức mình đọc liền một mạch năm chương cuối.",
+   "Phần tiếp theo có nhạc rất hay, dù kịch bản chưa thực sự hay bằng phần gốc.",
+   "Đặt mục tiêu rõ ràng ngay từ đầu giúp nhóm tránh nhầm lẫn về sau trong dự án.",
+   "Lúc đầu mình không chắc có hợp nghe podcast không, nhưng vẫn quyết định thử trên đường đi làm.",
+   "Mình cứ tưởng khóa học hơi cơ bản, nhưng các bài tập thực hành đã khiến mình đổi ý."
+  ]
+ },
+ "S10": {
+  "b1": [
+   "Bạn có thể gửi số liệu đã chỉnh sửa trước buổi rà soát không?",
+   "Mình chưa nghe rõ đoạn cuối. Bạn cần số liệu lúc nào?",
+   "Chậm nhất sáng thứ Năm, trước khi cả nhóm họp.",
+   "Ý bạn là số liệu bán hàng hay kết quả chiến dịch?",
+   "Chỉ cần kết quả chiến dịch của tháng Năm thôi.",
+   "Vậy mình cần gửi báo cáo tháng Năm chậm nhất sáng thứ Năm, đúng chứ?"
+  ],
+  "b3": [],
+  "ex": [
+   "Phòng tài chính sẽ gửi email số liệu đã cập nhật sau khi nhập xong các hóa đơn kho mới nhất.",
+   "Xin lỗi, đường truyền bị gián đoạn nên mình nghe chưa rõ đoạn cuối — bạn nhắc lại hạn nộp giúp nhé?",
+   "Ý bạn là đơn giá trước thuế hay tổng chi phí đã bao gồm cước vận chuyển?",
+   "Thứ Sáu này chúng tôi sẽ trình bày kết quả chiến dịch quý 2 cho ban giám đốc.",
+   "Sau mỗi cuộc gọi với khách hàng, tôi đều gửi email tóm tắt ngắn để hai bên nắm thống nhất."
+  ]
+ },
+ "S11": {
+  "b1": [
+   "Bên tôi có thể xin thêm một tuần để thanh toán hóa đơn được không?",
+   "Để tôi kiểm tra. Anh đang hỏi về hóa đơn nào ạ?",
+   "Là hóa đơn số 306, đến hạn thứ Sáu tuần này.",
+   "Vậy anh muốn thanh toán vào thứ Sáu tuần sau, đúng không ạ?",
+   "Chính xác. Như vậy có được không?",
+   "Tôi sẽ hỏi bộ phận tài chính và gọi lại cho anh chậm nhất lúc 4 giờ."
+  ],
+  "b3": [],
+  "ex": [
+   "Theo điều khoản tiêu chuẩn, bên mua có ba mươi ngày để thanh toán hóa đơn sau khi nhận hàng.",
+   "Khoản thanh toán cuối cho lô hàng container đến hạn vào ngày mười tháng sau.",
+   "Anh muốn bên tôi chia đơn hàng thành hai đợt giao, đúng không ạ?",
+   "Chúng tôi muốn dời buổi kiểm hàng sang sáng thứ Năm. Như vậy có được không ạ?",
+   "Tôi sẽ hỏi lại đội kho và báo cho anh biết liệu hôm nay có xuất hàng được không."
+  ]
+ },
+ "S12": {
+  "b1": [
+   "Bạn có hay kiểm tra tin nhắn sau giờ làm không?",
+   "Trước đây có, nhưng giờ mình tắt thông báo lúc 6 giờ.",
+   "Nếu khách hàng cần phản hồi gấp thì sao?",
+   "Nếu gấp, cả nhóm có thể gọi thẳng cho mình.",
+   "Còn những việc khác thì thế nào?",
+   "Mình sẽ xử lý ngay đầu giờ sáng hôm sau."
+  ],
+  "b3": [],
+  "ex": [
+   "Trước đây mình hay trả lời email công việc lúc khuya, nhưng hôm sau lúc nào cũng kiệt sức.",
+   "Nhớ tắt thông báo nhóm chat vào cuối tuần để có thể nạp lại năng lượng đúng nghĩa.",
+   "Bộ phận chăm sóc khách hàng của chúng tôi xử lý hàng chục thắc mắc vận chuyển mỗi ngày.",
+   "Tối nay đừng lo về báo cáo đó — sáng mai vào làm việc đầu tiên mình sẽ xem ngay.",
+   "Tham dự hội thảo trực tuyến của ngành có được tính vào giờ đào tạo hằng năm không?"
+  ]
+ },
+ "S13": {
+  "b1": [
+   "Mình lỡ gửi tin nhắn thoại vào nhầm nhóm rồi.",
+   "Ôi, bạn đã xóa được tin nhắn đó chưa?",
+   "Rồi, nhưng có vài người đã kịp nghe mất rồi.",
+   "Mình hiểu vì sao bạn buồn. Nội dung có riêng tư không?",
+   "Cũng hơi riêng tư. Mình không biết phải nói gì với họ nữa.",
+   "Hay bạn nhờ mọi người giữ kín chuyện đó?"
+  ],
+  "b3": [],
+  "ex": [
+   "Cô ấy đang lái xe nên gửi nhanh một tin nhắn thoại để xác nhận giờ họp.",
+   "Mình hiểu vì sao bạn bực mình sau khi mất cả buổi sáng để sửa bảng tính đó.",
+   "Anh ấy trông rất buồn khi nhận ra bưu kiện của mình bị gửi nhầm địa chỉ.",
+   "Chúng tôi báo sớm cho nhóm dự án về việc chuyển văn phòng nhưng nhờ mọi người giữ kín.",
+   "Không ai nhắc tới lỗi ngân sách trong bữa trưa, và mình cũng không muốn khơi ra."
+  ]
+ },
+ "S14": {
+  "b1": [
+   "Mình trúng tuyển công việc mình ứng tuyển rồi!",
+   "Tuyệt quá! Bao giờ bạn bắt đầu?",
+   "Tháng sau. Điểm trừ duy nhất là mình sẽ phải chuyển chỗ ở.",
+   "Thay đổi lớn đấy. Bạn thấy thế nào?",
+   "Mình thấy buồn vì phải xa bạn bè ở đây.",
+   "Mình rất tiếc khi nghe vậy. Bạn muốn tâm sự một chút không?"
+  ],
+  "b3": [],
+  "ex": [
+   "Cô ấy quyết định ứng tuyển vị trí nhân viên thu mua mới tốt nghiệp tại một công ty sản xuất ở Đồng Nai.",
+   "Làm việc từ xa tiết kiệm thời gian đi lại, nhưng điểm trừ là dễ thấy tách biệt với đồng nghiệp.",
+   "Bạn cảm thấy thế nào về việc phụ trách phần trình bày với nhà cung cấp vào thứ Ba tới?",
+   "Mình rất tiếc khi nghe tin ông của bạn không khỏe — cứ nhắn nếu bạn cần giúp gì nhé.",
+   "Mình mất khoảng một tháng để quen dần sau khi chuyển sang quận mới để đi làm."
+  ]
+ },
+ "S15": {
+  "b1": [
+   "Mình nghĩ tụi mình nên tiếp tục học trực tuyến thôi.",
+   "Mình hiểu vì sao bạn thích, nhưng mình nhớ những lúc nói chuyện trực tiếp.",
+   "Ít ra tụi mình đỡ phải chạy xe xuyên thành phố.",
+   "Đúng vậy. Chỉ là mình thấy học trên lớp dễ tập trung hơn.",
+   "Có cách nào kết hợp được cả hai không?",
+   "Mình có thể gặp mỗi tuần một lần và học online vào những ngày còn lại."
+  ],
+  "b3": [],
+  "ex": [
+   "Vì thời khóa biểu hiện tại phù hợp với mọi người, mình cứ giữ nguyên đến tháng sau nhé.",
+   "Mình hiểu vì sao bạn thích cập nhật qua email, nhưng gọi nhanh một cuộc sẽ tránh hiểu nhầm.",
+   "Những buổi đàm phán giá phức tạp thường diễn ra suôn sẻ hơn nhiều khi trao đổi trực tiếp.",
+   "Mình thấy dễ nhớ cụm từ mới hơn khi luyện nói thành tiếng.",
+   "Chúng tôi họp hai tuần một lần và trao đổi ghi chú tiến độ ngắn trong khoảng giữa hai buổi."
+  ]
+ },
+ "S16": {
+  "b1": [
+   "Trong các cuộc họp của mình, chỉ có vài người nói là chủ yếu.",
+   "Mình cũng nhận thấy vậy. Mình thử đổi cách họp được không?",
+   "Bạn đang nghĩ đến cách nào?",
+   "Mình dành một phút để mỗi người viết ra một ý tưởng nhé.",
+   "Nếu có người không muốn phát biểu thì sao?",
+   "Họ có thể gửi ý tưởng vào khung trò chuyện."
+  ],
+  "b3": [],
+  "ex": [
+   "Người phỏng vấn giỏi sẽ lắng nghe kỹ thay vì tự mình nói phần lớn thời gian.",
+   "Chuyển sang hình thức họp đứng mười lăm phút giúp buổi giao ban tuần gọn gàng hơn hẳn.",
+   "Bạn có nhắc đến việc cải thiện quy trình tiếp nhận nhà cung cấp — bạn đang tính làm thế nào?",
+   "Nếu phòng họp lớn đã kín lịch, chúng ta có thể dùng phòng đào tạo nhỏ thay vào đó.",
+   "Hơn bốn mươi quản lý logistics trong nước đã tham dự hội thảo về chuỗi cung ứng xanh."
+  ]
+ },
+ "S17": {
+  "b1": [
+   "Mình nghĩ tụi mình nên thêm chữ lên tấm áp phích.",
+   "Mình hiểu ý bạn, nhưng bố cục hiện đã khá rối rồi.",
+   "Còn cách nào khác để giải thích ưu đãi này không?",
+   "Hay là mình đưa phần chi tiết vào chú thích bài đăng?",
+   "Bạn có giữ mức giá trên áp phích không?",
+   "Có, mình sẽ giữ giá và ngày kết thúc ưu đãi trên ảnh."
+  ],
+  "b3": [],
+  "ex": [
+   "Mình hiểu ý bạn về việc giảm chi phí, nhưng thùng rẻ hơn có thể bị móp méo khi vận chuyển.",
+   "Slide đó trông hơi rối mắt — mình bỏ bớt hai biểu đồ để thông điệp chính nổi bật hơn nhé.",
+   "Còn cách nào khác để báo lịch nghỉ lễ cho khách mà không làm đầy hộp thư của họ không?",
+   "Giữ phần hình ảnh thoáng gọn và đặt đường dẫn đăng ký ở phần chú thích bên dưới.",
+   "Để giữ CV gọn trong một trang, mình quyết định lược bỏ các hoạt động thời cấp ba."
+  ]
+ },
+ "S18": {
+  "b1": [
+   "Mình nên chạy chiến dịch vào thứ Hai hay đợi thêm?",
+   "Mình đề xuất chạy thử ở quy mô nhỏ vào thứ Hai.",
+   "Sao lại bắt đầu bằng việc chạy thử?",
+   "Như vậy, mình xem được kết quả trước khi chi thêm tiền.",
+   "Được thôi. Ai sẽ là người phụ trách chạy thử?",
+   "Mình sẽ chạy thử và gửi kết quả vào thứ Tư."
+  ],
+  "b3": [],
+  "ex": [
+   "Chúng tôi dự định khởi chạy chiến dịch trước kỳ nghỉ lễ hai tuần.",
+   "Mình hãy bắt đầu bằng đơn hàng thử 500 sản phẩm trước khi ký hợp đồng cung ứng cả năm.",
+   "Mình đặt xe tải sớm một ngày đi. Như vậy sẽ không lo bị trễ giờ cắt máng ở cảng.",
+   "Chuyên viên phân tích sẽ chạy thử ở hai khu vực và so sánh tỷ lệ chuyển đổi.",
+   "Ngay khi đợt kiểm tra chất lượng kết thúc, chúng tôi sẽ chia sẻ kết quả với tất cả phòng ban."
+  ]
+ },
+ "S19": {
+  "b1": [
+   "Dạo này thấy bạn trầm lắng quá. Mọi chuyện vẫn ổn chứ?",
+   "Thú thật, mình đã nhận nhiều việc hơn khả năng xoay xở.",
+   "Do lớp học buổi tối hay do công việc tình nguyện thế?",
+   "Do cả hai cùng lúc. Việc nào mình cũng đang bị chậm.",
+   "Nếu tạm nghỉ một trong hai việc thì có đỡ hơn không?",
+   "Có thể đấy. Nếu là bạn thì bạn sẽ mở lời với ban tổ chức thế nào?"
+  ],
+  "b3": [],
+  "ex": [
+   "Lẽ ra mình không nên nhận thêm hai dự án tự do trong lúc ôn thi cuối kỳ.",
+   "Thú thật là buổi phỏng vấn thử đầu tiên mình khá run, nhưng phần nhận xét lại rất hữu ích.",
+   "Do hai nhân viên nghỉ ốm, kho bị chậm tiến độ đóng gói đơn hàng xuất khẩu.",
+   "Mình biết thời hạn khá gấp, nên ngày mai họp cập nhật mình sẽ nêu vấn đề đó ra.",
+   "Biết cách giao bớt phần nhập liệu định kỳ giúp tôi dư ra bốn tiếng mỗi tuần cho việc lập kế hoạch."
+  ]
+ },
+ "S20": {
+  "b1": [
+   "Bạn cùng phòng của mình cứ rủ bạn bè sang chơi vào các tối trong tuần suốt.",
+   "Bạn đã nghĩ đến việc cùng thống nhất giờ giữ yên tĩnh chưa?",
+   "Mình không muốn bạn ấy cảm thấy mất tự nhiên ngay trong nhà của mình.",
+   "Vậy thì mình sẽ tập trung nói về việc bạn cần hoàn thành.",
+   "Nếu là bạn thì bạn sẽ diễn đạt thế nào?",
+   "Mình sẽ nói \"Đến khi mình thi xong, sau 10 giờ tụi mình nói nhỏ nhé?\""
+  ],
+  "b3": [],
+  "ex": [
+   "Bạn đã cân nhắc việc gom đơn từ hai nhà cung cấp để tiết kiệm phí giao hàng chưa?",
+   "Chúng tôi luôn đón tiếp thực tập sinh mới nồng nhiệt ngay ngày đầu để không ai thấy lạc lõng.",
+   "Cước hàng không tuần này tăng gấp đôi à? Nếu vậy thì mình kiểm tra phương án đường biển nhé.",
+   "Mình cần từ chối đề nghị tăng giá của họ một cách lịch sự — bạn sẽ diễn đạt trong email thế nào?",
+   "Mọi người gần phòng họp nói nhỏ một chút được không? Bên trong đang ghi âm cuộc gọi khách hàng."
+  ]
+ },
+ "S21": {
+  "b1": [
+   "Bạn có muốn đăng ký gói thành viên theo năm của bên mình không?",
+   "Trước khi quyết định, bạn nói rõ phí này bao gồm những gì được không?",
+   "Các lớp học nhóm đã bao gồm sẵn, nhưng tập với huấn luyện viên riêng sẽ tính thêm phí.",
+   "Nếu đóng theo tháng thì phải đăng ký tối thiểu bao lâu?",
+   "Không, nhưng bên mình cần báo trước một tháng nếu bạn muốn hủy.",
+   "Vậy nếu báo hủy hôm nay, tôi vẫn phải trả thêm một tháng đúng không?"
+  ],
+  "b3": [],
+  "ex": [
+   "Trước khi đăng ký gói phần mềm, hãy kiểm tra xem nó có tự động gia hạn không.",
+   "Mình hãy kiểm tra kỹ hàng mẫu trước khi cam kết ký hợp đồng mười hai tháng.",
+   "Anh có thể làm rõ liệu thủ tục hải quan đã nằm trong báo giá DDP của bên anh chưa?",
+   "Nhà mạng văn phòng yêu cầu thời hạn cam kết tối thiểu sáu tháng đối với gói doanh nghiệp.",
+   "Người thuê nhà phải báo trước ít nhất ba mươi ngày trước khi chuyển khỏi căn hộ."
+  ]
+ },
+ "S22": {
+  "b1": [
+   "Tại sao lượt đăng ký sáng nay lại giảm mạnh như vậy?",
+   "Đường dẫn bị lỗi, nhưng hiện chưa rõ lỗi kéo dài bao lâu.",
+   "Như vậy nghĩa là chúng ta đã mất toàn bộ lượt đăng ký sáng nay sao?",
+   "Chưa chắc. Một số lượt đăng ký đã được ghi nhận trước 9 giờ.",
+   "Chúng ta đang làm gì để hạn chế ảnh hưởng?",
+   "Chúng em đã chuyển sang biểu mẫu dự phòng trong lúc kiểm tra nhật ký hệ thống."
+  ],
+  "b3": [],
+  "ex": [
+   "Giá cước container tăng mạnh sau khi thời tiết xấu làm tàu bị trễ tại các cảng chính.",
+   "Báo giá cao hơn có đồng nghĩa chất lượng tốt hơn không? — Chưa chắc; mình cần kiểm tra thông số kỹ thuật.",
+   "Vui lòng báo tôi ngay khi khoản chuyển khoản tới tài khoản để bên tôi xuất hàng.",
+   "Chia đơn hàng cho hai nhà cung cấp giúp giảm thiểu ảnh hưởng nếu một nhà máy phải dừng hoạt động.",
+   "Luôn giữ sẵn một đơn vị vận tải dự phòng trong danh sách duyệt trước khi vào mùa cao điểm."
+  ]
+ },
+ "S23": {
+  "b1": [
+   "Địa điểm vẫn còn trống, nhưng phần lắp đặt sẽ tính thêm phí.",
+   "Anh có thể liệt kê từng khoản phí phát sinh giúp tôi không?",
+   "Phần lớn là chi phí cho đội ngũ đến lắp đặt từ tối hôm trước.",
+   "Nếu chuyển sang lắp đặt vào sáng diễn ra sự kiện thì sao?",
+   "Bên tôi có thể làm vậy, với điều kiện có thể vào địa điểm trước 6 giờ sáng.",
+   "Tôi sẽ hỏi bên địa điểm. Anh gửi báo giá mới hôm nay được không?"
+  ],
+  "b3": [],
+  "ex": [
+   "Giao hàng hỏa tốc và bốc dỡ cuối tuần đều bị tính thêm phí theo biểu giá của hãng vận tải này.",
+   "Trước khi duyệt hóa đơn, chúng tôi yêu cầu bên giao nhận bóc tách chi tiết các phí tại cảng.",
+   "Vui lòng xác nhận bằng văn bản rằng sẽ không có chi phí ẩn hay phụ phí nào khi hàng cập cảng.",
+   "Chúng tôi có thể giảm năm phần trăm, với điều kiện bên anh xác nhận toàn bộ đơn hàng trước thứ Sáu.",
+   "Sau khi chúng tôi bỏ tùy chọn giao gấp, nhà cung cấp đồng ý cập nhật lại bảng báo giá."
+  ]
+ },
+ "S24": {
+  "b1": [
+   "Bên thiết kế cứ đổi bố cục vào phút chót suốt thôi.",
+   "Trước hết mình nghe lý do của lần thay đổi gần nhất được không?",
+   "Hôm qua khách hàng mới yêu cầu tụi mình thêm logo nhà tài trợ.",
+   "Vậy vướng mắc là cách xử lý yêu cầu đến muộn. Mình hiểu vậy đúng chứ?",
+   "Đúng thế. Tụi mình không thể cứ để lỡ hạn in ấn mãi được.",
+   "Mình chốt hạn nhận yêu cầu và cử người duyệt các ngoại lệ nhé."
+  ],
+  "b3": [],
+  "ex": [
+   "Thay đổi thiết kế bao bì vào phút chót thường gây trễ sản xuất rất tốn kém.",
+   "Một vài phàn nàn từ khách hàng đã khiến cả nhóm rà soát lại toàn bộ bảng kiểm giao hàng.",
+   "Vậy phòng kinh doanh gửi dự báo vào thứ Hai còn kho xác nhận tồn vào thứ Ba — như vậy hợp lý chứ?",
+   "Mọi yêu cầu mua hàng gửi sau mốc 4 giờ chiều sẽ được xử lý vào sáng hôm sau.",
+   "Cả hai nhóm đều có lý lẽ thuyết phục, nên giám đốc vận hành phải đưa ra quyết định cuối cùng."
+  ]
+ },
+ "S25": {
+  "b1": [
+   "Ai cũng có vẻ mê bộ phim đó. Phim có hay đúng như lời đồn không?",
+   "Về hình ảnh thì có. Cốt truyện chưa thực sự thuyết phục mình.",
+   "Có điểm nào bạn thấy chưa ổn?",
+   "Đoạn kết khá vội nếu so với nhịp phim chậm ở phần đầu.",
+   "Bạn vẫn sẽ khuyên người khác đi xem chứ?",
+   "Chỉ khi bạn quan tâm đến bối cảnh hơn là cốt truyện."
+  ],
+  "b3": [],
+  "ex": [
+   "Mọi người bàn tán về tiệm rang cà phê mới đó mấy tháng trời, và chất lượng đúng thật như lời đồn.",
+   "Tôi chưa hoàn toàn bị thuyết phục bởi dự báo của nhà cung cấp nên đã xin thêm số liệu năm ngoái.",
+   "Nhạc phim rất xuất sắc, dù những đoạn hài hước không thực sự hợp gu mình lắm.",
+   "Vì phần hỏi đáp chỉ có hai mươi phút nên đoạn cuối buổi hội thảo có cảm giác hơi vội.",
+   "Cả nhóm đạt độ chính xác rất ấn tượng, xét đến việc họ có rất ít thời gian để làm sạch dữ liệu."
+  ]
+ },
+ "S26": {
+  "b1": [
+   "Xin lỗi, mình vẫn đang nghe mà. Mình chỉ cần trả lời tin nhắn này thôi.",
+   "Mình hiểu là gấp, nhưng mình cứ bị đứt mạch suy nghĩ.",
+   "Mình không thể vừa theo dõi câu chuyện vừa nhắn tin cùng lúc được sao?",
+   "Có thể, nhưng mình muốn đợi đến khi bạn rảnh hơn.",
+   "Cho mình hai phút thôi, rồi mình cất điện thoại ngay.",
+   "Được đấy. Sau đó cả hai mình cùng cất điện thoại nhé."
+  ],
+  "b3": [],
+  "ex": [
+   "Mỗi lần có thông báo kêu to giữa lúc thuyết trình là mình lại bị đứt mạch suy nghĩ.",
+   "Trong quán cà phê ồn quá nên mình rất khó theo kịp câu chuyện.",
+   "Mình muốn đọc kỹ hợp đồng vào sáng mai hơn là xem vội tối nay.",
+   "Khi buổi họp bắt đầu, mọi người tắt tiếng máy tính và cất hết điện thoại đi.",
+   "Mình dời cuộc gọi sang 3 giờ 30 để bạn học xong trước nhé? — Ừ, vậy ổn đấy."
+  ]
+ },
+ "S27": {
+  "b1": [
+   "Mình chỉ còn hai chỗ thôi. Có nên mời cả nhóm không?",
+   "Mình rất muốn, nhưng như thế sẽ vượt quá số chỗ cho phép.",
+   "Nếu chỉ mời hai người trong số họ thì có ngại không?",
+   "Có thể mọi người sẽ nghĩ là mình thiên vị.",
+   "Vậy bạn gợi ý cách nào khác?",
+   "Hay mình tổ chức một bữa trưa riêng cho cả nhóm?"
+  ],
+  "b3": [],
+  "ex": [
+   "Chất thêm hai pallet nữa sẽ khiến xe tải vượt quá tải trọng cho phép.",
+   "Từ chối lời mời hơi ngại một chút, nên mình đã giải thích thẳng lịch trình của mình.",
+   "Nếu không phản hồi trước thứ Sáu, trông sẽ có vẻ như chúng ta không còn quan tâm nữa.",
+   "Dùng bảng chấm điểm rõ ràng giúp nhân viên thu mua không bao giờ bị nghĩ là thiên vị.",
+   "Nhớ gửi bản cập nhật cho cả các đồng nghiệp làm từ xa để không ai cảm thấy bị bỏ quên."
+  ]
+ },
+ "S28": {
+  "b1": [
+   "Xu hướng này đang phủ sóng khắp nơi. Mình dùng nó cho đợt ra mắt đi.",
+   "Có thể sẽ thu hút chú ý, nhưng liệu có tiếp cận đúng đối tượng?",
+   "Đối thủ của chúng ta đã thu về hàng nghìn lượt xem nhờ xu hướng đó đấy.",
+   "Mình có biết bao nhiêu người xem đã thực sự đăng ký không?",
+   "Chưa biết. Ý bạn là mình nên bỏ luôn ý tưởng này sao?",
+   "Mình sẽ thử so sánh với video giới thiệu sản phẩm trước khi chốt."
+  ],
+  "b3": [],
+  "ex": [
+   "Một tạp chí chuyên ngành nhỏ đôi khi tiếp cận đúng đối tượng tốt hơn một bài đăng viral.",
+   "Đối thủ chính của chúng ta vừa hạ phí giao hàng, nên mình cần xem lại gói dịch vụ hiện tại.",
+   "Sau khi xem mức thuế nhập khẩu liên quan, chúng tôi quyết định bỏ ý định tự nhập trực tiếp.",
+   "Trước khi áp dụng mẫu email mới đại trà, mình hãy chạy thử đối chứng với mẫu cũ trong một tuần.",
+   "Để so sánh công bằng giữa các nhà cung cấp, hãy quy đổi mọi báo giá về cùng một điều kiện Incoterms."
+  ]
+ },
+ "S29": {
+  "b1": [
+   "Chúng ta nên tổ chức hội thảo trực tuyến hay trực tiếp?",
+   "Làm trực tuyến sẽ giảm chi phí nhưng mất phần thực hành trực tiếp.",
+   "Mình có thể làm song song cả hai hình thức cùng lúc không?",
+   "Được, nhưng mình cần người phụ trách khung trò chuyện.",
+   "Với ngân sách hiện tại thì bạn sẽ chọn phương án nào?",
+   "Mình sẽ tổ chức sự kiện nhỏ hơn rồi chia sẻ bản ghi sau."
+  ],
+  "b3": [],
+  "ex": [
+   "Đàm phán chiết khấu theo sản lượng năm đã giúp đội thu mua cắt giảm tám phần trăm chi phí.",
+   "Sinh viên mới ra trường tự tin nhanh hơn nhiều nhờ bài tập Excel thực hành thay vì chỉ nghe giảng.",
+   "Chúng ta có thể đi đường hàng không, tuy nhiên cách đó sẽ ngốn gần nửa ngân sách logistics tháng này.",
+   "Giữa hai vị trí kho đó, mình sẽ chọn kho gần cảng Cát Lái hơn.",
+   "Nâng cấp cả mười máy quét không đủ trong ngân sách hiện tại, nên mình thay trước năm máy nhé."
+  ]
+ },
+ "S30": {
+  "b1": [
+   "Có gì thay đổi sau khi chúng ta chạy loạt quảng cáo mới?",
+   "Lượt đăng ký tăng từ 80 lên 100, tức tăng 25%.",
+   "Vậy là quảng cáo mang lại toàn bộ hai mươi lượt đăng ký tăng thêm đó sao?",
+   "Chưa thể kết luận như vậy. Mình còn gửi cả bản tin qua email.",
+   "Bạn sẽ kiểm tra những gì trước khi tăng ngân sách?",
+   "Mình sẽ so sánh chi phí cho mỗi lượt đăng ký của hai kênh."
+  ],
+  "b3": [],
+  "ex": [
+   "Tỷ lệ giao hàng đúng hạn của chúng tôi tăng từ 84% vào tháng Một lên 93% vào tháng Ba.",
+   "Đơn hàng hằng tháng đạt 600 sản phẩm, tương ứng mức tăng 20% so với quý trước.",
+   "Tình trạng ùn tắc nặng tại cảng là nguyên nhân chính gây ra phần lớn các đợt giao trễ tháng trước.",
+   "Hôm qua chúng tôi đã gửi yêu cầu báo giá tới sáu nhà cung cấp bao bì đạt chuẩn.",
+   "Trước khi đổi hãng vận chuyển, chúng ta cần bằng chứng rõ ràng rằng tuyến mới nhanh hơn ổn định."
+  ]
+ },
+ "S31": {
+  "b1": [
+   "Cuối tuần không lên mạng của bạn diễn ra thế nào?",
+   "Mình chỉ duy trì được đến trưa, ngắn hơn mình tưởng.",
+   "Điều gì khiến bạn phải lên mạng lại vậy?",
+   "Mình cần tra đường rồi rốt cuộc lại xem cả tin nhắn.",
+   "Bạn có định thử lại lần nữa không?",
+   "Có, nhưng lần tới mình sẽ tải sẵn bản đồ."
+  ],
+  "b3": [],
+  "ex": [
+   "Mình thử cai cà phê một tuần nhưng chỉ trụ được ba ngày rồi lại mua một ly latte đá.",
+   "Mình mở điện thoại chỉ để xem thời tiết mà rốt cuộc lại lướt video suốt một tiếng.",
+   "Kỳ thực tập khá áp lực, nhưng nó dạy mình cách bộ chứng từ xuất khẩu vận hành ngoài thực tế.",
+   "Đặt chỗ container trước hai tuần giúp tránh được phụ phí mùa cao điểm.",
+   "Kiểm tra tin nhắn công việc ngay trước khi ngủ là thói quen khó bỏ nhất đối với mình."
+  ]
+ },
+ "S32": {
+  "b1": [
+   "Bạn có hứng tham gia nhóm luyện nói hằng tuần không?",
+   "Có, miễn là ai cũng có đủ thời gian nói.",
+   "Nếu có hơn sáu người tham gia thì sao?",
+   "Mình có thể chia cặp rồi đổi bạn nói khi hết nửa buổi.",
+   "Làm thế nào để giữ cuộc thảo luận đi đúng trọng tâm?",
+   "Mình chọn chủ đề trước rồi luân phiên điều phối nhóm nhé."
+  ],
+  "b3": [],
+  "ex": [
+   "Chiều thứ Bảy này bạn có hứng cùng luyện các câu hỏi phỏng vấn thử không?",
+   "Mình rất sẵn lòng cho nhóm học tại nhà mình, miễn là tụi mình xong trước chín giờ.",
+   "Để ai cũng có nhiều thời gian tập nói hơn, mình chia cặp cho phần nhập vai đàm phán nhé.",
+   "Trong câu lạc bộ tiếng Anh hằng tuần, các thành viên luân phiên chọn bài đọc và dẫn phần khởi động.",
+   "Người chủ trì khéo léo sẽ nhẹ nhàng điều tiết khi một người bắt đầu nói lấn át cả buổi."
+  ]
+ },
+ "S33": {
+  "b1": [
+   "Mình rất muốn đi bộ cùng mọi người, nhưng sợ mình làm chậm cả nhóm.",
+   "Mục đích là dành thời gian bên nhau mà. Mình đâu cần vội.",
+   "Nhỡ mình không đi hết được cả chặng đường thì sao?",
+   "Mình có thể đi đường ngắn hơn nếu như vậy bạn thấy thoải mái hơn.",
+   "Mình vẫn chưa chắc có muốn chốt đi ngay không.",
+   "Không sao đâu. Hay bạn đi cùng bọn mình đoạn đầu thôi?"
+  ],
+  "b3": [],
+  "ex": [
+   "Đừng ngại đặt câu hỏi trong buổi đào tạo — bạn không hề làm chúng tôi chậm lại đâu.",
+   "Mục đích cốt lõi của buổi luyện tập là được phép sai an toàn trước buổi phỏng vấn thật.",
+   "Bạn cứ thong thả đọc kỹ thư mời nhận việc — chúng tôi không vội cần câu trả lời ngay hôm nay.",
+   "Chào mừng bạn tham gia buổi chạy bộ Chủ nhật, nhưng đừng áp lực nhé nếu bạn muốn nghỉ ngơi.",
+   "Chặng đầu của cung đường ven biển hoàn toàn bằng phẳng và rất dễ đi cho người mới."
+  ]
+ },
+ "S34": {
+  "b1": [
+   "Bạn bén duyên với ngành marketing như thế nào?",
+   "Tôi bắt đầu từ vị trí thực tập sinh, viết nội dung cho sự kiện địa phương.",
+   "Dự án nào đã dạy cho bạn nhiều điều nhất?",
+   "Tôi tiếp quản một hội thảo chỉ hai tuần trước ngày diễn ra.",
+   "Bạn đã xử lý ra sao khi địa điểm tổ chức bất ngờ bị hủy?",
+   "Tôi tìm địa điểm thay thế rồi gọi xác nhận với từng khách."
+  ],
+  "b3": [],
+  "ex": [
+   "Điều gì ban đầu khiến bạn muốn theo đuổi ngành thu mua và quản trị chuỗi cung ứng?",
+   "Vào năm cuối, cô ấy làm thực tập sinh xuất nhập khẩu tại một công ty giao nhận vận tải.",
+   "Khi điều phối viên nghỉ phép, tôi phải tiếp quản việc theo dõi mười hai đơn mua hàng đang chạy.",
+   "Con tàu dự kiến sẽ cập cảng Hải Phòng vào sáng sớm thứ Năm.",
+   "Khi thỏa thuận với nhà cung cấp chính đổ bể, chúng tôi lập tức liên hệ nhà cung cấp dự phòng trong danh sách rút gọn."
+  ]
+ },
+ "S35": {
+  "b1": [
+   "Công cụ đặt lịch của bạn giải quyết vấn đề gì?",
+   "Công cụ giúp các nhóm nhỏ tránh đặt trùng lịch.",
+   "Tại sao một chiếc lịch dùng chung lại chưa đủ?",
+   "Có thể là đủ, trừ khi khách hàng cần tự đặt lịch.",
+   "Bạn có thể cho tôi một ví dụ cụ thể không?",
+   "Khách có thể chọn giờ trống mà không cần gửi email hỏi trước."
+  ],
+  "b3": [],
+  "ex": [
+   "Dùng lịch cửa kho cập nhật trực tiếp giúp chấm dứt tình trạng xe giao hàng đặt trùng khung giờ.",
+   "Mọi người đều điền lịch đánh giá nhà cung cấp vào lịch dùng chung để không bị trùng nhau.",
+   "Bảng tính hiện tại có thể là đủ, trừ khi bạn cần cảnh báo tồn kho theo thời gian thực ở cả ba kho.",
+   "Chiều thứ Tư tôi có hai khung giờ trống nếu bạn muốn cùng rà soát bộ chứng từ vận chuyển.",
+   "Nhiều công ty nhỏ tiếp tục gắn bó với phần mềm kế toán cũ vì đào tạo lại nhân viên mất thời gian."
+  ]
+ },
+ "S36": {
+  "b1": [
+   "Tại sao các bạn lại chuyển phần thông tin chi tiết sản phẩm ra mặt sau?",
+   "Chúng tôi muốn khách nhìn qua là thấy ngay lợi ích chính.",
+   "Làm vậy chẳng phải chúng ta đang bỏ sót những thông tin người mua cần sao?",
+   "Chúng tôi giữ số liệu chính ở mặt trước và thêm bảng so sánh ở bên trong.",
+   "Làm sao các bạn biết được bố cục mới có hiệu quả hay không?",
+   "Chúng tôi sẽ đo thời gian người đọc cần để tìm thấy giá."
+  ],
+  "b3": [],
+  "ex": [
+   "Một bảng điều khiển KPI thiết kế tốt giúp quản lý nhìn qua là thấy ngay các đơn hàng quá hạn.",
+   "Chẳng phải chúng ta đang gánh thêm rủi ro khi chỉ phụ thuộc vào một nhà cung cấp nước ngoài cho linh kiện này sao?",
+   "Hãy đặt các số liệu trọng tâm ở trang tóm tắt và chuyển bảng dữ liệu thô xuống phần phụ lục.",
+   "Hiển thị thời gian giao hàng ngay từ đầu giúp giảm bớt câu hỏi phát sinh từ người mua.",
+   "Cải thiện bố cục bảng báo giá giúp việc so sánh ba nhà cung cấp nhanh hơn hẳn."
+  ]
+ }
+}

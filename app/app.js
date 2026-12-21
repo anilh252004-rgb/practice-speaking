@@ -10,6 +10,7 @@
     { key: 'B', name: 'Đời sống', desc: 'Giao tiếp hàng ngày: xã giao, ăn uống, du lịch, nhà ở, sức khỏe, dịch vụ' },
     { key: 'C', name: 'Công sở', desc: 'Môi trường làm việc: stand-up, họp, thuyết trình, đàm phán, phỏng vấn' },
     { key: 'D', name: 'Nghe → Nói', desc: 'Kỹ thuật nghe hiểu sâu: nối âm, nuốt âm, trọng âm câu, bắt ý & diễn đạt lại' },
+    { key: 'S', name: 'Sổ tay 36 tình huống', desc: 'Hội thoại 3 lượt từ sổ tay B1–B2 (đời sống & công sở), kèm bài gốc British Council để nghe giọng thật' },
   ];
 
   const TABS = [
@@ -259,7 +260,7 @@
         <section class="hero-grid" aria-label="Tổng quan học tập">
           <div class="hero-card hero-progress-card">
             <div class="hero-kicker">🎙️ Lộ trình Nghe – Nói B1–B2 → C1</div>
-            <h1 class="hero-title">Bảng điều khiển 23 phiên học</h1>
+            <h1 class="hero-title">Bảng điều khiển ${state.lessons.length} bài học</h1>
             <p class="hero-desc">
               Luyện phản xạ theo quy trình 6 bước: nghe hội thoại karaoke, học thẻ từ ngắt quãng, nhại giọng Shadowing và thực hành tình huống thực tế.
             </p>
@@ -662,6 +663,9 @@
       if (parts[1]) window.PS.youtube.renderLesson(main, parts[1]);
       else window.PS.youtube.renderList(main);
       state.activeCleanup = window.PS.youtube.cleanup;
+    } else if (parts[0] === 'topics') {
+      updateActiveNav('topics');
+      window.PS.vocab.renderTopics(main, parts[1] || null);
     } else if (parts[0] === 'mywords') {
       updateActiveNav('mywords');
       window.PS.selection.renderMyWords(main);
@@ -686,6 +690,12 @@
         throw new Error(`Không tải được lessons.json (HTTP ${lessonsRes.status})`);
       }
       state.lessons = await lessonsRes.json();
+      // Sổ tay 36 tình huống (S01..S36) + từ vựng theo chủ đề
+      const [stRes] = await Promise.all([
+        fetch('./data/sotay.json', { cache: 'no-cache' }).catch(() => null),
+        window.PS.vocab ? window.PS.vocab.load() : null,
+      ]);
+      if (stRes && stRes.ok) state.lessons = state.lessons.concat(await stRes.json());
       state.lessons.forEach((l) => {
         state.lessonMap[l.code.toUpperCase()] = l;
       });
@@ -710,6 +720,8 @@
           state.viData = parsed;
         }
       }
+      const stVi = await fetch('./data/sotay_vi.json', { cache: 'no-cache' });
+      if (stVi.ok) Object.assign(state.viData, await stVi.json());
     } catch (_) {
       state.viData = {};
     }

@@ -67,8 +67,27 @@ Khi người học dán khối `STATE_LOG` mới nhất và gõ **`Đề xuất 
 
 ## 4. Nhật ký (Dán STATE_LOG từng phiên tại đây)
 
-*(Chưa có phiên hoàn thành — hãy dán khối `STATE_LOG` mới nhất lên trên cùng sau mỗi lần học.)*
+*(Dán khối `STATE_LOG` mới nhất lên trên cùng sau mỗi lần học.)*
 
 ```yaml
-# Dán STATE_LOG phiên đầu tiên của bạn tại đây
+STATE_LOG
+Ngày: 2026-12-21
+Phiên: C01 – Báo cáo tiến độ / Stand-up (Nhóm C – Công sở)
+Đã học: Listening drill, Lexical Bank 8 cụm, Shadowing 4 câu, Scenario PO 5120, 2 lượt AI Loop (Claude làm mẫu)
+Lỗi ngữ pháp cần chú ý:
+  - custom ≠ customs (hải quan)
+  - effect to → affect / an effect on
+  - ask somebody TO do something
+  - thiếu mạo từ a / the / our trước danh từ đếm được
+  - "more expensive about 15%" → "roughly 15% more"
+Lỗi Listening cần chú ý:
+  - Nối âm: held‿up‿at
+  - Nuốt âm /t/: asked for, doesn't clear → nghe theo ngữ cảnh
+Từ vựng ôn (Spaced Repetition):
+  on track, behind schedule, flag a risk, chase the supplier, have a knock-on effect,
+  held up at customs, a workaround, keep someone in the loop,
+  as far as I know, we'd be looking at, worth the extra cost, partial order
+Lịch ôn: 2026-12-22 → 2026-12-24 → 2026-12-28 → 2027-01-04 → 2027-01-20
+Ghi chú: người học chưa tự nói lượt nào → phiên sau ưu tiên tự trả lời.
+Đề xuất phiên tiếp theo: D01 – Nối âm và nuốt âm
 ```

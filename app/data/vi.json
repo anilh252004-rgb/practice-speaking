@@ -1,0 +1,625 @@
+{
+ "A01": {
+  "b1": [
+   "Cảm ơn mọi người đã tham gia họp. Ba tuần nữa là vào mùa cao điểm rồi nên hôm nay mình cần chốt phương án thuê thêm kho lưu trữ. Tom, tình hình ở kho chính hiện tại thế nào rồi?",
+   "Hiện kho đã đầy 90% sức chứa nên mình có hỏi báo giá một kho bên thứ ba gần Bình Dương. Giá họ khá cao, nhưng họ nhận pallet bên mình được ngay từ thứ Hai, nên mình nghĩ chiều nay ký hợp đồng ngắn hạn với họ luôn và—",
+   "Xin lỗi cắt lời Tom một chút nhé. Trước khi ký gì thì sáng nay mình vừa nhận được báo giá cập nhật từ đối tác logistics hiện tại của mình.",
+   "Ồ, thật à? Bạn cứ nói đi—lát nữa cho mình nói nốt một ý ngắn về khung giờ ra vào kho nhé.",
+   "Tất nhiên rồi. Đối tác hiện tại có thể cho mình thuê thêm hai khu vực chứa hàng với giá thấp hơn 18% so với báo giá mới. Nếu mời thêm Sarah xem phần ngân sách nữa thì mức này vẫn nằm trong hạn mức quý 4 của mình.",
+   "Phát hiện kịp thời lắm, Lan. Mình tạm gác chuyện ký hợp đồng lại đã, giờ mình nhường lời cho Tom trước để nói về khung giờ ra vào kho nhé."
+  ],
+  "b3": [
+   "Nếu chuyển sang Carrier A, họ cam kết giao hàng ngay ngày hôm sau cho toàn bộ tuyến miền Bắc, nên mình đề xuất chốt—",
+   "Xin lỗi ngắt lời Tom một chút, mình xen ngang xíu được không? Mình vừa kiểm tra bảng phụ phí của họ, phí nhiên liệu mùa cao điểm sẽ làm mình vượt ngân sách đấy.",
+   "Ý hay đấy—để mình nói nốt phần thời gian vận chuyển rồi mình đặt chi phí của các bên lên so sánh trực tiếp luôn.",
+   "Bạn cứ tiếp tục đi. Xong rồi mình muốn mời Anna tham gia để xác nhận giờ chốt xuất hàng của bên mình.",
+   "Nhất trí. Rồi, Carrier A lấy hàng lúc 6 giờ chiều, như vậy bộ phận đóng gói có thêm một tiếng nữa. Giờ mình chuyển lời cho Anna nhé."
+  ],
+  "ex": [
+   "Xin lỗi cho mình xen ngang một chút, bên mình vừa nhận được báo giá thấp hơn từ nhà cung cấp hiện tại.",
+   "Xin lỗi cắt lời Tom nhé, mình kiểm tra lại ngày giao hàng trước khi sang phần tiếp theo được không?",
+   "Mình tạm gác chuyện hợp đồng lại đến khi xác nhận xong khung giờ hoạt động của kho nhé.",
+   "Câu hỏi hay đấy—để mình nói nốt ý này rồi sẽ đi thẳng vào bảng chi tiết chi phí.",
+   "Lan cứ nói đi, mình rất cần xem các số liệu mới cập nhật.",
+   "Mình muốn mời trưởng nhóm kho tham gia để kiểm tra lại lịch xếp hàng.",
+   "Phần giá cả xong rồi, giờ mình nhường lời cho Anna cập nhật tình hình tồn kho nhé.",
+   "Nói thêm ý của Sarah, nếu chia đơn hàng ra đi bằng hai xe tải thì có thể tiết kiệm được 10% đấy."
+  ]
+ },
+ "A02": {
+  "b1": [
+   "Anna, bạn đã xem đề xuất của GreenBox Packaging chưa? Báo giá của họ thấp hơn nhà cung cấp hiện tại 15%, nên mình đang muốn chuyển toàn bộ hợp đồng năm sang cho họ.",
+   "Mình xem rồi, Mark, mức giá trông rất cạnh tranh. Tuy nhiên, theo những gì mình thấy qua lô hàng mẫu thì chất lượng in của họ có xu hướng hơi không đồng đều giữa các lần chạy máy.",
+   "Thật sao? Lỗi đó có nghiêm trọng không, hay chỉ là lỗi nhỏ mình xử lý được?",
+   "Không hẳn là lý do để loại ngay, nhưng chuyển 100% sản lượng ngay trước Tết Nguyên đán thì có vẻ hơi mạo hiểm. Có vẻ công suất ca đêm của họ khá hạn chế khi đơn hàng tăng đột biến.",
+   "Ừm, mình hiểu ý bạn rồi. Mình cũng chẳng muốn tiết kiệm được chút tiền trên giấy tờ rồi đến tháng Giêng lại bị thiếu thùng carton.",
+   "Đúng vậy. Ở một mức độ nào đó, giá rẻ hơn của họ sẽ hợp lý nếu mình giao cho họ mấy mã hàng tiêu chuẩn trước. Có lẽ nên chạy thử một đơn hàng 20% sản lượng vào tháng tới trước khi cam kết hợp đồng cả năm."
+  ],
+  "b3": [
+   "Nếu mình bỏ bớt bước kiểm tra chất lượng với các nhà cung cấp quen, mỗi lô hàng sẽ tiết kiệm được hai ngày.",
+   "Mình cũng đồng ý một phần—làm vậy chắc chắn sẽ đẩy nhanh tiến độ. Nhưng theo mình thấy thì ngay cả nhà cung cấp uy tín cũng hay sơ suất một chút khi chạy gấp trước dịp lễ.",
+   "Vậy bạn nghĩ bỏ kiểm hàng là không nên à?",
+   "Không hẳn với mấy mặt hàng ít rủi ro. Có lẽ mình nên giữ kiểm tra ngẫu nhiên cho các dòng bao bì chính, để tránh phát hiện hàng lỗi quá muộn."
+  ],
+  "ex": [
+   "Giá cước vận chuyển có xu hướng tăng mạnh vào tháng trước Tết Nguyên đán.",
+   "Có lẽ nên chạy thử một đơn hàng nhỏ trước khi ký hợp đồng năm.",
+   "Theo những gì mình thấy từ báo cáo, thời gian chờ hàng (lead time) đã cải thiện đôi chút.",
+   "Có thể nói rằng việc phụ thuộc vào một nhà cung cấp duy nhất sẽ làm tăng rủi ro chuỗi cung ứng của mình.",
+   "Đơn giá thấp hơn không nhất thiết có nghĩa là tổng chi phí thấp hơn.",
+   "Giao 10.000 sản phẩm trong vòng 4 ngày có vẻ hơi quá sức với họ.",
+   "Có vẻ năng lực của họ khá hạn chế mỗi khi có đơn hàng gấp.",
+   "Mình đồng ý với ý đó ở một mức độ nào đó, nhưng mình vẫn cần một phương án dự phòng."
+  ]
+ },
+ "A03": {
+  "b1": [
+   "Chào Kevin, mình cập nhật nhanh lô hàng đi Singapore theo mã đặt chỗ (booking) B-K-4-0-9 nhé. Tàu cập cảng vào thứ Ba, và bên mình cần phiếu đóng gói (packing list) bản cuối trước 4 giờ chiều mai. Ngoài ra, có thêm một khoản phí làm hàng tại cảng nhỏ—",
+   "Xin lỗi Claire, đầu dây bên mình nghe hơi chập chờn. Mình chưa nghe rõ số booking với khoản phí bạn vừa nói. Bạn nhắc lại giúp mình được không?",
+   "Được chứ. Mã booking là B-K-4-0-9, còn phí xếp dỡ tại cảng là 115 đô la.",
+   "Mình hỏi lại cho rõ nhé, bạn nói là 15 hay 50?",
+   "15 ấy—tổng cộng là 1-1-5 đô la.",
+   "Mình rõ rồi, cảm ơn bạn. Còn về hạn chót, ý bạn là 4 giờ chiều giờ Singapore hay giờ Việt Nam?",
+   "4 giờ chiều giờ Việt Nam, để bộ phận chứng từ bên mình kịp nộp mọi thứ trước giờ cắt máng tại cảng.",
+   "Vậy để mình xác nhận xem có hiểu đúng không nhé: mình cần gửi email phiếu đóng gói bản cuối trước 4 giờ chiều mai theo giờ Việt Nam, theo mã B-K-4-0-9. Cho chắc ăn, bạn gửi giúp mình một email xác nhận nhanh nữa được không?"
+  ],
+  "b3": [
+   "Bên mình đã đặt chỗ cho 14 pallet trên chuyến bay thứ Năm, và hạn chót giao hàng vào kho là 2 giờ chiều.",
+   "Xin lỗi, đường truyền hơi chập chờn—mình chưa nghe rõ số lượng pallet. Bạn nói 14 hay 40 vậy?",
+   "14—1-4 pallet nhé.",
+   "Cảm ơn bạn. Cho mình hỏi rõ lại, 2 giờ chiều là hạn nộp chứng từ hay hạn giao hàng?",
+   "Là hạn giao hàng tại nhà ga hàng hóa sân bay.",
+   "Vậy nếu mình hiểu đúng thì xe tải phải giao đủ 14 pallet tới sân bay trước 2 giờ chiều thứ Năm. Cho chắc ăn, mình sẽ gửi email tóm tắt lại cho bạn ngay."
+  ],
+  "ex": [
+   "Xin lỗi, mình chưa nghe rõ tên tàu—bạn đọc lại thêm một lần nữa được không?",
+   "Đường truyền bên bạn hơi chập chờn—để mình tắt camera cho tiếng rõ hơn nhé.",
+   "Cho mình hỏi rõ lại, báo giá đó đã bao gồm vận tải nội địa về kho bên mình chưa?",
+   "Bạn nhắc lại điều khoản thanh toán giúp mình được không? Lúc nãy bị mất tiếng.",
+   "Ý bạn là 4 giờ chiều giờ Việt Nam hay giờ Singapore?",
+   "Vậy nếu mình hiểu đúng thì đến thứ Năm mình mới bắt đầu bị tính phí lưu container tại bãi (demurrage).",
+   "Bạn đánh vần mã đặt chỗ đó giúp mình được không?",
+   "Cho chắc ăn, mình sẽ gửi bản tóm tắt bằng văn bản ngay sau cuộc gọi này."
+  ]
+ },
+ "A04": {
+  "b1": [
+   "Chào mừng Minh đi thăm nhà cung cấp về nhé. Nhà máy mới của họ trông thế nào?",
+   "Thật lòng là quy củ hơn mình tưởng nhiều. Giờ họ chạy hai dây chuyền đầy đủ, nên thời gian chờ hàng (lead time) tiêu chuẩn giảm xuống còn 5 ngày—xin lỗi, mình nói nhầm, là 5 ngày làm việc, không tính cuối tuần.",
+   "Thế vẫn nhanh hơn nhà cung cấp hiện tại của mình. Còn khâu kiểm soát chất lượng thì sao?",
+   "À, trước khi đơn hàng nào xuất kho, họ đều làm một bước—ôi, tự nhiên mình quên mất từ đó—ý mình là kiểm tra ngẫu nhiên các thùng hàng thành phẩm trước khi xếp lên xe ấy.",
+   "Ý bạn là kiểm tra trước khi giao hàng (pre-shipment inspection) à?",
+   "Đúng rồi, chính nó đấy! Để mình diễn đạt lại chỗ hàng lỗi một chút, vì ghi chú của mình nghe có vẻ hơi gắt. Quý trước họ đúng là có hai sự cố nhỏ—hay chính xác hơn là hai lô bị giao trễ—nhưng cả hai đều do khu vực đó bị cúp điện.",
+   "Thông tin hữu ích đấy. Vậy nhìn chung bạn có đề xuất đưa họ vào danh sách rút gọn không?",
+   "Nói cách khác thì hiện tại họ đã sẵn sàng cho các đơn hàng quy mô vừa rồi, dù mình vẫn muốn thử một lô mẫu trước đã."
+  ],
+  "b3": [
+   "Vậy bạn nghĩ mình nên bỏ hẳn nhà cung cấp hiện tại à?",
+   "Khoan—để mình nói lại cho rõ. Ý mình không phải là bỏ hẳn họ, mà là mình nên giảm sự phụ thuộc vào một nguồn cung duy nhất.",
+   "Mình hiểu rồi. Còn nhà cung cấp dự phòng thì giao hàng nhanh cỡ nào?",
+   "Khoảng 10 ngày—xin lỗi, mình nói nhầm, 10 ngày làm việc, hay chính xác hơn là trọn 2 tuần nếu hải quan xử lý lâu hơn. Nói cách khác, họ làm rất ổn với các đơn đặt theo kế hoạch, chỉ không hợp với mấy đơn khẩn cấp phút chót thôi."
+  ],
+  "ex": [
+   "Lô hàng sẽ tới vào thứ Ba—xin lỗi, mình nói nhầm, sáng thứ Tư nhé.",
+   "Bên mình có hai khiếu nại—hay chính xác hơn là hai thắc mắc về mẫu hóa đơn mới.",
+   "Vấn đề không nằm ở đơn giá—ý mình là các khoản phụ phí cảng ẩn cộng dồn lại rất nhanh.",
+   "Nghe có vẻ hơi thẳng quá—để mình diễn đạt lại để nhà cung cấp dễ nắm hơn.",
+   "Họ dùng một loại màng bọc bảo vệ chuyên dụng—tự nhiên mình quên mất tên gọi—để chống ẩm.",
+   "Nói cách khác, trả thêm 3% bây giờ lại giúp mình tiết kiệm được nguyên một tuần phí lưu kho.",
+   "Thời gian phản hồi của họ—nói sao cho khéo nhỉ?—hơi chậm hơn mức bên mình kỳ vọng một chút.",
+   "Mình đặt lịch sáng thứ Sáu nhé—à thôi bỏ đi, thứ Sáu kho đóng cửa sớm."
+  ]
+ },
+ "A05": {
+  "b1": [
+   "Chào buổi sáng, Minh! Chuyến đi Vũng Tàu cuối tuần vừa rồi của bạn thế nào?",
+   "Ừm, nói ngắn gọn thì rất đáng nhớ—chỉ là không theo cách tụi mình lên kế hoạch thôi!",
+   "Ôi không, có chuyện gì thế?",
+   "Mọi chuyện bắt đầu từ lúc tụi mình rời thành phố trễ một tiếng vào sáng thứ Bảy. Đến trưa thì tự nhiên trời đổ cơn bão lớn, đường ven biển ngập rất nhanh. Tệ hơn nữa là chiếc xe thuê bị nổ lốp ngay ngoài một ngôi làng nhỏ.",
+   "Thật á? Rồi bạn xoay xở sao để thoát khỏi tình huống đó?",
+   "May sao có anh thợ sửa xe gần đó giúp thay lốp trong 20 phút. Dù vậy tụi mình vẫn lỡ chuyến phà cuối ra đảo, nên đành ngồi ở một quán cà phê yên tĩnh ven biển đợi tạnh mưa. Cuối cùng thì cũng tìm được một cái homestay dễ thương gần đó và ăn bữa hải sản nướng siêu ngon.",
+   "Haha, vậy tóm lại là: thời tiết tệ, nổ lốp, lỡ phà—nhưng cuối cùng vẫn có một bữa tối tuyệt vời đúng không?",
+   "Chuẩn luôn! Kết luận rút ra là chuyến sau chắc chắn mình sẽ xem dự báo thời tiết trước khi đặt phòng."
+  ],
+  "b3": [
+   "Mình nghe nói vụ giao hàng mẫu hôm thứ Sáu hơi căng thẳng—có chuyện gì xảy ra vậy?",
+   "Nói ngắn gọn là tụi mình giao kịp giờ, suýt soát luôn! Mọi chuyện bắt đầu khi một cơn mưa lớn bất ngờ ập tới tầm 2 giờ chiều làm ngập cây cầu chính. Tệ hơn nữa là khách cần nhận mẫu trước 5 giờ.",
+   "Thế bạn xử lý vụ đó thế nào?",
+   "Cuối cùng bên mình phải tách lô hàng ra—cho xe máy giao hỏa tốc 5 thùng ưu tiên đi ngay lập tức, còn xe tải giao phần còn lại vào sáng thứ Bảy. Kết quả là khách rất hài lòng.",
+   "Xử lý quá khéo! Vậy rút kinh nghiệm là mấy ngày thứ Sáu trời mưa thì mình nên xuất hàng sớm hơn."
+  ],
+  "ex": [
+   "Nói ngắn gọn là xe tải bị kẹt nên bên mình đã gửi gấp hàng mẫu bằng xe máy.",
+   "Mọi chuyện bắt đầu khi nhà cung cấp gửi nhầm mã HS vào sáng thứ Sáu.",
+   "Một trận mưa như trút bất ngờ ập xuống đúng lúc xe van bên mình vừa rời kho.",
+   "Đường bị ngập, tệ hơn nữa là khung giờ nhận hàng đóng lúc 5 giờ.",
+   "Bên mình bị lỡ giờ cắt máng nên đành phải đặt chuyển phát nhanh thay thế.",
+   "Cuối cùng thì khách hàng đã nhận đủ cả 5 thùng hàng mẫu trước cuộc họp.",
+   "Tóm lại là bên mình tách đơn giao hàng để mấy món gấp tới đúng giờ.",
+   "Chốt lại là mình cần chừa khoảng đệm 2 tiếng cho các chuyến xuất hàng chiều thứ Sáu."
+  ]
+ },
+ "B01": {
+  "b1": [
+   "Minh đấy à? Không ngờ lại gặp bạn ở đây! Từ buổi hội thảo mùa thu năm ngoái đến giờ mới gặp lại đấy.",
+   "Sarah! Bất ngờ thú vị thật. Dạo này bạn khỏe không? Gần đây bạn đang làm gì thế?",
+   "Khá bận luôn ấy. Tháng trước mình mới chuyển sang căn hộ mới gần công viên, rồi cuối tuần vừa đăng ký lớp làm gốm để xả stress sau giờ làm.",
+   "Ồ, làm gốm á! Nghe thư giãn thật đấy. Sao bạn lại bén duyên với môn đó vậy?",
+   "Một đồng nghiệp rủ mình đi học thử một buổi, thế là mê luôn từ đó. À nhắc mới nhớ, bạn vẫn làm ở công ty logistics bên Quận 7 chứ?",
+   "Thực ra mình nghỉ khoảng hai tháng trước rồi. Dạo này mình đang nộp hồ sơ các vị trí thực tập sinh chuỗi cung ứng, nhân tiện ôn lại tiếng Anh luôn.",
+   "Giỏi quá! À làm mình nhớ ra—tháng tới công ty anh trai mình đang tuyển điều phối viên mới ra trường đấy. Nếu bạn quan tâm thì mình gửi thông tin qua cho.",
+   "Ôi thế thì mình cảm ơn nhiều lắm. Này, 10 phút nữa mình phải đi rồi, nhưng cuối tuần sau nhất định mình hẹn cà phê trò chuyện kỹ hơn nhé.",
+   "Nhất trí luôn. Lúc nào rảnh thì nhắn mình nhé!"
+  ],
+  "b3": [
+   "Không ngờ lại gặp David ở đây! Dạo này bạn thế nào rồi?",
+   "Chào Lan! Công việc thì vẫn đều đều, chỉ hơi bận rộn chút—nhưng cuối cùng mình cũng đăng ký vào một câu lạc bộ đạp xe cuối tuần rồi.",
+   "Ồ, hay thế! Sao bạn lại bắt đầu đi đạp xe vậy?",
+   "Bạn cùng phòng rủ rê đi cùng tháng trước, giờ thì nghiện luôn. À nhắc mới nhớ, bạn vẫn hay chạy bộ bờ sông chứ?",
+   "Thỉnh thoảng thôi. À làm mình nhớ ra—thứ Bảy tuần sau nhóm mình định chạy nhẹ 5km. Bạn tham gia cùng đi, xong rồi ngồi trò chuyện thoải mái luôn."
+  ],
+  "ex": [
+   "Không ngờ lại gặp bạn ở đây! Mình tưởng tuần này bạn đi du lịch Đà Nẵng rồi chứ.",
+   "Lâu quá không gặp! Từ lúc tốt nghiệp đến giờ bạn làm gì rồi?",
+   "Chủ nhật đi uống cà phê đi để tụi mình hàn huyên cho đã.",
+   "Giờ bạn chạy bán marathon rồi á? Sao bạn lại đến với bộ môn chạy bộ vậy?",
+   "Sáng nay kẹt xe kinh khủng. À nhắc mới nhớ, bạn nghe tin về tuyến metro mới chưa?",
+   "À làm mình nhớ ra—mình định gửi cho bạn đường link buổi hội thảo trực tuyến miễn phí kia.",
+   "Đặt câu hỏi mở để hỏi tiếp là cách dễ nhất để giữ cho cuộc trò chuyện không bị cụt.",
+   "Mình cũng muốn ngồi thêm lắm, nhưng chắc phải về trước khi trời đổ mưa."
+  ]
+ },
+ "B02": {
+  "b1": [
+   "Chào anh chị ạ! Anh chị đã sẵn sàng gọi món chưa, hay cần xem thêm vài phút nữa ạ?",
+   "Tụi mình sắp xong rồi, cảm ơn bạn. Trước tiên bạn gợi ý giúp tụi mình món nào hợp cho người lần đầu ăn đồ Việt được không?",
+   "Món gà nướng sả và cá kho tộ là hai món tủ của quán em ạ. Vị đậm đà thơm ngon mà không bị cay quá đâu ạ.",
+   "Nghe hấp dẫn quá, nhưng mình cần báo trước là mình bị dị ứng nhẹ với đậu phộng. Hai món đó có đậu phộng không bạn?",
+   "Cả hai món đều không nấu chung với đậu phộng ạ, nhưng món gỏi đu đủ xanh bên em thường có rắc đậu phộng giã nhỏ lên trên. Bên em có thể bỏ ra hoàn toàn, hoặc để riêng nước sốt nếu anh chị thích ạ.",
+   "Vậy bỏ đậu phộng ra giúp mình nhé, cảm ơn bạn. Cho mình một phần gà nướng sả ăn kèm cơm trắng nha.",
+   "Còn mình gọi cá kho tộ, thêm một đĩa gỏi xoài ăn chung nhé. Cho tụi mình thêm một bình trà lài đá nữa được không?",
+   "Dạ được ạ. Trà lài đá uống kèm gà nướng rất hợp luôn. Em chuyển đơn vào bếp ngay bây giờ ạ."
+  ],
+  "b3": [
+   "Món gà nướng sả thế nào? Hy vọng không bị cay quá với bạn chứ?",
+   "Không hề luôn! Thật sự rất đậm đà và thơm, thêm rau thơm vào ăn cảm giác cực kỳ tươi mát.",
+   "Mừng là bạn thích. Món đó là món tủ ở quán này đấy—mà bỏ đậu phộng ra cũng chẳng làm đổi vị chút nào.",
+   "Chuẩn luôn. Thêm nữa để riêng tương ớt bên ngoài nên mình tự canh độ cay theo ý được. Thật lòng bữa này ăn đã miệng cực kỳ."
+  ],
+  "ex": [
+   "Chả giò giòn là món tủ của quán này nên lần nào tới tụi mình cũng gọi hai đĩa.",
+   "Mình bị dị ứng hải sản có vỏ, bạn kiểm tra giúp mình xem nước dùng có mắm tôm không nhé?",
+   "Trước khi mình đặt bàn nhà hàng, trong nhóm có ai kiêng hay dị ứng món gì không?",
+   "Bạn bỏ rau mùi ra khỏi tô mì giúp mình được không? Mình không thích mùi đó lắm.",
+   "Cho mình xin tương ớt để riêng bên ngoài nhé?",
+   "Món bò kho đậm đà thơm ngon cực kỳ, nhất là ăn cùng bánh mì nóng giòn.",
+   "Trà lài thanh nhẹ uống kèm hải sản nướng rất hợp.",
+   "Một tô phở nóng hổi đúng là cứu cánh sau chặng đường đi làm dài dưới trời mưa."
+  ]
+ },
+ "B03": {
+  "b1": [
+   "Cho mình hỏi chút—mình vừa lỡ chuyến tàu 10 giờ 15 đi Nha Trang vì xe trung chuyển sân bay bị trễ. Chuyến tiếp theo lúc mấy giờ vậy bạn?",
+   "Để mình kiểm tra nhé. Có một chuyến khởi hành lúc 10 giờ 50 ở sân ga số 4, nhưng không phải tàu chạy thẳng—bạn sẽ phải đổi tàu ở Biên Hòa.",
+   "Mình có bao nhiêu thời gian để chuyển tàu vậy? Mình mang theo cái vali khá nặng.",
+   "Chỉ có 12 phút thôi nên hơi gấp đấy. Nếu bạn không muốn chạy vội thì có chuyến tàu thẳng lúc 12 giờ 10, tới nơi chỉ muộn hơn có 40 phút thôi.",
+   "Ừm, vậy mình đi chuyến thẳng nhé. Vé cũ của mình có còn dùng được cho chuyến đó không, hay phải đóng thêm phí?",
+   "Vì vé của bạn là hạng linh hoạt nên vẫn dùng được cho chuyến tàu thẳng tiếp theo mà không mất thêm phí gì đâu. Bạn chỉ cần ra quầy bên kia đóng dấu xác nhận là được.",
+   "Tuyệt quá, cảm ơn bạn! Mà đằng nào dự báo thời tiết cũng nói chiều nay có thể gặp mưa rào lớn, nên tới trễ chút cũng không sao. Để mình nhận phòng xong rồi tùy cơ ứng biến vậy."
+  ],
+  "b3": [
+   "Xin lỗi tụi mình đến trễ—tụi mình vừa lỡ chuyến nối vì kẹt xe nặng quá.",
+   "Không sao đâu! Đằng nào dự báo cũng nói khoảng 3 giờ có thể có mưa lớn, nên tour đi thuyền ngoài trời chắc cũng hủy rồi.",
+   "Có lý đấy. Mình đặt vé bảo tàng bây giờ luôn, hay cứ vào trung tâm rồi tùy tình hình tính tiếp?",
+   "Cứ tùy tình hình tính tiếp đi. Miễn sao ngày mai kịp lên chuyến tàu ngắm hoàng hôn về là cuối tuần này vẫn quá xứng đáng rồi."
+  ],
+  "ex": [
+   "Chuyến bay đầu tiên bị hoãn nên tụi mình bị lỡ chuyến nối ở Singapore.",
+   "Có tàu chạy thẳng đi Huế không, hay mình phải đổi tàu giữa chừng?",
+   "10 phút là thời gian nối chuyến khá gấp nếu bạn phải xách hai cái vali.",
+   "Vé gốc của mình có còn hiệu lực cho chuyến tàu lúc 12 giờ không?",
+   "Họ đã đổi cho tụi mình sang chuyến xe khách buổi tối mà không thu thêm phí.",
+   "Tụi mình gặp mưa rào lớn ngay giữa chừng lúc leo đồi nên phải tấp vào quán cà phê trú mưa.",
+   "Thời tiết ngày mai có vẻ khó đoán, nên ăn sáng xong rồi tụi mình tùy cơ ứng biến nhé.",
+   "Dù ngày đầu trời mưa, chuyến tàu ven biển vẫn thực sự rất đáng đi."
+  ]
+ },
+ "B04": {
+  "b1": [
+   "Ben ơi, bạn có rảnh một phút không? Có chuyện về căn hộ mình định nói với bạn từ mấy hôm nay.",
+   "Được chứ Maya—có chuyện gì thế? Lại vụ tiền điện nữa à?",
+   "Không, tiền điện nước thì ổn cả. Thực ra mình rất vui khi ở ghép cùng bạn, và mình biết dạo này bạn phải làm ca tối muộn. Chỉ là hầu như sáng nào bồn rửa bát cũng chất đầy chén đĩa, nên mình hơi khó nấu bữa sáng trước khi đi làm.",
+   "Ồ, đúng rồi—mình xin lỗi nhé. Lúc 11 giờ đêm mình về tới nhà là kiệt sức luôn, cứ tự nhủ sáng mai dậy rửa rồi lại ngủ quên mất.",
+   "Mình hoàn toàn hiểu mà. Hay mình dung hòa ở giữa nhé? Những tối bạn làm ca muộn thì chỉ cần tráng qua rồi xếp gọn lại, miễn là tối hôm sau rửa sạch là được.",
+   "Quá hợp lý luôn. À, sẵn tiện đặt vài quy tắc chung trong nhà, mình thống nhất luôn lịch phân công đổ rác nhé?",
+   "Chốt luôn! Để mình dán một cái bảng đơn giản lên tủ lạnh để hai đứa cùng chia sẻ việc nhà cho đều."
+  ],
+  "b3": [
+   "Phòng đã có sẵn nội thất và bao luôn Wi-Fi tốc độ cao, chỉ có tiền điện với nước là tính riêng.",
+   "Mình rõ rồi. Hỏi thêm chút, tiền cọc là bao nhiêu và nếu mình cần chuyển đi sớm thì phải báo trước bao lâu?",
+   "Cọc một tháng tiền nhà và báo trước 30 ngày bằng văn bản nhé. Ngoài ra bạn sẽ dùng chung bếp với một bạn cùng nhà nữa, nên bên mình khuyến khích mọi người đặt nội quy rõ ràng ngay từ ngày đầu.",
+   "Rất hợp lý—mình sẵn sàng giữ gìn không gian chung gọn gàng và làm trọn phần việc của mình."
+  ],
+  "ex": [
+   "Tiền thuê hơi cao hơn một chút nhưng đã bao gồm điện nước nên dễ tính toán chi tiêu hơn.",
+   "Chủ nhà yêu cầu đặt cọc một tháng trước khi bàn giao chìa khóa.",
+   "Giữ gìn không gian chung ngăn nắp giúp cuộc sống ở ghép bớt căng thẳng đi nhiều.",
+   "Mình không muốn làm không khí ngại ngùng nên đã đợi đến cuối tuần mới mở lời.",
+   "Sau ba ngày bận rộn, bồn rửa chất đầy ly tách với xoong chảo chưa rửa.",
+   "Mình sẵn sàng dung hòa cùng bạn—bạn lo đi chợ còn mình lo nấu ăn nhé.",
+   "Đặt nội quy chung ngay từ tuần đầu tiên dễ hơn nhiều so với đợi xảy ra mâu thuẫn rồi mới nói.",
+   "Một bảng phân công dọn dẹp giúp đảm bảo ai cũng làm tròn phần việc của mình."
+  ]
+ },
+ "B05": {
+  "b1": [
+   "Chào Linh. Hôm nay em thấy trong người thế nào?",
+   "Chào bác sĩ ạ. Em nghĩ mình bị cảm nặng hoặc cúm rồi. Từ thứ Ba đến giờ em bị ho khan dai dẳng, đau họng, với buổi tối còn hơi sốt nhẹ nữa.",
+   "Từ hôm đó đến giờ em đã uống thuốc gì chưa?",
+   "Em chỉ dùng mấy viên ngậm không kê đơn với paracetamol thôi ạ, uống xong thì đỡ được khoảng hai tiếng nhưng hết thuốc là lại sốt lại.",
+   "Để bác sĩ nghe phổi xem nào—rồi, phổi em nghe hoàn toàn bình thường, nên có vẻ chỉ là viêm họng do virus chứ không có gì nghiêm trọng hơn đâu. Bác sĩ sẽ kê thuốc kháng viêm và siro ho cho em nhé.",
+   "Xin lỗi bác sĩ, em chưa nghe rõ liều lượng siro ạ. Em uống ngày mấy lần thế bác sĩ?",
+   "Em uống một muỗng cà phê, ngày hai lần sau khi ăn nhé, không là dễ bị xót ruột đấy. Ngoài ra thuốc có thể gây buồn ngủ nhẹ, nên tránh lái xe ngay sau khi uống.",
+   "Dạ em nhớ rồi—ngày hai lần lúc no bụng và không lái xe. Em có cần đặt lịch tái khám không ạ?",
+   "Chỉ cần quay lại nếu sau 5 ngày mà vẫn chưa dứt sốt thôi em."
+  ],
+  "b3": [
+   "Đơn thuốc của bạn đây. Uống một viên mỗi 8 tiếng sau khi ăn no, và nhớ uống hết cả liệu trình 5 ngày kể cả khi thấy đỡ rồi nhé.",
+   "Xin lỗi, bạn cho mình hỏi rõ thêm một ý được không? Thuốc này có tác dụng phụ nào mình cần lưu ý không?",
+   "Thuốc có thể làm bạn hơi buồn ngủ nên tốt nhất đừng lái xe sau khi uống. Tránh uống chung với các loại thuốc cảm không kê đơn khác nữa nhé.",
+   "Mình rõ rồi—một viên mỗi 8 tiếng sau bữa ăn, không lái xe, và uống hết cả liệu trình. Cảm ơn bạn nhiều!"
+  ],
+  "ex": [
+   "Nửa văn phòng đổ bệnh cúm sau mấy trận mưa lớn tuần trước.",
+   "Bạn nên đi khám bác sĩ nếu bị ho dai dẳng hơn hai tuần.",
+   "Tối qua cô ấy sốt nhẹ khoảng 37,8 độ nên xin nghỉ ở nhà dưỡng sức.",
+   "Mình đã thử uống thuốc giảm đau không kê đơn nhưng cơn đau đầu vẫn không dứt.",
+   "Thuốc xịt họng ban đầu có tác dụng, nhưng khoảng hai tiếng sau là hết hiệu lực.",
+   "Nhớ uống mấy viên thuốc này lúc bụng no để tránh bị kích ứng dạ dày nhé.",
+   "Có tác dụng phụ phổ biến nào mình cần để ý không, ví dụ như buồn ngủ chẳng hạn?",
+   "Phòng khám đã nhắn tin xác nhận lịch tái khám vào thứ Hai tuần tới cho mình."
+  ]
+ },
+ "B06": {
+  "b1": [
+   "Chào bạn, tôi gọi để hỏi về thẻ tập gym của tôi—mã tài khoản 7429. Tôi vừa thấy thẻ bị trừ tiền tháng tới dù ba tuần trước tôi đã gửi email yêu cầu hủy rồi.",
+   "Để em kiểm tra hồ sơ của anh Chris nhé. Dạ đúng là em thấy email anh gửi vào ngày mùng 2, nhưng điều khoản bên em yêu cầu báo trước 30 ngày trước ngày thanh toán, nên vẫn tính thêm một kỳ cuối cùng anh ạ.",
+   "Tôi hiểu chính sách đó, nhưng lúc tôi đăng ký ở quầy lễ tân, nhân viên nói gói theo tháng không có thời hạn tối thiểu và muốn hủy lúc nào trước ngày 15 cũng được. Chẳng ai nhắc đến điều khoản ẩn 30 ngày cả.",
+   "Em rất xin lỗi nếu lúc đó nhân viên chưa giải thích rõ với anh. Tiếc là hệ thống tự động xuất hóa đơn và em không có thẩm quyền tự hủy được ạ.",
+   "Tôi hiểu đây không phải lỗi của bạn, nhưng tôi không nên phải trả tiền cho một tháng mà tôi không sử dụng. Bạn có thể miễn khoản phí này, hoặc chuyển vụ việc lên quản lý có thẩm quyền duyệt hoàn tiền toàn bộ được không?",
+   "Để em trao đổi với quản lý ngay bây giờ và gửi email xác nhận bằng văn bản cho anh trước 5 giờ chiều nay nhé."
+  ],
+  "b3": [
+   "Chào bạn, tôi thấy hóa đơn internet tháng này bị tính dư tiền—có thêm một khoản phí lắp đặt mà lúc đăng ký không hề được nhắc tới.",
+   "Để em kiểm tra tài khoản của anh/chị ạ. Có vẻ đây là phí cài đặt router tiêu chuẩn, nhưng đúng là em thấy trên tờ rơi khuyến mãi của mình không ghi khoản này.",
+   "Đúng rồi, nên tôi rất mong bên bạn miễn khoản phí đó và hoàn lại đầy đủ số tiền này giúp tôi.",
+   "Em sẽ cần quản lý ký duyệt khoản này, nên để em chuyển lên cấp trên xử lý ngay và gửi hóa đơn cập nhật bằng văn bản cho mình trong chiều nay nhé."
+  ],
+  "ex": [
+   "Tôi kiểm tra sao kê và phát hiện mình bị tính dư mất 20 bảng.",
+   "Trước khi chốt gói dịch vụ, tôi đã hỏi kỹ xem có khoản phí ẩn nào không.",
+   "Hợp đồng ghi rõ hội viên phải báo trước 30 ngày nếu muốn hủy.",
+   "Vì tôi gửi yêu cầu trước hạn chót nên việc hoàn tiền là hoàn toàn đúng điều khoản hợp đồng.",
+   "Do lỗi nằm ở phía họ nên ngân hàng đã đồng ý miễn phí phạt trả chậm.",
+   "Bưu kiện giao tới bị hư hỏng nên tôi yêu cầu hoàn tiền toàn bộ thay vì nhận voucher.",
+   "Nếu bạn không duyệt hoàn tiền được thì chuyển vấn đề này lên quản lý giúp tôi nhé?",
+   "Bạn có thể gửi xác nhận đó bằng văn bản để tôi lưu làm bằng chứng đã hủy không?"
+  ]
+ },
+ "B07": {
+  "b1": [
+   "Thật lòng là mình chẳng bao giờ đặt bàn nhà hàng hay đi xem phim mới mà không đọc đánh giá trên mạng trước cả. Tiết kiệm được bao nhiêu thời gian với tiền bạc.",
+   "Mình hiểu góc nhìn của bạn, và bạn nói cũng có lý ở chỗ tránh được mấy nơi phục vụ tệ. Ở một mức độ nào đó thì xem đánh giá cũng tiện. Nhưng theo quan điểm của mình, dựa vào điểm số quá nhiều lại làm mất đi nửa niềm vui tự khám phá.",
+   "Thật á? Bạn không muốn biết trước xem một bộ phim có đáng bỏ hai tiếng buổi tối ra xem không à?",
+   "Không phải lúc nào cũng thế. Lấy ví dụ bộ phim tài liệu tụi mình xem tháng trước đi—trên mạng đánh giá chỉ ở mức trung bình, vậy mà cả hai đứa đều mê cách kể chuyện của nó. Mặt trái là điểm sao phản ánh gu của người khác, chưa chắc hợp với mình, chưa kể nhiều bài đánh giá còn là quảng cáo trả tiền nữa.",
+   "Nghe cũng hợp lý—mình chưa nghĩ tới chuyện đánh giá giả. Nhưng mà với mấy chuyến du lịch đắt tiền hay món đồ giá trị lớn thì mình vẫn sẽ cân nhắc kỹ ưu nhược điểm dựa trên phản hồi từ người mua thật.",
+   "Đó là điểm cân bằng rất ổn: kiểm tra đánh giá cho mấy quyết định lớn, còn tối thứ Sáu đi chơi ngẫu hứng thì cứ chừa chút không gian cho sự bất ngờ."
+  ],
+  "b3": [
+   "Cá nhân mình thấy học trực tuyến ổn hơn ngồi trên lớp nhiều—khỏi phải đi lại, mà còn xem lại bài giảng được nữa.",
+   "Mình hiểu ý bạn, và bạn nói rất có lý về khoản linh hoạt. Ở một mức độ nào đó, học trực tuyến rất hợp để học lý thuyết.",
+   "Thế điểm hạn chế là gì?",
+   "Theo góc nhìn của mình, mặt trái là khó giữ tập trung hơn nhiều và cũng khó luyện nói phản xạ tự nhiên. Có lẽ hình thức học kết hợp (blended) là điểm cân bằng tốt nhất."
+  ],
+  "ex": [
+   "Mình hiểu góc nhìn của bạn, nhưng mình vẫn thấy học trực tiếp hiệu quả với mình hơn.",
+   "Bạn nói có lý về chuyện tiết kiệm thời gian đi lại, nhưng làm việc ở nhà đôi khi cũng thấy hơi cô lập.",
+   "Mình đồng ý với quan điểm đó ở một mức độ nhất định, miễn là mình kiểm chứng số liệu phía sau.",
+   "Theo góc nhìn của mình, tạm rời mạng xã hội một thời gian ngắn giúp tập trung tốt hơn hẳn.",
+   "Mua sắm trực tuyến cực kỳ tiện lợi; mặt trái là bạn không kiểm tra trực tiếp chất lượng trước được.",
+   "Cô ấy đã củng cố lập luận của mình bằng một ví dụ rất rõ ràng từ nhóm học tập năm ngoái.",
+   "Trước khi quyết định ra nước ngoài sống, bạn thật sự cần cân nhắc kỹ ưu và nhược điểm.",
+   "Thay vì cấm điện thoại hoàn toàn, hãy tìm một phương án dung hòa để mọi người cùng tuân thủ."
+  ]
+ },
+ "C01": {
+  "b1": [
+   "Chào buổi sáng mọi người. Hôm nay mình họp nhanh thôi nhé. Minh, bạn cập nhật nhanh giúp mình tiến độ đơn đặt hàng (PO) 4082 nhập vật tư bao bì nhé?",
+   "Dạ vâng. Nhìn chung hai trên ba đơn hàng đang đúng tiến độ, nhưng mình cần báo trước một rủi ro ở PO 4082. Nhà cung cấp sản xuất xong trễ hai ngày so với kế hoạch, và giờ lô hàng đang bị giữ lại ở hải quan cảng Cát Lái.",
+   "Rồi. Lý do bị giữ lại là gì vậy?",
+   "Có sự sai lệch giữa hóa đơn thương mại và phiếu đóng gói (packing list), nên hải quan yêu cầu bộ chứng từ chỉnh sửa. Từ chiều hôm qua đến giờ mình liên tục hối nhà cung cấp, và họ hứa trưa nay sẽ gửi lại giấy tờ đã sửa.",
+   "Nếu sáng mai hàng không thông quan kịp thì sẽ gây hiệu ứng dây chuyền sang dây chuyền đóng gói ngày thứ Sáu đấy. Bên mình có phương án xử lý tạm chưa?",
+   "Có rồi ạ. Mình đã kiểm tra với bên kho—mình vẫn còn đủ tồn kho an toàn (buffer stock) để chạy sản xuất tới hết tối thứ Năm. Song song đó, mình cũng đã liên hệ sẵn một nhà cung cấp dự phòng trong nước phòng trường hợp thông quan lâu hơn dự kiến.",
+   "Xử lý tốt lắm. Nhớ cập nhật cho mình ngay khi có bộ chứng từ chỉnh sửa nhé."
+  ],
+  "b3": [
+   "Hôm nay các lô hàng sắp về có vướng mắc gì không?",
+   "Có ạ, mình cần báo một rủi ro ở PO 4082. Hàng hiện đang bị kẹt ở hải quan do sai lệch thông tin trên hóa đơn thương mại.",
+   "Chuyện đó có làm trễ lịch sản xuất thứ Sáu không?",
+   "Chưa đâu—tồn kho an toàn của mình vẫn đủ dùng tới thứ Năm, và mình đang hối nhà cung cấp gửi chứng từ chỉnh sửa trước trưa nay. Tuy nhiên, nếu sáng mai vẫn chưa thông quan thì sẽ gây ảnh hưởng dây chuyền đấy.",
+   "Được rồi. Cứ để nhà cung cấp dự phòng trong trạng thái sẵn sàng và nhớ cập nhật tình hình cho mình nhé."
+  ],
+  "ex": [
+   "Hai trong số ba đơn hàng của bên mình đang đúng tiến độ giao vào thứ Sáu này.",
+   "Nhà cung cấp hoàn thành sản xuất trễ hai ngày do thiếu nguyên vật liệu.",
+   "Mình muốn cảnh báo sớm một rủi ro ở PO 4082 trước khi nó ảnh hưởng đến lịch sản xuất.",
+   "Từ chiều hôm qua mình đã liên tục hối nhà cung cấp gửi hóa đơn chỉnh sửa.",
+   "Bất kỳ sự chậm trễ nào ở hải quan cũng sẽ kéo theo ảnh hưởng dây chuyền tới dây chuyền đóng gói ngày thứ Sáu.",
+   "Lô hàng hiện đang bị hải quan giữ lại vì chứng từ không khớp nhau.",
+   "Bên mình có phương án tạm thời là dùng tồn kho an toàn tại kho cho đến thứ Năm.",
+   "Vui lòng cập nhật cho mình ngay khi bên dịch vụ khai báo hải quan xác nhận giờ lấy hàng nhé."
+  ]
+ },
+ "C02": {
+  "b1": [
+   "Cảm ơn mọi người đã vào họp đúng giờ. Mình đi thẳng vào vấn đề nhé. Nội dung chính hôm nay là chốt lịch giao hàng nhập kho cho mùa cao điểm tháng tới. Bên sản xuất muốn toàn bộ nguyên vật liệu có mặt tại nhà máy trước ngày 15, nên mình muốn nghe ý kiến mọi người trước khi xác nhận đơn đặt hàng (PO). Tom, tình hình phía kho thế nào?",
+   "Hiện tại khu vực chứa hàng số 3 đã gần đầy công suất. Nếu cả bốn container về trong cùng một tuần, mình sẽ không đủ mặt bằng để hạ hàng và kiểm tra kỹ được. Mình tách lô hàng ra thành hai đợt giao được không?",
+   "Ý hợp lý đấy. Minh, phía sản xuất thấy phương án tách giao hàng thế nào? Giao 60% trước ngày 10 và phần còn lại trước ngày 20 có ổn cho dây chuyền không?",
+   "Phương án đó ổn với bên mình, miễn là bao bì hàng xuất khẩu về ngay ở đợt đầu tiên.",
+   "Tuyệt vời, mình tóm tắt lại những gì đã thống nhất nhé. Mình sẽ tách đơn theo tỷ lệ 60-40, ưu tiên thùng carton xuất khẩu trước. Mình sẽ nhận đầu việc cập nhật lại với nhà cung cấp trước 4 giờ chiều nay, còn Tom sẽ xác nhận khung giờ bốc dỡ tại cửa kho trước trưa mai nhé."
+  ],
+  "b3": [
+   "Cảm ơn mọi người đã thu xếp tham gia. Mình đi thẳng vào vấn đề—hôm nay cần chốt lịch xuống hàng cho tuần tới.",
+   "Xin lỗi mình vào trễ mấy phút. Bạn cập nhật nhanh giúp mình phần đầu tiên được không?",
+   "Được chứ. Bên sản xuất cần thùng carton xuất khẩu trước thứ Năm, nên mình đang tính phương án tách lô hàng. Phía bạn thấy thế nào?",
+   "Làm được, miễn là mỗi ngày không nhận quá hai container. Khu số 3 hiện gần hết chỗ rồi.",
+   "Mình ghi nhận rồi. Tóm tắt lại phương án chốt nhé: hai container vào thứ Ba và hai container vào thứ Tư. Mình sẽ nhận việc báo công ty giao nhận, và ngay khi David phê duyệt kế hoạch, mình sẽ gửi lịch cửa kho xác nhận trước 4 giờ."
+  ],
+  "ex": [
+   "Vì mình chỉ có 15 phút nên đi thẳng vào lịch đơn đặt hàng (PO) tháng tới luôn nhé.",
+   "Mình muốn lấy ý kiến bên kho trước khi xác nhận ngày container về.",
+   "Kho lạnh của bên mình đang chạy hết công suất trước cao điểm dịp Tết.",
+   "Phía sản xuất thấy lịch giao hàng tách đợt thế nào?",
+   "Trước khi kết thúc, mình tóm tắt nhanh những gì đã chốt về việc chia đơn cho nhà cung cấp nhé.",
+   "Mình sẽ phụ trách việc gửi lịch giao hàng điều chỉnh cho nhà cung cấp trong hôm nay.",
+   "Để mình cập nhật nhanh cho Tom về thứ tự ưu tiên các container trước khi sang mục tiếp theo.",
+   "Mình cần giám đốc tài chính phê duyệt ngân sách vận chuyển đường hàng không gấp trước trưa nay."
+  ]
+ },
+ "C03": {
+  "b1": [
+   "Chào buổi sáng mọi người. Hôm nay mình xin trình bày đề xuất chuyển 70% sản lượng thùng carton xuất khẩu sang một nhà cung cấp mới ở Đồng Nai là VietPack. Hiện tại, đơn giá của nhà cung cấp cũ nhìn trên giấy tờ có vẻ hợp lý, nhưng việc giao trễ thường xuyên đã buộc mình phải thuê xe tải chạy gấp thêm hai lần trong quý này. Khi tính tổng chi phí sở hữu (TCO), VietPack thực chất rẻ hơn 8% tính trên tổng thể. Quan trọng hơn là nhà máy họ gần kho mình hơn 40 km, giúp rút ngắn thời gian chờ hàng (lead time) tiêu chuẩn từ 10 ngày xuống còn 5 ngày. Để kiểm soát rủi ro chuyển đổi, mình đề xuất triển khai theo từng giai đoạn: giữ lại 30% sản lượng với nhà cung cấp hiện tại trong 3 tháng trong lúc VietPack chứng minh độ ổn định chất lượng. Tóm lại, phương án này giúp tiết kiệm khoảng 12.000 đô la mỗi năm và nâng cao độ ổn định nguồn cung. Mình rất sẵn lòng giải đáp các câu hỏi của mọi người.",
+   "Cảm ơn Sarah. Họ đã vượt qua bài kiểm tra chống ẩm cho hàng đi đường biển bên mình chưa?",
+   "Rồi ạ, mẫu thử phòng lab của họ đã đạt hồi tuần trước, báo cáo kiểm tra chất lượng (QA) đầy đủ có trong phần phụ lục đấy ạ."
+  ],
+  "b3": [
+   "Tóm lại, sau khi cân nhắc kỹ ưu và nhược điểm, việc chuyển đổi theo từng giai đoạn sang VietPack giúp giảm 8% tổng chi phí sở hữu và cắt giảm một nửa thời gian chờ hàng (lead time). Mình sẵn sàng giải đáp bất kỳ băn khoăn nào.",
+   "Trên giấy tờ thì mức tiết kiệm trông rất ổn. Nhưng nhỡ chất lượng của họ bị giảm khi mình nâng sản lượng lên 70% thì sao?",
+   "Lo ngại đó hoàn toàn xác đáng. Bên mình đã củng cố dự báo bằng hai lô chạy thử đạt 99% điểm kiểm tra chất lượng (QA), đồng thời vẫn giữ 30% sản lượng dự phòng với nhà cung cấp hiện tại trong 90 ngày.",
+   "Tốt đấy—có phương án dự phòng như vậy thì mình yên tâm hơn nhiều để duyệt cho chạy thử."
+  ],
+  "ex": [
+   "Hôm nay mình muốn trình bày chi tiết đề xuất tiết kiệm chi phí cho nhóm vật tư bao bì.",
+   "Đơn giá của nhà cung cấp hiện tại trông cạnh tranh trên giấy tờ, nhưng chi phí xe tải phát sinh cộng dồn lại rất nhanh.",
+   "Khi so sánh tổng chi phí sở hữu (TCO), nhà cung cấp nội địa giúp mình tiết kiệm được 8%.",
+   "Bên mình khuyến nghị triển khai theo từng giai đoạn để sản xuất không bao giờ bị gián đoạn vì phụ thuộc một nguồn.",
+   "Mình đã cân nhắc kỹ ưu nhược điểm giữa việc mua trong nước và nhập khẩu từ Trung Quốc.",
+   "Tóm lại, chuyển sang mô hình hai nguồn cung giúp giảm cả thời gian chờ hàng lẫn cước vận chuyển.",
+   "Câu hỏi rất hay—để mình giải đáp băn khoăn của bạn về độ ổn định chất lượng.",
+   "Mình đã củng cố đề xuất này bằng dữ liệu giao hàng thực tế trong suốt 6 tháng qua."
+  ]
+ },
+ "C04": {
+  "b1": [
+   "Chào Minh, cảm ơn bạn đã gửi bảng so sánh báo giá cho lô bu-lông ốc vít thép. Bạn có rảnh 5 phút để xem qua vài điểm nhỏ trước khi mình gửi cho David không?",
+   "Tất nhiên rồi, có thêm người rà soát giúp mình càng yên tâm. Bạn thấy có chỗ nào cần lưu ý à?",
+   "Đầu tiên là bố cục cực kỳ rõ ràng, phần tách đơn giá rất dễ theo dõi. Chỉ có một chỗ mình để ý là Nhà cung cấp B báo giá FOB Hải Phòng, còn Nhà cung cấp A báo giá DDP về tận kho Bình Dương của mình. Hiện bảng tính đang so trực tiếp đơn giá hai bên mà chưa cộng cước biển với phụ phí cảng địa phương.",
+   "Ôi, bạn soi tinh thật—mình sót mất phần phí địa phương của Nhà cung cấp B. Thế thì nhìn họ trông rẻ hơn thực tế nhiều rồi.",
+   "Đúng vậy. Ngoài ra mình thêm một cột điều khoản thanh toán nữa được không? Bên Tài chính hay hỏi mình được công nợ 30 hay 60 ngày.",
+   "Hoàn toàn hợp lý. Cảm ơn bạn đã chỉ ra nhé—mình sẽ cập nhật lại số liệu tổng chi phí hàng về kho (landed cost) và gửi lại bảng tính trước 3 giờ."
+  ],
+  "b3": [
+   "Anna ơi, bạn có rảnh một phút không? Mình nhờ bạn rà soát giúp bảng chấm điểm nhà cung cấp này trước buổi đánh giá ngày mai nhé.",
+   "Được chứ! Cấu trúc nhìn gọn gàng lắm. Chỉ có một điểm mình thấy là mình đang để trọng số giá tới 60%, còn giao hàng đúng hạn chỉ có 15%. Với mấy đợt trễ hàng ở cảng gần đây, mình có nên tăng trọng số giao hàng lên chút không?",
+   "Bắt lỗi chuẩn thật—mình quên mất mấy lô giao trễ quý trước. Nếu chỉnh giá xuống 50% và giao hàng lên 25%, bạn thấy đã cân bằng hơn chưa?",
+   "Ổn hơn nhiều rồi đấy. Mà nói thêm ý đó, mình thêm một ghi chú ngắn giải thích tiêu chí chấm điểm để bên Tài chính dễ theo dõi nhé.",
+   "Cảm ơn góp ý mang tính xây dựng của bạn—mình sẽ tiếp thu và gửi lại bản chỉnh sửa trước giờ ăn trưa."
+  ],
+  "ex": [
+   "Bạn xem rà soát giúp mình bản yêu cầu báo giá (RFQ) này trước khi mình gửi email cho nhà cung cấp được không?",
+   "Soi chuẩn đấy—mình quên quy đổi báo giá của Nhà cung cấp B từ USD sang VND.",
+   "Cảm ơn bạn đã chỉ ra phần thiếu điều kiện Incoterms trên bảng so sánh.",
+   "Rất dễ bỏ sót phụ phí tại cảng địa phương khi so sánh báo giá FOB với DDP.",
+   "Mình cần tính tổng chi phí hàng về kho (landed cost) để so sánh công bằng trên cùng một mặt bằng cho cả ba báo giá.",
+   "Mình rất trân trọng góp ý của bạn và sẽ đưa vào bản hoàn chỉnh cuối cùng.",
+   "Góp ý mang tính xây dựng dựa trên số liệu giúp các buổi rà soát chéo diễn ra suôn sẻ và hiệu quả.",
+   "Bổ sung thêm ý của Anna, mình cũng nên liệt kê số lượng đặt hàng tối thiểu (MOQ) của từng nhà cung cấp."
+  ]
+ },
+ "C05": {
+  "b1": [
+   "Này, đây là lần thứ ba trong tháng kho làm chậm việc xuất vật tư của bên mình rồi đấy. Sáng nay chuyền mình phải đứng chờ 40 phút chỉ vì thiếu tem nhãn giao hàng, giờ cả lô xuất khẩu hôm nay bị trễ theo rồi.",
+   "Mark nói thế không công bằng đâu! Bên bạn cứ gửi yêu cầu phút chót ngay trước giờ giao ca 10 phút mà chẳng có mã phiếu xuất kho đàng hoàng. Bên mình đâu thể bỏ ngang lịch xuất xe tải đã lên kế hoạch mỗi lần xưởng gọi lên được.",
+   "Khoan đã, mình cùng lùi lại một bước bình tĩnh xem xét nhé. Mình hiểu cả hai phía—Mark cần vật tư cấp đều để dây chuyền không bị dừng, còn nhóm của Hoa cần yêu cầu rõ ràng để số liệu tồn kho chính xác. Vậy vấn đề cốt lõi không phải là đổ lỗi cho bên nào, mà là cách mình xử lý các yêu cầu khẩn cấp khi lịch thay đổi. Hai bạn thấy nói vậy có công bằng không?",
+   "Ừm, vâng, mình cũng nghĩ vậy.",
+   "Cũng hợp lý.",
+   "Tuyệt. Hay mình đặt hạn chót trước 2 tiếng cho các yêu cầu tiêu chuẩn, và thống nhất một kênh xử lý nhanh riêng cho các trường hợp thật sự khẩn cấp có chữ ký duyệt của quản đốc ca nhé?"
+  ],
+  "b3": [
+   "Mình cùng lùi lại một bước để tránh đổ lỗi qua lại nhé. Mình hiểu cả hai phía—bên Sản xuất cần phụ tùng gấp để tránh dừng máy, còn Thu mua cần báo giá hợp lệ để đảm bảo đúng quy trình.",
+   "Bên mình thật sự không thể đợi ba ngày cho quy trình duyệt thông thường khi máy đang đứng được.",
+   "Điều đó hợp lý, và để tìm tiếng nói chung thì trước hết mình cần tách bạch đơn hàng thường với sự cố dừng máy thật sự. Hay mình chốt hạn chót cho yêu cầu mua hàng thường, còn với sự cố thật thì đẩy thẳng lên giám đốc nhà máy duyệt ngoại lệ trong vòng một tiếng?",
+   "Nếu các ca khẩn cấp thật sự được duyệt trong một tiếng thì mình sẵn sàng nhượng bộ bên Thu mua ở các đơn tiêu chuẩn."
+  ],
+  "ex": [
+   "Trước khi căng thẳng hơn, mình cùng lùi lại một bước và nhìn vào số liệu thực tế nhé.",
+   "Mình hiểu cho cả hai phía: bên Kinh doanh cần tốc độ, còn Thu mua cần tuân thủ quy trình.",
+   "Đổ lỗi cho nhau không giải quyết được hàng tồn đọng ở cảng đâu; mình cần một kế hoạch hành động rõ ràng.",
+   "Hãy tập trung xử lý nguyên nhân gốc rễ của việc lệch tồn kho thay vì chỉ chắp vá ngắn hạn.",
+   "Cả hai bộ phận đều muốn giao hàng đúng hẹn cho khách, vậy hãy bắt đầu từ điểm chung đó.",
+   "Nếu Sản xuất gửi dự báo trước 12 giờ trưa, bên Kho có thể hỗ trợ lại bằng cách soạn hàng sẵn vào buổi chiều.",
+   "Mình thống nhất hạn chót 2 giờ chiều cho các yêu cầu xuất vật tư trong ngày nhé.",
+   "Mọi đơn hàng gấp phát sinh sau giờ chốt sẽ được trình ngoại lệ lên giám đốc vận hành."
+  ]
+ },
+ "C06": {
+  "b1": [
+   "Minh ơi, khách hàng bán lẻ trọng điểm của mình vừa đẩy lịch ra mắt lên sớm hơn. Bên Thu mua có thể đưa đủ 5.000 hộp quà in ấn về kho trước thứ Sáu tuần sau không?",
+   "Mình rất muốn hỗ trợ kịp ngày ra mắt, Kevin ạ, nhưng giao trọn 5.000 hộp vào thứ Sáu tuần sau là không khả thi. Nhà cung cấp cần 8 ngày làm việc để in và sấy khô mực, cộng thêm 2 ngày vận chuyển. Nếu ép bỏ bớt khâu sấy thì mực dễ bị lem và trượt kiểm tra chất lượng (QA).",
+   "Mình thật sự không thể lỡ đợt lên kệ này—có cách nào linh hoạt được không?",
+   "Cách mình làm được là chia nhỏ phạm vi giao hàng. Nhà cung cấp có thể chạy tăng ca và giao trước 1.500 hộp vào thứ Sáu tuần sau, vừa đủ cho đợt trưng bày đầu tiên tại cửa hàng của khách. 3.500 hộp còn lại sẽ về vào thứ Tư tuần kế tiếp.",
+   "Cách đó có khi cứu được cả đợt ra mắt đấy! Có điều kiện gì đi kèm không?",
+   "Có—nhà cung cấp sẽ tính thêm 10% phí làm gấp cho đợt đầu, nên bên bạn cần duyệt khoản chi phí phát sinh này trước 2 giờ chiều nay nhé."
+  ],
+  "b3": [
+   "Mình đẩy hạn giao hàng lên thứ Ba tuần sau cho toàn bộ 10 mã hàng (SKU) được không?",
+   "Mình muốn hỗ trợ chương trình khuyến mãi nên đã hỏi ngay nhà cung cấp rồi. Giao cả 10 mã hàng vào thứ Ba là không khả thi nếu không đánh đổi khâu kiểm tra chất lượng.",
+   "Vậy mình có những phương án nào?",
+   "Mình có thể chia nhỏ đơn và sắp xếp giao trước một phần gồm 3 mã hàng bán chạy nhất vào thứ Ba, với điều kiện bên bạn duyệt phí xe tải chạy hỏa tốc trước 3 giờ chiều nay. 7 mã hàng còn lại sẽ giao vào thứ Sáu.",
+   "Ổn đấy—bạn gửi bảng chi tiết chi phí qua để mình xin duyệt ngay."
+  ],
+  "ex": [
+   "Khách hàng bán lẻ đã đẩy lịch ra mắt lên sớm hơn hẳn một tuần.",
+   "Với thời gian sản xuất 10 ngày, việc giao toàn bộ đơn hàng vào thứ Sáu là không thực tế.",
+   "Nếu chia nhỏ phạm vi, mình có thể ưu tiên 3 mã hàng chủ lực cho chuyến giao thứ Sáu.",
+   "Cắt bớt thời gian sấy khô sẽ khiến mình phải đánh đổi chất lượng in ấn.",
+   "Nhà cung cấp có thể sắp xếp giao trước một phần 1.500 sản phẩm trước cuối tuần không?",
+   "Nhà máy có thể chạy ca tăng ca nếu bên mình duyệt khoản phụ phí làm gấp 10%.",
+   "Mình có thể chốt vận chuyển đường hàng không cho lô đầu, với điều kiện Tài chính duyệt báo giá trước trưa.",
+   "Nhân viên thu mua cần sớm phản hồi lại các hạn chót bất khả thi thay vì hứa quá mức."
+  ]
+ },
+ "C07": {
+  "b1": [
+   "Cảm ơn Linh đã đến phỏng vấn. Mình thấy em mới tốt nghiệp ngành Kinh doanh hàng hải. Vì em chưa có kinh nghiệm làm thu mua toàn thời gian, em có thể kể về một lần em xử lý hạn chót gấp hoặc giải quyết một sự cố logistics hồi còn đi học không?",
+   "Dạ được ạ. Trong kỳ thực tập hai tháng tại một công ty giao nhận vận tải ở TP.HCM, em hỗ trợ đội chứng từ xử lý hồ sơ hàng nhập khẩu. Một buổi chiều, lô hàng của khách suýt bị trễ thông quan vì bản nháp vận đơn (B/L) ghi trọng lượng cả bì khác với phiếu đóng gói (packing list). Nhiệm vụ của em là đối chiếu lại toàn bộ 5 dòng hàng trước hạn chót 4 giờ chiều. Em lập tức so sánh hóa đơn thương mại, phiếu đóng gói và phiếu nhập kho trên Excel, khoanh vùng chính xác kiện hàng gây ra sai lệch rồi báo ngay cho chị quản lý để kịp yêu cầu hãng tàu chỉnh sửa. Kết quả là vận đơn sửa đổi về kịp giờ và khách tránh được phí lưu bãi. Kỳ thực tập đó giúp em thấm thía rằng việc rà soát chứng từ cẩn thận bảo vệ được cả chi phí lẫn tiến độ giao hàng."
+  ],
+  "b3": [
+   "Tại sao em muốn chuyển từ ngành Kinh doanh hàng hải sang vị trí Trợ lý Thu mua?",
+   "Học Kinh doanh hàng hải giúp em có nền tảng kỹ năng chuyển đổi rất tốt về Incoterms, cước vận tải biển và chứng từ nhập khẩu. Qua đồ án tốt nghiệp về tổng chi phí hàng về kho (landed cost), em nhận ra mình rất thích nhìn bức tranh toàn cảnh—so sánh báo giá nhà cung cấp và tối ưu tổng chi phí ngay từ trước khi hàng cập cảng.",
+   "Nghe rất hợp lý. Trước khi kết thúc buổi phỏng vấn, em có câu hỏi nào dành cho bên anh/chị không?",
+   "Dạ có ạ, cảm ơn anh/chị. Anh/chị sẽ đánh giá mức độ hoàn thành tốt công việc ở vị trí này trong 90 ngày đầu dựa trên tiêu chí nào, và em nên ưu tiên làm chủ công cụ nội bộ nào trước—chẳng hạn như báo cáo Excel hay hệ thống ERP ạ?",
+   "Câu hỏi rất hay. Trong ba tháng đầu, độ chính xác khi theo dõi đơn đặt hàng (PO) và khả năng trao đổi rõ ràng với nhà cung cấp trong nước là hai điều quan trọng nhất."
+  ],
+  "ex": [
+   "Tấm bằng Kinh doanh hàng hải mang lại cho mình nền tảng kỹ năng chuyển đổi vững chắc về Incoterms và phân tích chi phí.",
+   "Kỳ thực tập hai tháng giúp mình tiếp xúc thực tế với chứng từ nhập khẩu và các mốc giờ cắt máng tại cảng.",
+   "Mình đã đối chiếu chéo hóa đơn thương mại, phiếu đóng gói và vận đơn nháp trước khi nộp.",
+   "Phát hiện sớm sai lệch trọng lượng giúp khách hàng tránh được khoản phí lưu bãi không đáng có.",
+   "Nhóm làm đồ án tốt nghiệp của mình phải phối hợp rất khoa học dưới áp lực thời gian gấp.",
+   "Nhờ vậy, hãng tàu đã phát hành vận đơn chỉnh sửa trước giờ cắt máng 4 giờ chiều.",
+   "Mình hoàn toàn sẵn sàng đón nhận giai đoạn học hỏi cường độ cao về ERP và đàm phán nhà cung cấp.",
+   "Anh/chị sẽ đo lường hiệu quả của một Thực tập sinh Chuỗi cung ứng trong 90 ngày đầu như thế nào ạ?"
+  ]
+ },
+ "D01": {
+  "b1": [
+   "Tom ơi, bạn đang ở đâu rồi? 20 phút nữa tàu chạy rồi mà mình đã đứng sẵn ở cổng chính rồi đây.",
+   "Xin lỗi Lan nhé! Mình bị lỡ chuyến xe buýt ngay trước nhà nên đành bắt taxi. Đường cũng kẹt nữa.",
+   "Ôi trời, vậy là sát giờ lắm luôn đấy. Bạn đã kịp mua đồ ăn vặt hôm qua tụi mình bàn chưa?",
+   "Chưa kịp—mình hết thời gian ghé tiệm tạp hóa rồi. Đợi một giây nhé, bác tài nói 5 phút nữa sẽ thả mình ngay cổng phụ.",
+   "Thôi bỏ qua đồ ăn vặt đi. Xuống taxi xong bạn chạy thẳng ra sân ga số 4 nhé. Chuyến tàu sau chuyến này tận trưa mới chạy, nên mình nhất định phải lên kịp đấy.",
+   "Rõ rồi. Sân ga có bị đổi không hay vẫn là số 4?",
+   "Lúc nãy là số 3 nhưng giờ đổi thành số 4 rồi—mình vừa xem bảng điện tử xong. Bạn cứ chạy qua cổng soát vé trước đi, để mình ghé quầy mua nhanh chút đồ ăn lót dạ cho cả hai đứa.",
+   "Tuyệt quá, cảm ơn bạn! Mấy phút nữa mình đuổi kịp bạn ở cổng soát vé nhé."
+  ],
+  "b3": [
+   "Bạn xuống xe buýt chưa? Sắp sát giờ lắm rồi đấy.",
+   "Gần tới rồi—mình đang xuống ngay cổng phụ đây. Bạn có mua chai nước nào chưa?",
+   "Có, mình mua hai ổ bánh mì kẹp với nước rồi. Đừng dừng lại quầy vé nhé—cứ đi thẳng ra sân ga số 4 luôn.",
+   "Rồi, đợi mình một giây, mình đang quét vé điện tử. Hai phút nữa mình chạy theo kịp bạn ngay!"
+  ],
+  "ex": [
+   "Bạn lấy vé ở quầy giúp mình trong lúc mình gửi xe nhé?",
+   "Mình sẽ không kịp giờ mất nếu giờ còn ngồi lại ăn sáng đàng hoàng.",
+   "Đến trước giờ khởi hành có 10 phút là hơi sát giờ rồi đấy.",
+   "Đợi một giây—để mình kiểm tra xem tàu mình khởi hành từ sân ga nào.",
+   "Dù kẹt xe nặng, tụi mình chắc vẫn kịp lên tàu vừa khít giờ.",
+   "Mình mua nhanh chút đồ ăn ở quầy trong ga trước khi cửa lên tàu mở nhé.",
+   "Xuống xe buýt xong bạn cứ đi thẳng ra sân ga số 4.",
+   "Bạn cứ đi trước tìm chỗ ngồi đi—5 phút nữa mình đuổi kịp."
+  ]
+ },
+ "D02": {
+  "b1": [
+   "Chào Sarah, cảm ơn bạn đã gửi bản nháp xác nhận cho đơn đặt hàng (PO) 3095. Mình vừa kiểm tra kỹ lại số liệu thì thấy có vài chi tiết khá bất thường.",
+   "Ồ, vậy à? Có nhầm lẫn chỗ nào thế?",
+   "Thứ nhất, ở mục số lượng, bạn ghi 15 pallet thay vì 50. Bên mình cần 50 pallet mới đủ cho đợt sản xuất tháng tới.",
+   "Mình xin lỗi nhé—chắc bên mình gõ nhầm rồi. Còn chỗ nào nữa không?",
+   "Có. Bản nháp ghi vận chuyển đường hàng không, trong khi mình đã thống nhất đi đường biển. Đơn hàng này bên mình thật sự không kham nổi khoản chi phí đội thêm khi đi máy bay đâu.",
+   "Rồi, đường biển—mình ghi nhận rồi. Và mình vẫn giao về kho Đồng Nai của bên bạn vào sáng thứ Ba đúng không?",
+   "Thực ra để chốt lại cho chính xác thì lô này giao về kho Bình Dương, không phải Đồng Nai. Và bên mình cần nhận vào sáng thứ Năm chứ không phải thứ Ba, vì mấy ngày đầu tuần cửa nhập hàng kín lịch hết rồi.",
+   "Mình hiểu rồi. Mình sẽ chỉnh sửa đơn hàng ngay và gửi lại trước 4 giờ để sếp bạn kịp ký duyệt trong hôm nay."
+  ],
+  "b3": [
+   "Vậy là 15 pallet đi đường hàng không về kho Đồng Nai của bên bạn đúng không?",
+   "Thực ra bên mình cần NĂM MƯƠI pallet—chứ không phải MƯỜI LĂM—và đi đường BIỂN, không phải đường HÀNG KHÔNG nhé.",
+   "Rõ rồi, mình xin lỗi vì sự nhầm lẫn này. Còn điểm giao vẫn là Đồng Nai chứ?",
+   "Không, lần này là kho BÌNH DƯƠNG bên mình, vào sáng THỨ NĂM chứ không phải THỨ BA. Bạn sửa lại đơn trước 4 giờ để sếp mình kịp ký duyệt nhé?"
+  ],
+  "ex": [
+   "Trước khi phát hành đơn đặt hàng (PO), hãy kiểm tra kỹ lại đơn giá và tổng số lượng.",
+   "Có vẻ địa chỉ giao hàng trên bản nháp đang bị nhầm lẫn.",
+   "Có một con số bị sai đập ngay vào mắt khi mình xem lại báo giá của nhà cung cấp.",
+   "Chốt lại cho rõ nhé: lô hàng sẽ tới vào thứ Năm chứ không phải thứ Ba.",
+   "Bên mình không thể chịu thêm khoản chi phí phát sinh của vận chuyển hàng không cho các đơn tiêu chuẩn.",
+   "Bạn chỉnh sửa bản xác nhận đơn hàng và gửi lại trước 4 giờ giúp mình được không?",
+   "Bên mình yêu cầu 50 pallet chứ không phải 15.",
+   "Bên Tài chính sẽ chưa duyệt thanh toán cho đến khi PO chỉnh sửa khớp với hóa đơn."
+  ]
+ },
+ "D03": {
+  "b1": [
+   "Bạn đã nghe bản tin dự báo thời tiết mới nhất cho thứ Bảy chưa? Tình hình không khả quan chút nào.",
+   "Mình có nghe lướt qua trên radio—hình như sáng có mưa phùn rải rác phải không? Nếu chỉ mưa nhỏ thì đâu cần hủy chuyến leo núi ngay đâu.",
+   "À, đó là buổi sáng trước 12 giờ trưa thôi. Họ còn cảnh báo chiều có mưa to kèm gió giật mạnh trên sườn núi, nên đường mòn chắc chắn sẽ ngập sình lầy hết. Thật lòng mình đang phân vân không biết có nên lên đó không.",
+   "À, mình chưa nghe khúc buổi chiều. Nghe ý bạn thì có vẻ bạn muốn bỏ hẳn chuyến leo núi cuối tuần này luôn đúng không?",
+   "Gần như thế đấy. Chốt lại là đi trên đường trơn trượt giữa trời bão thật sự không đáng để mạo hiểm. Mình thà cẩn tắc vô áy náy còn hơn.",
+   "Hợp lý thôi—mình hiểu đại ý rồi. Vậy phương án dự phòng của mình là gì?",
+   "Có khu chợ ẩm thực có mái che với một xưởng làm gốm gần trung tâm thị trấn. Tối nay 8 giờ mình kiểm tra lại radar thời tiết một lần nữa, nếu vẫn còn cảnh báo bão thì chuyển sang lịch trình trong nhà nhé.",
+   "Nghe rất hợp lý. Cứ tùy tình hình đợi đến tối nay rồi tính."
+  ],
+  "b3": [
+   "Vậy dự báo thời tiết chiều thứ Bảy không đẹp lắm đúng không?",
+   "Chuẩn luôn. Mình không nghe rõ hết từng chi tiết trên radio, nhưng chốt lại là có khả năng bão lớn nên mình đang cân nhắc lại chuyến leo núi.",
+   "Hợp lý thôi—cứ cẩn thận vẫn hơn. Mình hủy luôn bây giờ hay để xem tình hình rồi tính?",
+   "Cứ giữ buổi workshop trong nhà làm phương án dự phòng, rồi 8 giờ tối nay mình chốt quyết định cuối cùng nhé."
+  ],
+  "ex": [
+   "Mình lỡ mất vài thuật ngữ chuyên môn trong báo cáo, nhưng vẫn nắm được ý chính.",
+   "Họ buộc phải hủy sự kiện ngoài trời vì cơn bão lớn.",
+   "Đừng vội mua vé ngay—sáng mai cứ tùy tình hình rồi tính tiếp.",
+   "Chốt lại là đi bộ trên những con đường mòn ngập nước không an toàn cho cả nhóm.",
+   "Xem dự báo thời tiết mới nhất xong, mình đang lưỡng lự chuyện đi cắm trại.",
+   "Luôn nên chuẩn bị sẵn một phương án dự phòng cho các hoạt động ngoài trời.",
+   "Với cảnh báo thời tiết thế này, mình thà cẩn thận ở trong nhà còn hơn.",
+   "Nghe ẩn ý thì cô ấy có vẻ không hào hứng lắm với chuyện lái xe dưới trời mưa."
+  ]
+ },
+ "D04": {
+  "b1": [
+   "Chào Lan, xin lỗi nói nhanh chút vì mình sắp lên máy bay. Với đơn đặt hàng (PO) 7410, nhà máy không đợi tới thứ Hai tuần sau cho cả lô thùng carton được, nên mình cần nhà cung cấp tách ra hai lần giao. Giao 40% trước chiều thứ Tư, phần còn lại giao vào thứ Hai như kế hoạch.",
+   "Mình rõ rồi. Để chắc chắn mình hiểu đúng ý nhé—nói cách khác, bạn muốn giao sớm một nửa đơn hàng vào thứ Tư, còn số thùng còn lại giao vào thứ Hai phải không?",
+   "Gần đúng—là 40% vào thứ Tư, không phải một nửa, vì hiện tại kho mình không đủ chỗ chứa 50%. Và mình không cần đàm phán lại đơn giá, miễn là họ miễn khoản phụ phí xe tải cho chuyến giao đầu tiên.",
+   "À, cảm ơn bạn đã làm rõ. Vậy ý bạn tóm gọn lại ở hai điểm: đưa 40% hàng vào kho trước chiều thứ Tư mà không mất thêm phí vận chuyển, và giữ nguyên phần còn lại cho thứ Hai.",
+   "Chính xác tuyệt đối. Nhờ bạn xác nhận bằng văn bản và gửi kèm (CC) trưởng nhóm kho trước 5 giờ chiều nay để mọi người cùng nắm thống nhất nhé.",
+   "Nhất trí—mình gọi xong cho nhà cung cấp là gửi email cho mọi người ngay."
+  ],
+  "b3": [
+   "Kho chính bên mình không chứa hết toàn bộ bao bì một lúc được, nên bạn báo nhà cung cấp giao làm hai đợt—40% vào thứ Tư và phần còn lại vào thứ Hai—mà không tính thêm phí giao hàng nhé.",
+   "Để chắc chắn mình hiểu đúng ý, bạn muốn tách lô hàng thành 40% thứ Tư này và 60% thứ Hai tuần sau, với điều kiện họ miễn phụ phí xe tải đúng không?",
+   "Chính xác. Lúc xác nhận bạn nhớ CC thêm trưởng nhóm kho nhé?",
+   "Tất nhiên rồi. Mình tóm tắt nhanh lại nhé: giờ mình gọi nhà cung cấp ngay, chốt lịch đã thống nhất bằng văn bản, và gửi kèm trưởng nhóm kho trước 5 giờ để cả nhóm cùng nắm chung một thông tin."
+  ],
+  "ex": [
+   "Để chắc chắn mình hiểu đúng ý, bạn cần đợt hàng đầu tiên về trước chiều thứ Tư đúng không?",
+   "Nói cách khác, bên mình sẽ tách lô hàng thành hai chuyến giao riêng biệt.",
+   "Vậy ý bạn là bên mình vẫn giữ được giá hiện tại nếu cam kết sản lượng cao hơn à?",
+   "Để mình tóm tắt lại lịch giao hàng để mọi người cùng nắm thống nhất nhé.",
+   "Vấn đề cốt lõi thực chất nằm ở việc nhà cung cấp có chịu miễn phụ phí vận chuyển hay không.",
+   "Trước khi cúp máy, để mình nhắc lại nhanh ba đầu việc cần làm nhé.",
+   "Mình làm rõ phạm vi đơn hàng gấp trước khi mình liên hệ nhà cung cấp được không?",
+   "Mình sẽ chốt số lượng điều chỉnh bằng văn bản và gửi email cho bạn ngay sau cuộc gọi này."
+  ]
+ }
+}

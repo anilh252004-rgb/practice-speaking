@@ -1,0 +1,625 @@
+{
+ "A01": {
+  "b1": [
+   "Thanks for joining, everyone. Since peak season starts in three weeks, we need to decide on extra storage space today. Tom, what's the situation at the main warehouse?",
+   "Right now we're at ninety percent capacity, so I already asked a third-party warehouse near Binh Duong for a quote. Their rate is quite high, but they can take our pallets from Monday, so I think we should sign their short-term contract this afternoon and—",
+   "Sorry to jump in for a second, Tom. Before we sign anything, I got an updated offer from our current logistics partner this morning.",
+   "Oh, really? Go right ahead—just let me finish one quick point about access hours afterwards.",
+   "Sure, of course. Our current partner can rent us two extra bays at eighteen percent less than the new quote. If I could also bring Sarah in on the budget side, that fits our Q4 cap.",
+   "Good catch, Lan. Let's hold that thought on the contract, and I'll hand over to Tom first to cover the access hours."
+  ],
+  "b3": [
+   "If we switch to Carrier A, they guarantee next-day delivery across all northern routes, so I suggest we lock in—",
+   "Sorry to cut you off, Tom, could I jump in for a second? I've just checked their surcharge list, and peak-season fuel fees would push us over budget.",
+   "Fair point—just let me finish this point on transit times, then we can compare costs side by side.",
+   "Go right ahead. And once you're done, I'd like to bring Anna in to confirm our dispatch cut-off times.",
+   "Sounds good. Right, so Carrier A picks up at six p.m., which gives packing an extra hour. I'll hand over to Anna now."
+  ],
+  "ex": [
+   "Sorry to jump in for a second, but we just received a lower quote from our current vendor.",
+   "Sorry to cut you off, Tom, could we double-check the delivery date before moving on?",
+   "Let's hold that thought on the contract until we confirm the warehouse hours.",
+   "Good question—just let me finish this point and I'll come straight to the cost breakdown.",
+   "Go right ahead, Lan, we definitely need to see the updated figures.",
+   "I'd like to bring our warehouse lead in here to check the loading schedule.",
+   "That covers the pricing side, so I'll hand over to Anna for the inventory update.",
+   "Just to build on Sarah's point, splitting the order across two trucks could save us ten percent."
+  ]
+ },
+ "A02": {
+  "b1": [
+   "Anna, have you looked at the proposal from GreenBox Packaging? Their quote is fifteen percent below our current vendor, so I'm tempted to move the whole annual contract over to them.",
+   "I did go through it, Mark, and the pricing looks very competitive. That said, as far as I can tell from their sample batch, their print quality tends to vary slightly between runs.",
+   "Really? Is it a major issue, or just something minor we can fix?",
+   "It's not necessarily a deal-breaker, but moving one hundred percent of our volume right before Lunar New Year might be a bit of a stretch. They seem to have limited night-shift capacity when orders spike.",
+   "Hmm, I see what you mean. I wouldn't want to save money on paper and end up short of cartons in January.",
+   "Exactly. To some extent, their lower rate makes sense if we give them standard items first. It might be worth running a twenty-percent trial order next month before we commit to the full year."
+  ],
+  "b3": [
+   "If we cut the inspection step for repeat suppliers, we could save two days on every shipment.",
+   "I agree to some extent—it would definitely speed things up. As far as I can tell, though, even reliable vendors tend to slip a little when they're rushing before a holiday.",
+   "So you think skipping inspection is a bad idea?",
+   "Not necessarily for low-risk items. It might be worth keeping random checks on our main packaging lines, just so we don't catch a defect too late."
+  ],
+  "ex": [
+   "Shipping rates tend to climb sharply in the month before Lunar New Year.",
+   "It might be worth running a small trial order before signing an annual contract.",
+   "As far as I can tell from the report, lead times have improved slightly.",
+   "It could be argued that relying on a single vendor increases our supply risk.",
+   "A lower unit price does not necessarily mean a lower total cost.",
+   "Delivering ten thousand units in four days might be a bit of a stretch for them.",
+   "They seem to have limited capacity when urgent orders come in.",
+   "I agree with that to some extent, though we still need a backup plan."
+  ]
+ },
+ "A03": {
+  "b1": [
+   "Hi Kevin, quick update on your Singapore shipment under booking reference B-K-four-zero-nine. The vessel arrives on Tuesday, and we need the final packing list by four p.m. tomorrow. Also, there's a small terminal fee—",
+   "Sorry, Claire, you're breaking up a bit on my end. I didn't quite catch the booking number and the fee you mentioned. Could you run that by me again?",
+   "Sure. The booking reference is B-K-four-zero-nine, and the terminal handling fee is one hundred and fifteen dollars.",
+   "Just to clarify, did you say fifteen or fifty?",
+   "Fifteen—one-one-five dollars in total.",
+   "Got it, thanks. And about the deadline, do you mean four p.m. Singapore time or Vietnam time?",
+   "Four p.m. Vietnam time, so our docs team can submit everything before the port cut-off.",
+   "So if I understand you right, I need to email the final packing list by four p.m. tomorrow, Vietnam time, under B-K-four-zero-nine. Just to be on the safe side, could you send me a quick confirmation email too?"
+  ],
+  "b3": [
+   "We've booked fourteen pallets on Thursday's flight, and the warehouse cut-off is two p.m.",
+   "Sorry, you're breaking up a bit—I didn't quite catch the number of pallets. Did you say fourteen or forty?",
+   "Fourteen—one-four pallets.",
+   "Thanks. Just to clarify, do you mean two p.m. for document submission or for cargo drop-off?",
+   "Cargo drop-off at the airport terminal.",
+   "So if I understand you right, the truck needs to deliver all fourteen pallets to the airport by two p.m. Thursday. Just to be on the safe side, I'll email you a quick recap."
+  ],
+  "ex": [
+   "Sorry, I didn't quite catch the vessel name—could you say it once more?",
+   "You're breaking up a bit—let me switch off my camera to improve the audio.",
+   "Just to clarify, does that quote include local trucking to our warehouse?",
+   "Could you run those payment terms by me again? The audio cut out.",
+   "Do you mean four p.m. Vietnam time or Singapore time?",
+   "So if I understand you right, we won't be charged demurrage until Thursday.",
+   "Could you spell that booking code out for me, please?",
+   "Just to be on the safe side, I'll send a written summary right after this call."
+  ]
+ },
+ "A04": {
+  "b1": [
+   "Welcome back from the supplier visit, Minh. How did their new factory look?",
+   "Honestly, much better organised than I expected. They run two full lines now, so their standard lead time is down to five days—sorry, I misspoke, five working days, excluding weekends.",
+   "That's still quicker than our current vendor. What about quality control?",
+   "Right, so before any order leaves the warehouse, they carry out a—oh, the word escapes me for a second—what I mean is a random check on the finished cartons before loading.",
+   "You mean a pre-shipment inspection?",
+   "Yes, that's the one! Let me rephrase that part on defects too, because my notes sounded a bit harsh. They did have two minor issues last quarter—or rather, two delayed batches—but both were linked to a local power cut.",
+   "Good to know. So overall, are you recommending we shortlist them?",
+   "To put it another way, they're ready for medium-sized orders right now, though I'd still test one trial shipment first."
+  ],
+  "b3": [
+   "So you think we should drop the current supplier completely?",
+   "Wait—let me rephrase that. I don't mean dropping them completely; what I mean is we should reduce our reliance on a single source.",
+   "Got it. And how fast can the backup vendor deliver?",
+   "Around ten days—sorry, I misspoke, ten working days, or rather two full weeks if customs takes longer. To put it another way, they work great for planned orders, just not last-minute emergencies."
+  ],
+  "ex": [
+   "The shipment arrives on Tuesday—sorry, I misspoke, Wednesday morning.",
+   "We had two complaints—or rather, two questions about the new invoice format.",
+   "It's not about the unit price—what I mean is the hidden port charges add up fast.",
+   "That sounded a bit blunt—let me rephrase that so it's clearer for the vendor.",
+   "They use a special protective wrap—the word escapes me—to keep moisture out.",
+   "To put it another way, paying 3% more now saves us a full week of storage fees.",
+   "Their response time was—how shall I put this?—a little slower than we'd hoped.",
+   "Let's book Friday morning—actually, scratch that, the warehouse closes early on Fridays."
+  ]
+ },
+ "A05": {
+  "b1": [
+   "Morning, Minh! How was your weekend trip to Vung Tau?",
+   "Well, long story short, it was memorable—just not in the way we planned!",
+   "Oh no, what happened?",
+   "It all started when we left the city an hour late on Saturday morning. By noon, a heavy storm hit out of the blue, and the coastal road flooded quickly. To make matters worse, our rental car got a flat tyre right outside a small village.",
+   "Seriously? How did you get out of that?",
+   "Luckily, a local mechanic helped us change the tyre in twenty minutes. Still, we missed the last ferry to the island, so we ended up staying at a quiet seaside café until the rain cleared. In the end, we found a nice homestay nearby and had amazing grilled seafood.",
+   "Haha, so to sum up: terrible weather, flat tyre, missed ferry—yet you still had a great dinner?",
+   "Exactly! The bottom line is, I'm definitely checking the weather forecast before booking our next trip."
+  ],
+  "b3": [
+   "I heard Friday's sample delivery was a bit stressful—what happened?",
+   "Long story short, we got it there on time, just barely! It all started when a storm hit out of the blue around two p.m., and the main bridge flooded. To make matters worse, the client needed the samples before five.",
+   "So how did you handle it?",
+   "We ended up splitting the shipment—a motorbike courier took the five priority boxes straight away, and the truck delivered the rest on Saturday morning. In the end, the client was really happy.",
+   "Nice recovery! So the bottom line is we should dispatch earlier on rainy Fridays."
+  ],
+  "ex": [
+   "Long story short, the truck got delayed, so we sent the urgent samples by motorbike.",
+   "It all started when the supplier sent the wrong HS code on Friday morning.",
+   "A heavy downpour hit out of the blue just as our van left the warehouse.",
+   "The road was flooded, and to make matters worse, our delivery window closed at five.",
+   "We missed the cut-off and ended up booking an express courier instead.",
+   "In the end, the client received all five sample boxes before the meeting.",
+   "To sum up, we split the delivery so the urgent items arrived on time.",
+   "The bottom line is we need a two-hour buffer for Friday afternoon dispatches."
+  ]
+ },
+ "B01": {
+  "b1": [
+   "Minh? Fancy seeing you here! I haven't run into you since that workshop last autumn.",
+   "Sarah! What a pleasant surprise. How have you been? What have you been up to lately?",
+   "Pretty busy, actually. I moved to a new flat near the park last month, and I just started a pottery class on weekends to switch off from work.",
+   "Oh, pottery! That sounds really relaxing. How did you get into it?",
+   "A colleague invited me to a trial session, and I loved it right away. Speaking of which, are you still working with that logistics firm in District 7?",
+   "I left about two months ago, actually. I've been applying for trainee roles in supply chain and brushing up on my English in the meantime.",
+   "Good for you! That reminds me—my brother's company is looking for a junior coordinator next month. If you're interested, I could pass on the details.",
+   "I'd really appreciate that. Listen, I have to head off in ten minutes, but we should definitely catch up properly over coffee next weekend.",
+   "Count me in. Text me when you're free!"
+  ],
+  "b3": [
+   "Fancy seeing you here, David! What have you been up to lately?",
+   "Hey, Lan! Not much on the work front, just keeping busy—though I finally signed up for a weekend cycling club.",
+   "Oh, nice! How did you get into cycling?",
+   "My flatmate dragged me along last month, and now I'm hooked. Speaking of which, do you still go jogging by the river?",
+   "Every now and then. That reminds me—a group of us are doing a casual 5K next Saturday. You should join us, and we can catch up properly afterwards."
+  ],
+  "ex": [
+   "Fancy seeing you here! I thought you were travelling in Da Nang this week.",
+   "Long time no see! What have you been up to since graduation?",
+   "Let's grab coffee on Sunday so we can catch up properly.",
+   "You run half-marathons now? How did you get into running?",
+   "The traffic was awful this morning. Speaking of which, did you hear about the new metro line?",
+   "That reminds me—I wanted to send you the link to that free webinar.",
+   "Asking open-ended follow-up questions is the easiest way to keep a conversation going.",
+   "I'd love to stay longer, but I'd better head off before the rain starts."
+  ]
+ },
+ "B02": {
+  "b1": [
+   "Good evening! Are you ready to order, or do you need a couple more minutes?",
+   "Almost ready, thanks. First, could you tell us what you'd recommend for someone trying Vietnamese food for the first time?",
+   "Our grilled lemongrass chicken and caramelised clay-pot fish are both house favourites. They're rich and flavourful without being overly spicy.",
+   "Those sound lovely, though I should mention I have a mild allergy to peanuts. Do either of those dishes contain nuts?",
+   "Neither of them has peanuts in the cooking, but we usually sprinkle crushed peanuts on the green papaya salad. We can easily leave them off, or serve the dressing on the side if you prefer.",
+   "Leaving them off would be great, thank you. I'll go for the lemongrass chicken with steamed rice, please.",
+   "And I'll have the clay-pot fish, plus one mango salad to share. Could we also get a jug of iced jasmine tea?",
+   "Of course. That pairs really well with the grilled chicken. I'll put your order through right away."
+  ],
+  "b3": [
+   "How's the lemongrass chicken? Not too spicy for you, I hope?",
+   "Not at all! It's actually really rich and flavourful, and the herbs make it feel super fresh.",
+   "Glad you like it. That's a house favourite here—and leaving the peanuts off didn't change the taste at all.",
+   "Definitely. Plus, having the chilli sauce on the side lets me adjust the heat myself. Honestly, this meal really hit the spot."
+  ],
+  "ex": [
+   "The crispy spring rolls are a house favourite here, so we always order two plates.",
+   "I'm allergic to shellfish, so could you check whether the broth contains shrimp paste?",
+   "Before I book the restaurant, does anyone in the group have any dietary requirements?",
+   "Could you leave the coriander off the noodles? I'm not keen on the taste.",
+   "Could I have the chilli sauce on the side, please?",
+   "The beef stew was rich and flavourful, especially with fresh crusty bread.",
+   "A light jasmine tea pairs really well with grilled seafood.",
+   "A hot bowl of pho really hit the spot after that long rainy commute."
+  ]
+ },
+ "B03": {
+  "b1": [
+   "Excuse me—I've just missed my 10:15 train to Nha Trang because the airport shuttle was running behind schedule. When's the next one?",
+   "Let me check. There's a train leaving at 10:50 from platform four, but it isn't a direct train—you'll have to change at Bien Hoa.",
+   "How long do I have to make the connection? I've got a heavy suitcase with me.",
+   "Only twelve minutes, so it's a bit tight. If you'd rather not rush, there's a direct service at 12:10, and it gets in just forty minutes later.",
+   "Hmm, I'll take the direct one, then. Is my original ticket still valid for that train, or do I need to pay a fee?",
+   "Since it's a flexible fare, it's valid on the next direct service at no extra charge. Just get it stamped at the desk over there.",
+   "Brilliant, thanks! Actually, the forecast says we might get caught in a downpour this afternoon anyway, so arriving slightly later isn't the end of the world. I'll just play it by ear once I check in."
+  ],
+  "b3": [
+   "Sorry we're running late—we just missed our connection because of heavy traffic.",
+   "No worries! The forecast says we might get caught in a downpour around three anyway, so the outdoor boat tour is probably off.",
+   "Good point. Should we book the museum tickets now, or just play it by ear once we get into town?",
+   "Let's play it by ear. As long as we catch the sunset train back tomorrow, the weekend will still be well worth the trip."
+  ],
+  "ex": [
+   "Our first flight was delayed, so we missed our connection in Singapore.",
+   "Is there a direct train to Hue, or do I need to change along the way?",
+   "Ten minutes is a pretty tight connection when you're carrying two suitcases.",
+   "Will my original ticket still be valid on the twelve o'clock train?",
+   "They rebooked us onto the evening coach at no extra charge.",
+   "We got caught in a downpour halfway up the hill and had to shelter in a café.",
+   "The weather looks unpredictable tomorrow, so let's play it by ear after breakfast.",
+   "Even with the rain on day one, the coastal train ride was well worth the trip."
+  ]
+ },
+ "B04": {
+  "b1": [
+   "Hey Ben, have you got a minute? There's something I've been meaning to bring up about the flat.",
+   "Sure, Maya—everything okay? Is it about the electricity bill again?",
+   "No, the utilities are fine. Actually, I'm really glad we share this place, and I know you've been working late shifts lately. It's just that the kitchen sink has been piled up with dishes most mornings, and it's hard to make breakfast before work.",
+   "Oh, right—I'm sorry about that. By the time I get back at eleven, I'm completely exhausted and tell myself I'll wash them in the morning, then I oversleep.",
+   "I totally get that. Would it help if we met halfway? On your late-shift nights, you could just rinse things and stack them neatly, as long as they're washed by the next evening.",
+   "That's more than fair. Also, if we're setting a few house rules, could we agree on a rota for taking out the rubbish too?",
+   "Deal! Let's stick a simple chart on the fridge so we both pull our weight."
+  ],
+  "b3": [
+   "The room comes furnished, and high-speed Wi-Fi is covered, though electricity and water aren't included.",
+   "Got it. Just to check, how much is the security deposit, and what's the notice period if I need to move out early?",
+   "One month's deposit, and thirty days' written notice. Also, you'll be sharing the kitchen with one other flatmate, so we encourage everyone to set clear house rules from day one.",
+   "That makes total sense—I'm happy to keep the shared spaces tidy and pull my weight."
+  ],
+  "ex": [
+   "The rent is a bit higher, but utilities are included, so budgeting is easier.",
+   "The landlord requires a one-month security deposit before handing over the keys.",
+   "Keeping the shared spaces tidy makes living with flatmates much less stressful.",
+   "I didn't want to make things awkward, so I waited until the weekend to bring it up.",
+   "After three busy days, the sink was piled up with unwashed mugs and pans.",
+   "I'm happy to meet you halfway—you handle the groceries and I'll do the cooking.",
+   "It's much easier to set house rules in the first week than after a conflict starts.",
+   "A cleaning rota helps make sure everyone pulls their weight."
+  ]
+ },
+ "B05": {
+  "b1": [
+   "Morning, Linh. What seems to be the trouble today?",
+   "Hi, Doctor. I think I've come down with a bad cold or flu. I've had a persistent dry cough and a sore throat since Tuesday, plus a mild fever in the evenings.",
+   "Have you taken anything for it so far?",
+   "Just some over-the-counter lozenges and paracetamol, which help for a couple of hours before the fever comes back once they wear off.",
+   "Let me listen to your chest—alright, your lungs sound clear, so it looks like a viral throat infection rather than anything more serious. I'll prescribe an anti-inflammatory and a cough syrup.",
+   "Sorry, I didn't quite catch the dosage for the syrup. How often should I take it?",
+   "Take one teaspoon twice a day after meals, as it can upset your stomach otherwise. Also, it may cause mild drowsiness, so avoid driving right after taking it.",
+   "Got it—twice a day on a full stomach, no driving. Should I book a follow-up appointment?",
+   "Only if the fever hasn't cleared up within five days."
+  ],
+  "b3": [
+   "Here's your prescription. Take one tablet every eight hours on a full stomach, and finish the full five-day course even if you feel better.",
+   "Sorry, could you just clarify one thing? Are there any side effects I should look out for?",
+   "It might make you slightly drowsy, so it's best not to drive once you've taken it. Avoid mixing it with other over-the-counter cold remedies, too.",
+   "Got it—one tablet every eight hours after meals, no driving, and finish the whole course. Thanks a lot!"
+  ],
+  "ex": [
+   "Half the office came down with the flu after the heavy rains last week.",
+   "You should see a doctor if you've had a persistent cough for over two weeks.",
+   "She had a mild fever last night, around 37.8 degrees, so she stayed home to rest.",
+   "I tried some over-the-counter painkillers, but my headache didn't go away.",
+   "The throat spray helps at first, but the relief wears off after about two hours.",
+   "Make sure you take these tablets on a full stomach to avoid stomach irritation.",
+   "Are there any common side effects I should watch out for, like drowsiness?",
+   "The clinic texted me to confirm my follow-up appointment for next Monday."
+  ]
+ },
+ "B06": {
+  "b1": [
+   "Hi, I'm calling about my gym membership—account number 7429. I just noticed I've been charged for next month even though I emailed to cancel three weeks ago.",
+   "Let me pull up your file, Chris. Yes, I see your email on the second of the month, but our terms require thirty days' notice before the billing date, so one final payment still applies.",
+   "I understand that policy, yet when I signed up at the front desk, I was told monthly plans had no minimum term and could be cancelled anytime before the fifteenth. Nobody mentioned a hidden thirty-day clause.",
+   "I'm sorry if that wasn't made clear at the time. Unfortunately, the system generates the invoice automatically, and I'm not authorised to cancel it myself.",
+   "I appreciate it isn't your fault, but I shouldn't have to pay for a month I won't use. Could you waive the fee, or escalate the issue to a manager who can approve a full refund?",
+   "Let me speak to my supervisor right now and get that confirmation sent to you in writing by five today."
+  ],
+  "b3": [
+   "Hi, I noticed I've been overcharged on this month's internet bill—there's an extra installation fee that wasn't mentioned when I signed up.",
+   "Let me check your account. It looks like that's a standard router setup charge, though I can see it wasn't listed on your promotional flyer.",
+   "Right, so I'd really appreciate it if you could waive the fee and issue a full refund for that amount.",
+   "I'll need my manager to sign off on it, so let me escalate the issue right away and put the updated bill in writing for you this afternoon."
+  ],
+  "ex": [
+   "I checked my statement and realised I'd been overcharged by twenty pounds.",
+   "Before committing to the plan, I asked whether there were any hidden fees.",
+   "The contract says members have to give thirty days' notice to cancel.",
+   "As I submitted my request before the cut-off, a refund is within the terms of the contract.",
+   "Since the error was on their side, the bank agreed to waive the late fee.",
+   "The parcel arrived damaged, so I requested a full refund rather than a voucher.",
+   "If you aren't able to approve the refund, could you escalate the issue to your supervisor?",
+   "Could you put that confirmation in writing so I have a record of the cancellation?"
+  ]
+ },
+ "B07": {
+  "b1": [
+   "Honestly, I never book a restaurant or watch a new film without checking online reviews first. It saves so much time and money.",
+   "I see where you're coming from, and you have a point when it comes to avoiding terrible service. To a certain extent, reviews are handy. From my perspective, though, relying on ratings too much actually takes away half the fun of discovering places yourself.",
+   "Really? Wouldn't you rather know in advance if a film isn't worth two hours of your evening?",
+   "Not always. Take that documentary we watched last month—it only had average reviews online, yet both of us loved the storytelling. The downside is that star ratings reflect other people's tastes, not necessarily ours, and some reviews are even paid promotions.",
+   "Fair enough—I hadn't thought about fake reviews. Still, for pricey trips or big purchases, I'd definitely weigh up the pros and cons using feedback from real buyers.",
+   "That's a good middle ground: check reviews for major decisions, but leave a bit of room for spontaneity on a casual Friday night."
+  ],
+  "b3": [
+   "Personally, I think online courses are way better than sitting in a classroom—no commuting, and you can replay the lessons.",
+   "I see where you're coming from, and you definitely have a point about flexibility. To a certain extent, online learning works great for theory.",
+   "So what's the catch?",
+   "From my perspective, the downside is that it's much harder to stay focused and practise speaking spontaneously. Maybe a blended format is the best middle ground."
+  ],
+  "ex": [
+   "I see where you're coming from, but I still think face-to-face classes work better for me.",
+   "You have a point about saving commuting time, though working from home can feel isolating.",
+   "I agree with that view to a certain extent, as long as we check the data behind it.",
+   "From my perspective, a short break from social media does wonders for focus.",
+   "Online shopping is super convenient; the downside is that you can't inspect the quality first.",
+   "She backed up her argument with a clear example from last year's study group.",
+   "Before deciding to move abroad, you really need to weigh up the pros and cons.",
+   "Instead of banning phones completely, let's find a middle ground everyone can stick to."
+  ]
+ },
+ "C01": {
+  "b1": [
+   "Morning, everyone. Let's keep our stand-up quick today. Minh, could you give us a quick update on PO 4082 for the packaging materials?",
+   "Sure. Overall, two of our three orders are on track, but I need to flag a risk on PO 4082. The supplier finished production two days behind schedule, and now the shipment is held up at customs at Cat Lai Port.",
+   "Right. What's the reason for the hold-up?",
+   "There was a mismatch between the commercial invoice and the packing list, so customs asked for revised documents. I've been chasing the supplier since yesterday afternoon, and they promised to send the corrected paperwork by noon today.",
+   "If it doesn't clear by tomorrow morning, that'll have a knock-on effect on Friday's packing line. Do we have a workaround?",
+   "Yes. I checked with our warehouse team—we still have enough buffer stock to cover production until Thursday evening. Meanwhile, I've lined up a local backup supplier in case clearance takes longer than expected.",
+   "Good call. Keep me in the loop once the revised documents come through."
+  ],
+  "b3": [
+   "Any blockers on the incoming shipments today?",
+   "Yes, I need to flag a risk on PO 4082. It's currently held up at customs because of a mismatch on the commercial invoice.",
+   "Will that delay Friday's production run?",
+   "Not yet—our buffer stock covers us until Thursday, and I'm chasing the supplier for the revised documents by noon. If it doesn't clear by tomorrow morning, though, it could have a knock-on effect.",
+   "Alright. Let's keep our backup supplier on standby and keep me in the loop."
+  ],
+  "ex": [
+   "Two of our three orders are on track for delivery this Friday.",
+   "The supplier finished production two days behind schedule due to a raw material shortage.",
+   "I'd like to flag a risk on PO 4082 before it affects the production schedule.",
+   "I've been chasing the supplier since yesterday afternoon for the revised invoice.",
+   "Any delay at customs will have a knock-on effect on Friday's packing line.",
+   "The shipment is currently held up at customs because of a document mismatch.",
+   "We have a short-term workaround using our warehouse buffer stock until Thursday.",
+   "Please keep me in the loop as soon as the broker confirms the release time."
+  ]
+ },
+ "C02": {
+  "b1": [
+   "Thanks for joining on time, everyone. Let's get straight to the point. Our main agenda item today is finalizing the incoming delivery schedule for next month's peak season. Production wants all raw materials on site by the fifteenth, so I'd like to get everyone's input before we confirm the purchase orders. Tom, what's the situation from the warehouse side?",
+   "Right now, bay three is almost at full capacity. If all four containers arrive in the same week, we won't have enough space to unload and inspect them properly. Could we split the shipment into two batches?",
+   "Good point. Minh, how does a split delivery sound from your end? Would sixty per cent by the tenth and the rest by the twentieth work for the production line?",
+   "That actually works for us, provided the export packaging comes in the first batch.",
+   "Great, let's recap what we've agreed. We'll split the order sixty-forty, prioritizing export cartons first. I'll take the action item to update the supplier by four p.m. today, and Tom will confirm the dock slots by tomorrow noon."
+  ],
+  "b3": [
+   "Thanks for making it, everyone. Let's get straight to the point—we need to lock in next week's unloading schedule.",
+   "Sorry I'm a few minutes late. Could you quickly bring me up to speed on the first item?",
+   "Sure. Production needs the export cartons by Thursday, so we're looking at splitting the shipment. How does that look from your end?",
+   "That's doable, as long as we don't receive more than two containers a day. Bay three is nearly at full capacity.",
+   "Noted. Let's recap what we've agreed: two containers on Tuesday and two on Wednesday. I'll take the action item to notify the forwarder, and once David signs off on the plan, I'll circulate the confirmed slots by four."
+  ],
+  "ex": [
+   "Since we only have fifteen minutes, let's get straight to the point on next month's PO schedule.",
+   "I'd like to get the warehouse team's input before we confirm the container arrival dates.",
+   "Our cold storage warehouse is running at full capacity ahead of the Tet holiday peak.",
+   "How does a split delivery schedule look from the production end?",
+   "Before we wrap up, let's quickly recap what we've agreed on the supplier split.",
+   "I'll take the action item to send the revised delivery schedule to the vendor today.",
+   "Let me quickly bring Tom up to speed on the container priority before we move on.",
+   "We need the finance director to sign off on the urgent air-freight budget by noon."
+  ]
+ },
+ "C03": {
+  "b1": [
+   "Good morning, everyone. Today I'd like to walk you through our proposal to switch seventy per cent of our export carton volume to a new supplier in Dong Nai, VietPack. Right now, our current vendor's unit price looks reasonable on paper, but frequent late deliveries have forced us to pay extra for express trucking twice this quarter. When we look at the total cost of ownership, VietPack is actually eight per cent cheaper overall. More importantly, their plant is forty kilometres closer to our warehouse, which cuts our standard lead time from ten days down to five. To manage transition risk, I'm proposing a phased rollout: we keep thirty per cent with our current supplier for three months while VietPack proves its quality consistency. To sum up, this move saves roughly twelve thousand dollars a year and strengthens our supply reliability. I'd be happy to take any questions.",
+   "Thanks, Sarah. Have they passed our moisture-resistance test for ocean freight yet?",
+   "Yes, their lab samples passed last week, and the full QA report is in the appendix."
+  ],
+  "b3": [
+   "To sum up, after weighing up the pros and cons, a phased rollout with VietPack cuts our total cost of ownership by eight per cent and halves our lead time. I'm happy to address any concerns.",
+   "On paper, the savings look solid. What if their quality drops once we scale up to seventy per cent?",
+   "That's a fair concern. We've backed up our forecast with two trial batches that scored ninety-nine per cent on QA inspection, and we're keeping a thirty-per-cent buffer with our current vendor for ninety days.",
+   "Good—having that backup makes me much more comfortable approving the trial."
+  ],
+  "ex": [
+   "Today I'd like to walk you through our cost-saving proposal for packaging materials.",
+   "The current vendor's unit price looks competitive on paper, but hidden trucking fees add up fast.",
+   "When we compare total cost of ownership, the local supplier saves us eight per cent.",
+   "We recommend a phased rollout so production is never exposed to a single-source disruption.",
+   "We weighed up the pros and cons of local sourcing versus importing from China.",
+   "To sum up, switching to a dual-sourcing model reduces both lead time and freight cost.",
+   "That's a great question—let me address your concern about quality consistency.",
+   "I've backed up this recommendation with six months of actual delivery data."
+  ]
+ },
+ "C04": {
+  "b1": [
+   "Hey Minh, thanks for sending over the quotation comparison for the steel fasteners. Do you have five minutes to go through a couple of quick points before we send it to David?",
+   "Of course, I'd really appreciate a second pair of eyes on it. What caught your attention?",
+   "First off, the layout is super clear, and your unit-price breakdown is easy to follow. One thing I noticed, though, is that Supplier B quoted FOB Hai Phong, while Supplier A quoted DDP to our Binh Duong warehouse. Right now, the sheet compares their unit prices directly without adding sea freight or local port charges.",
+   "Oh, good catch—I completely overlooked the local charges for Supplier B. That definitely makes them look cheaper than they actually are.",
+   "Exactly. Also, could we add a column for payment terms? Finance usually asks whether we get thirty or sixty days credit.",
+   "Makes total sense. Thanks for pointing that out—I'll update the landed cost figures and resend the sheet by three."
+  ],
+  "b3": [
+   "Hey Anna, do you have a minute? I'd love a second pair of eyes on this supplier scorecard before tomorrow's review.",
+   "Sure! The structure looks really clean. One thing I noticed is that we weighted price at sixty per cent and on-time delivery at only fifteen. Given our recent delays at the port, shouldn't delivery carry a bit more weight?",
+   "Good catch—I totally overlooked last quarter's late shipments. If we shift price to fifty per cent and delivery to twenty-five, does that feel more balanced?",
+   "Much better. And to build on that point, let's add a brief note explaining the scoring criteria so Finance can follow it easily.",
+   "Thanks for the constructive feedback—I'll take it on board and send you the revised version before lunch."
+  ],
+  "ex": [
+   "Could I get a second pair of eyes on this RFQ before I email the suppliers?",
+   "Good catch—I forgot to convert Supplier B's quote from USD to VND.",
+   "Thanks for pointing out the missing Incoterms on the comparison sheet.",
+   "It's easy to overlook local port charges when comparing FOB and DDP quotes.",
+   "We need to calculate landed cost to make a like-for-like comparison across all three bids.",
+   "I really appreciate your comments and I'll take that feedback on board for the final draft.",
+   "Giving constructive feedback backed by data keeps peer reviews smooth and productive.",
+   "To build on Anna's point, we should also list each vendor's minimum order quantity."
+  ]
+ },
+ "C05": {
+  "b1": [
+   "Look, this is the third time this month that the warehouse has held up our material issue. My line sat idle for forty minutes this morning waiting for shipping labels, and now we're behind on today's export run.",
+   "That's unfair, Mark! Your team keeps sending last-minute requests ten minutes before shift change without a proper pick-list code. We can't just drop scheduled truck dispatches every time someone calls from the factory floor.",
+   "Hold on, let's take a step back for a second. I hear both sides—Mark needs steady material flow so the line doesn't stop, and Hoa's team needs clear requests to keep inventory records accurate. So the real issue isn't about blaming either team; it's how we handle urgent requests when a schedule changes. Would you both say that's fair?",
+   "Well, yes, I suppose so.",
+   "Fair enough.",
+   "Great. What if we set a two-hour cut-off for standard requests and agree on a fast-track channel for genuine emergencies, signed off by the shift manager?"
+  ],
+  "b3": [
+   "Let's take a step back so we don't end up pointing fingers. I can see both sides—Production needs urgent spare parts to avoid downtime, and Procurement needs valid quotes to stay compliant.",
+   "We just can't wait three days for a routine approval when a machine is down.",
+   "That's fair, and finding common ground starts with separating routine orders from true breakdowns. What if we agree on a cut-off for standard requisitions, and for real breakdowns we escalate an exception straight to the plant manager within one hour?",
+   "If we can get one-hour sign-off on real emergencies, I'm happy to meet Procurement halfway on standard requests."
+  ],
+  "ex": [
+   "Before this gets heated, let's take a step back and look at the actual numbers.",
+   "I can see both sides here: Sales wants speed, while Procurement needs compliance.",
+   "Pointing fingers won't clear the backlog at the port; we need a clear action plan.",
+   "Let's focus on fixing the root cause of the stock discrepancy rather than short-term patches.",
+   "Both teams want on-time customer shipments, so let's build from that common ground.",
+   "If Production submits forecasts by noon, Warehouse can meet them halfway with afternoon staging.",
+   "Let's agree on a two p.m. cut-off for same-day warehouse material issues.",
+   "Any urgent order after cut-off should be escalated as an exception to the operations manager."
+  ]
+ },
+ "C06": {
+  "b1": [
+   "Minh, our key retail client just moved their launch forward. Can Purchasing get all five thousand printed gift boxes into the warehouse by next Friday?",
+   "I'd love to help meet the launch date, Kevin, but delivering the full five thousand units by next Friday isn't realistic. The supplier needs eight working days for printing and drying, plus two days for transit. If we rush the curing stage, the ink could smudge and fail QA.",
+   "We really can't miss this retail window—is there any flexibility at all?",
+   "What we can do is split the scope. The supplier can run an overtime shift and deliver fifteen hundred boxes by next Friday, which covers the client's first wave of store displays. The remaining three thousand five hundred would arrive the following Wednesday.",
+   "That could actually save the launch! Any catch?",
+   "Yes—the supplier will charge a ten per cent rush fee on the first batch, so we'll need your team to sign off on that extra cost by two p.m. today."
+  ],
+  "b3": [
+   "Can we move the delivery deadline forward to next Tuesday for all ten SKUs?",
+   "I want to support the promotion, so I checked with the supplier right away. Shipping all ten SKUs by Tuesday isn't realistic without compromising on quality inspection.",
+   "What options do we have, then?",
+   "We can split the scope and arrange a partial delivery of your top three SKUs by Tuesday, provided that you sign off on the express trucking fee by three today. The remaining seven SKUs would arrive on Friday.",
+   "That works—send over the cost breakdown and I'll get approval right away."
+  ],
+  "ex": [
+   "The retail client moved the launch deadline forward by a full week.",
+   "Given the ten-day production lead time, delivering the full order by Friday isn't realistic.",
+   "If we split the scope, we can prioritize the top three SKUs for Friday's shipment.",
+   "Cutting the drying time would force us to compromise on print quality.",
+   "Can the vendor arrange a partial delivery of 1,500 units before the weekend?",
+   "The factory can run an overtime shift if we approve a ten per cent rush fee.",
+   "We can secure air freight for the first batch, provided that Finance approves the quote by noon.",
+   "Buyers need to push back on unrealistic deadlines early instead of overpromising."
+  ]
+ },
+ "C07": {
+  "b1": [
+   "Thanks for coming in, Linh. I see you recently graduated in Maritime Business. Since you don't have full-time purchasing experience yet, could you tell me about a time you handled a tight deadline or solved a logistics problem during university?",
+   "Sure. During my two-month internship at a freight forwarding company in Ho Chi Minh City, I assisted the documentation team with import files. One afternoon, a client's shipment was about to miss customs clearance because the draft Bill of Lading showed a different gross weight from the packing list. My task was to cross-check all five line items before the four p.m. cut-off. I immediately compared the commercial invoice, packing list, and warehouse receipt in Excel, highlighted the exact carton causing the discrepancy, and flagged it to my supervisor so she could request an amendment from the shipping line. As a result, the revised B/L came through on time and the client avoided storage fees. That internship taught me how carefully checking documents protects both costs and delivery schedules."
+  ],
+  "b3": [
+   "Why do you want to move from Maritime Business into a Purchasing Assistant role?",
+   "Studying Maritime Business gave me strong transferable skills in Incoterms, ocean freight, and import documentation. Through my capstone project on landed cost, I realized I really enjoy looking at the bigger picture—comparing supplier quotes and optimizing total costs before goods even reach the port.",
+   "That makes sense. Before we wrap up, do you have any questions for me?",
+   "Yes, thank you. How would you measure success in this role during the first ninety days, and which internal tools—like Excel reporting or ERP—should I focus on mastering first?",
+   "Great question. In the first three months, accuracy in PO tracking and clear communication with local vendors matter most."
+  ],
+  "ex": [
+   "My Maritime Business degree gave me strong transferable skills in Incoterms and cost analysis.",
+   "My two-month internship gave me hands-on exposure to import documentation and port cut-offs.",
+   "I cross-checked the commercial invoice, packing list, and draft B/L before submission.",
+   "Spotting a weight discrepancy early saved the client from unnecessary port storage fees.",
+   "Our capstone project team had to stay organized under a tight deadline.",
+   "As a result, the shipping line issued the amended B/L before the four p.m. cut-off.",
+   "I'm fully prepared for a steep learning curve in ERP and supplier negotiations.",
+   "How would you measure success for a Supply Chain Trainee during the first ninety days?"
+  ]
+ },
+ "D01": {
+  "b1": [
+   "Hey Tom, where are you? Our train leaves in twenty minutes, and I'm already at the main entrance.",
+   "Sorry, Lan! I missed the bus outside my flat, so I had to grab a taxi instead. Traffic wasn't great, either.",
+   "Oh no, we're going to cut it really fine. Did you pick up the snacks we talked about yesterday?",
+   "Not yet—I ran out of time at the corner shop. Hold on a second, the driver says he'll drop me off right by the side gate in five minutes.",
+   "Okay, skip the snacks. Once you get out of the taxi, head straight to Platform Four. The next train after this one doesn't leave until midday, so we really need to make it in time.",
+   "Got it. Was our platform changed, or is it still Four?",
+   "It was Three earlier, but it is Four now—I just checked the board. Go ahead and run through the ticket barrier, and I'll grab a quick bite for both of us at the kiosk.",
+   "Brilliant, thanks! I'll catch up with you by the barrier in a few minutes."
+  ],
+  "b3": [
+   "Have you got off the bus yet? We're cutting it a bit fine.",
+   "Almost—I'm getting out at the side gate right now. Did you pick up a bottle of water?",
+   "Yeah, I grabbed two sandwiches and some water. Don't stop at the ticket desk—just head straight to Platform Four.",
+   "Alright, hold on a second, I'm scanning my e-ticket. I'll catch up with you in two minutes!"
+  ],
+  "ex": [
+   "Could you pick up the tickets from the counter while I park the bike?",
+   "We're going to run out of time if we stop for a sit-down breakfast now.",
+   "Arriving ten minutes before departure is cutting it a bit fine.",
+   "Hold on a second—let me check which platform our train leaves from.",
+   "Even with the heavy traffic, we should just make it in time for boarding.",
+   "Let's grab a quick bite at the station kiosk before the gates open.",
+   "Once you get off the bus, head straight to Platform Four.",
+   "Go ahead and find our seats—I'll catch up with you in five minutes."
+  ]
+ },
+ "D02": {
+  "b1": [
+   "Hi Sarah, thanks for sending over the draft confirmation for PO 3095. I just double-checked the figures, and a couple of details really stood out.",
+   "Oh, really? What seems to be the mix-up?",
+   "First, under quantity, you've listed fifteen pallets, as opposed to fifty. We need fifty pallets to cover next month's production run.",
+   "My apologies—that must be a typo on our side. Anything else?",
+   "Yes. The draft says air freight, but we agreed on sea freight. We simply can't afford to bear the extra cost of shipping by air on this order.",
+   "Right, sea freight—got it. And we're still delivering to your Dong Nai warehouse on Tuesday morning, correct?",
+   "Actually, just to get this straight, this shipment goes to our Binh Duong warehouse, not Dong Nai. And we need it on Thursday morning, not Tuesday, because the receiving dock is fully booked earlier in the week.",
+   "Understood. I'll amend the order right away and send it over before four so your manager can sign off on it today."
+  ],
+  "b3": [
+   "So that's fifteen pallets by air to your Dong Nai warehouse, right?",
+   "Actually, we need FIFty pallets—as opposed to fifTEEN—and it goes by SEA, not by AIR.",
+   "Got it, my apologies for the mix-up. And the destination is still Dong Nai?",
+   "No, it's our BINH DUONG warehouse this time, on THURSday morning, not TUESday. Could you amend the order before four so my manager can sign off on it?"
+  ],
+  "ex": [
+   "Before we issue the PO, let's double-check the unit price and total quantity.",
+   "It looks like there's been a mix-up with the delivery address on the draft.",
+   "One incorrect figure really stood out when I reviewed the supplier's quotation.",
+   "Just to get this straight, the shipment arrives on Thursday, not Tuesday.",
+   "We can't afford to bear the extra cost of air freight on standard orders.",
+   "Could you amend the order confirmation and send it over before four?",
+   "We requested fifty pallets as opposed to fifteen.",
+   "Finance won't sign off on the payment until the revised PO matches the invoice."
+  ]
+ },
+ "D03": {
+  "b1": [
+   "Did you hear the latest forecast for Saturday? It doesn't look promising at all.",
+   "I caught part of it on the radio—something about intermittent drizzle in the morning, right? If it's just light rain, we don't have to call the hike off straight away.",
+   "Well, that's only until noon. They also warned about heavy downpours and strong gusts up on the ridge in the afternoon, so the trails will probably be completely waterlogged. Honestly, I'm having second thoughts about going up there.",
+   "Right, I didn't hear the afternoon part. Reading between the lines, you'd rather skip the mountain completely this weekend?",
+   "Pretty much. The bottom line is that hiking on slippery paths in a storm just isn't worth the risk. I'd rather err on the side of caution.",
+   "Fair enough—I get the gist. What's our fallback plan, then?",
+   "There's a covered food market and a pottery workshop near the town centre. Let's check out the radar again at eight tonight, and if the storm warning stays up, we'll switch to the indoor plan.",
+   "Sounds sensible. Let's play it by ear until tonight."
+  ],
+  "b3": [
+   "So the forecast doesn't look great for Saturday afternoon, right?",
+   "Exactly. I didn't catch every detail on the radio, but the bottom line is we're expecting heavy storms, so I'm having second thoughts about the hike.",
+   "Fair enough—better to err on the side of caution. Should we call it off now or play it by ear?",
+   "Let's keep the indoor workshop as a fallback plan and make the final call at eight tonight."
+  ],
+  "ex": [
+   "I missed a few technical terms in the report, but I got the gist of it.",
+   "They had to call the outdoor event off because of the heavy storm.",
+   "Let's not buy the tickets yet—we can play it by ear tomorrow morning.",
+   "The bottom line is that walking on flooded trails isn't safe for the group.",
+   "After checking the latest forecast, I'm having second thoughts about camping.",
+   "It's always smart to prepare a fallback plan for outdoor activities.",
+   "Given the weather alert, I'd rather err on the side of caution and stay indoors.",
+   "Reading between the lines, she wasn't enthusiastic about driving in the rain."
+  ]
+ },
+ "D04": {
+  "b1": [
+   "Hi Lan, sorry to rush, I'm about to board a flight. For PO 7410, the factory can't wait until next Monday for the whole batch of carton boxes, so we'll need the supplier to split it into two deliveries. Send forty per cent by Wednesday afternoon, and the rest can arrive on Monday as planned.",
+   "Got it. Just to make sure I've got this right—in other words, you'd like half the order delivered early on Wednesday, and the remaining cartons on Monday?",
+   "Almost—forty per cent on Wednesday, not half, because our warehouse doesn't have enough space for fifty per cent right now. And we don't need to renegotiate the unit price, as long as they waive the extra trucking charge for the first drop.",
+   "Right, thanks for clarifying. So what you're saying is it boils down to two things: getting forty per cent into the warehouse by Wednesday afternoon with no extra transport fee, and keeping the balance for Monday.",
+   "Spot on. Please put it in writing and copy the warehouse lead by five today so we're all on the same page.",
+   "Will do—I'll email everyone right after I call the supplier."
+  ],
+  "b3": [
+   "We can't hold all the packaging in our main warehouse, so ask the vendor for two drops—forty per cent on Wednesday and the rest on Monday—at no extra delivery cost.",
+   "Just to make sure I've got this right, you want to split the shipment into forty per cent this Wednesday and sixty per cent next Monday, provided they waive the extra trucking fee?",
+   "Exactly. Could you also copy the warehouse lead when you confirm?",
+   "Of course. Let me quickly recap: I'll call the vendor now, put the agreed schedule in writing, and copy the warehouse lead by five so we're all on the same page."
+  ],
+  "ex": [
+   "Just to make sure I've got this right, you need the first batch by Wednesday afternoon.",
+   "In other words, we're splitting the shipment into two separate drops.",
+   "So what you're saying is we can keep the current price if we commit to a higher volume?",
+   "Let me recap the delivery schedule so everyone is on the same page.",
+   "It really boils down to whether the supplier can waive the extra transport charge.",
+   "Before we hang up, let me quickly recap the three action items.",
+   "Could we clarify the scope of the urgent order before I contact the vendor?",
+   "I'll put those revised quantities in writing and email you right after this call."
+  ]
+ }
+}

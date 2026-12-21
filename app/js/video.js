@@ -167,7 +167,8 @@
     const speech = window.PS.speech;
     const storage = window.PS.storage;
 
-    let mode = 'b1'; // 'b1' | 'b3'
+    let mode = sessionStorage.getItem('ps_vmode_' + lesson.code) || 'b1'; // 'b1' | 'b3' | 'v2' | 'v3'
+    sessionStorage.removeItem('ps_vmode_' + lesson.code);
     let turnIndex = 0;
     let isPlaying = false;
     let loopOne = false;
@@ -183,13 +184,22 @@
     lexMatchers.baseCount = baseLex.length;
     lexMatchers.extra = extraLex;
 
+    // Các đoạn hội thoại: mặc định Block 1 / Block 3; bài mở rộng (E) có 3 kịch bản biến thể
+    const MODES = (lesson.videoModes && lesson.videoModes.length)
+      ? lesson.videoModes
+      : [
+        { key: 'b1', label: '🎧 Hội thoại chính', short: 'Block 1', lines: lesson.b1.lines || [] },
+        { key: 'b3', label: '🗣️ Hội thoại mẫu', short: 'Block 3', lines: (lesson.b3 && lesson.b3.lines) || [] },
+      ].filter((m) => m.lines.length);
+    const curMode = () => MODES.find((m) => m.key === mode) || MODES[0];
+
     function getLines() {
-      return mode === 'b1' ? (lesson.b1.lines || []) : (lesson.b3.lines || []);
+      return curMode().lines || [];
     }
 
     function getViLines() {
       if (!viLesson) return [];
-      return mode === 'b1' ? (viLesson.b1 || []) : (viLesson.b3 || []);
+      return viLesson[curMode().key] || [];
     }
 
     function getSpeakers(lines) {
@@ -229,19 +239,14 @@
 
       if (turnIndex >= lines.length) turnIndex = 0;
 
-      const hasB3 = (lesson.b3 && lesson.b3.lines && lesson.b3.lines.length > 0);
 
       container.innerHTML = `
         <div class="video-mode-bar">
           <div class="segmented" role="tablist" aria-label="Chọn đoạn hội thoại">
-            <button type="button" class="seg-btn ${mode === 'b1' ? 'active' : ''}" data-mode="b1" role="tab" aria-selected="${mode === 'b1'}">
-              🎧 Hội thoại chính (Block 1 · ${(lesson.b1.lines || []).length} lượt)
-            </button>
-            ${hasB3 ? `
-              <button type="button" class="seg-btn ${mode === 'b3' ? 'active' : ''}" data-mode="b3" role="tab" aria-selected="${mode === 'b3'}">
-                🗣️ Hội thoại mẫu (Block 3 · ${lesson.b3.lines.length} lượt)
-              </button>
-            ` : ''}
+            ${MODES.map((m) => `
+              <button type="button" class="seg-btn ${curMode().key === m.key ? 'active' : ''}" data-mode="${m.key}" role="tab" aria-selected="${curMode().key === m.key}">
+                ${escapeHtml(m.label)} (${m.short ? escapeHtml(m.short) + ' · ' : ''}${m.lines.length} lượt)
+              </button>`).join('')}
           </div>
           <div style="font-size:0.84rem; color:var(--text-3);">
             Bấm vào từ <span style="border-bottom:2px solid var(--primary); color:var(--primary); font-weight:600;">gạch chân</span> trong Script để mở thẻ từ nhanh
@@ -253,7 +258,7 @@
           <div class="video-shell" id="video-shell">
             <div class="video-stage stage-${lesson.group} ${blindMode ? 'blind-mode' : ''}" id="video-stage">
               <div class="stage-top">
-                <span class="stage-pill">${escapeHtml(lesson.code)} · ${mode === 'b1' ? 'Block 1' : 'Block 3'}</span>
+                <span class="stage-pill">${escapeHtml(lesson.code)} · ${escapeHtml(curMode().short || curMode().label)}</span>
                 <span class="stage-pill" id="stage-turn-counter">Lượt ${turnIndex + 1} / ${lines.length}</span>
               </div>
 

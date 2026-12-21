@@ -60,7 +60,20 @@
 
 ---
 
+### Block 2+ — Dynamic Lexical Bank (bổ sung theo Task 2)
+- **Không học từ đơn:** ưu tiên collocation và mẫu câu dùng liền (sentence frame).
+- **Tỷ lệ mỗi phiên:** ~50% cụm giao tiếp đời sống · ~30% collocation công sở · ~20% từ nối / cụm câu giờ / phản xạ nhanh (*To be fair…, Come to think of it…, It slipped my mind*).
+- **Mỗi mục có thêm:** phần cốt lõi in đậm (vd **make** a mistake) · **cặp nâng cấp B1 → B2+/C1** (vd *very tired* → *completely drained / running on fumes*) · gợi ý nối âm / trọng âm nếu dễ nghe nhầm.
+- **Bonus Daily Chunks:** ngoài 6–8 cụm của chủ đề chính, tặng thêm **4–5 cụm** thuộc ngữ cảnh lân cận (vd học *Họp hành* → thêm cụm về *bị ngắt quãng / hẹn gọi lại / mất tập trung*).
+
+---
+
 ### Block 4 — Scenario / Tình huống giả định (4–6 phút)
+- **Scenario Matrix (bắt buộc từ Task 2):** mỗi chủ đề có **3 kịch bản biến thể**:
+  1. **Baseline** — tình huống đúng kỳ vọng.
+  2. **Friction** — có rào cản thời gian, hiểu lầm hoặc cảm xúc căng thẳng.
+  3. **Curveball** — phát sinh chi tiết mới giữa chừng (đổi người quyết định, cắt ngân sách, mất kết nối…).
+- **Luân phiên dạng bài giữa các phiên:** Role-play 1-1 · Multi-party (người học 1 vai, AI 2 vai trái quan điểm) · 60-second pitch / elevator summary · Error-spotting & paraphrase (sửa câu lỗi/mơ hồ và nói lại 2 cách) · Negotiation drill (có mục tiêu tối thiểu và giới hạn nhượng bộ).
 - **Nội dung:** 1 tình huống thực tế (Đời sống hoặc Công sở) có **ràng buộc rõ ràng** để buộc người học phải phản xạ thật thay vì đọc thuộc lòng.
   - *Ví dụ ràng buộc công sở:* sếp đổi deadline gấp, nhà cung cấp báo trễ sát ngày sản xuất, lô hàng bị giữ ở hải quan, hai phòng ban bất đồng ưu tiên.
   - *Ví dụ ràng buộc đời sống:* lỡ chuyến tàu nối, nhận hàng sai mẫu trước ngày đi du lịch, bất đồng với bạn cùng nhà.
@@ -77,6 +90,8 @@
   - AI Coach mở đầu bằng **1 lượt thoại nhập vai** trong tình huống ở Block 4.
   - Người học trả lời **1 lượt** (bằng văn bản hoặc giọng nói).
   - Cuộc hội thoại kéo dài 4–6 lượt tùy độ sâu của tình huống.
+- **Bốc ngẫu nhiên 1 trong 3 kịch bản** của Block 4 và **giấu "điều kiện ẩn" (hidden constraint)** của nhân vật AI (vd AI chỉ còn 2 phút, AI không chấp nhận lùi deadline quá 24h). Chỉ tiết lộ điều kiện ẩn khi kết thúc vai.
+- **Thách thức dùng lại ≥ 2 cụm mới** của Lexical Bank. Quên dùng hoặc dùng sai collocation (vd *do a mistake* → *make a mistake*) thì sửa ngay ở bước (b) và ghi vào `COLLOCATION_ERRORS`.
 - **Mẫu phản hồi bắt buộc 4 bước sau mỗi lượt của người học:**
 
 ```markdown

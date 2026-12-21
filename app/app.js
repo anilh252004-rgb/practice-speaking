@@ -10,6 +10,7 @@
     { key: 'B', name: 'Đời sống', desc: 'Giao tiếp hàng ngày: xã giao, ăn uống, du lịch, nhà ở, sức khỏe, dịch vụ' },
     { key: 'C', name: 'Công sở', desc: 'Môi trường làm việc: stand-up, họp, thuyết trình, đàm phán, phỏng vấn' },
     { key: 'D', name: 'Nghe → Nói', desc: 'Kỹ thuật nghe hiểu sâu: nối âm, nuốt âm, trọng âm câu, bắt ý & diễn đạt lại' },
+    { key: 'E', name: 'Mở rộng · Kịch bản biến thể', desc: '3 kịch bản mỗi chủ đề (Chuẩn · Ma sát · Bất ngờ), đóng vai có điều kiện ẩn, 5 dạng bài luân phiên, kho từ có cặp nâng cấp B1→C1' },
     { key: 'S', name: 'Sổ tay 36 tình huống', desc: 'Hội thoại 3 lượt từ sổ tay B1–B2 (đời sống & công sở), kèm bài gốc British Council để nghe giọng thật' },
   ];
 
@@ -578,6 +579,14 @@
       return;
     }
 
+    if (lesson.expand && (tabId === 'scenario' || tabId === 'speaking')) {
+      const ctrl = tabId === 'scenario'
+        ? window.PS.expand.mountScenario(panel, lesson)
+        : window.PS.expand.mountRoleplay(panel, lesson);
+      state.activeCleanup = ctrl.cleanup;
+      return;
+    }
+
     if (tabId === 'scenario') {
       panel.innerHTML = `
         <div class="content-card">
@@ -695,6 +704,8 @@
         fetch('./data/sotay.json', { cache: 'no-cache' }).catch(() => null),
         window.PS.vocab ? window.PS.vocab.load() : null,
       ]);
+      const exRes = await fetch('./data/expand.json', { cache: 'no-cache' }).catch(() => null);
+      if (exRes && exRes.ok) state.lessons = state.lessons.concat(await exRes.json());
       if (stRes && stRes.ok) state.lessons = state.lessons.concat(await stRes.json());
       state.lessons.forEach((l) => {
         state.lessonMap[l.code.toUpperCase()] = l;
@@ -722,6 +733,8 @@
       }
       const stVi = await fetch('./data/sotay_vi.json', { cache: 'no-cache' });
       if (stVi.ok) Object.assign(state.viData, await stVi.json());
+      const exVi = await fetch('./data/expand_vi.json', { cache: 'no-cache' }).catch(() => null);
+      if (exVi && exVi.ok) Object.assign(state.viData, await exVi.json());
     } catch (_) {
       state.viData = {};
     }

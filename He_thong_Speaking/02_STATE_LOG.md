@@ -22,6 +22,13 @@ STATE_LOG:
     - "[cụm từ 2]" | Mốc ôn: [ ] +1d (YYYY-MM-DD) | [ ] +3d | [ ] +7d | [ ] +14d | [ ] +30d
     - "[cụm từ 3]" | Mốc ôn: [ ] +1d (YYYY-MM-DD) | [ ] +3d | [ ] +7d | [ ] +14d | [ ] +30d
     - "[cụm từ 4]" | Mốc ôn: [ ] +1d (YYYY-MM-DD) | [ ] +3d | [ ] +7d | [ ] +14d | [ ] +30d
+  USED_SCENARIOS:            # mã chủ đề + biến thể đã làm (chống trùng lặp)
+    - E07-friction (pitch60)
+  REGISTER_FOCUS: [Informal | Neutral | Formal]   # văn phong luyện trong phiên
+  LEXICAL_BANK_USED:          # cụm đã dùng ĐÚNG khi nói → giãn lịch ôn
+    - "flag a risk early"
+  COLLOCATION_ERRORS:         # cụm dùng sai/quên → gài lại phiên sau theo Spaced Repetition
+    - "do a mistake" → "make a mistake" [Số lần lặp: 1]
   Ghi chú: [Điểm làm tốt, phản xạ còn chậm ở đâu, bối cảnh muốn luyện thêm ở phiên sau]
 ```
 
@@ -49,7 +56,12 @@ Khi người học dán khối `STATE_LOG` mới nhất và gõ **`Đề xuất 
    - Đối chiếu với `00_Bang_dieu_khien.md`, chỉ đề xuất các mã đang có trạng thái `☐ Chưa học`.
    - **Ngoại lệ duy nhất:** Chỉ quay lại mã đã học nếu người học chủ động yêu cầu, hoặc chuyển sang **phiên biến thể nâng cấp (Level-up C1)** với tình huống hoàn toàn mới (ví dụ: `C01-v2` với khách hàng quốc tế thay vì họp nội bộ).
 
-4. **Ưu tiên 4 — Tái kích hoạt từ vựng đến hạn Spaced Repetition:**
+4. **Ưu tiên 3b — Chống trùng lặp kịch bản (Task 2):**
+   - Đối chiếu `USED_SCENARIOS`: không lặp lại cặp *mã chủ đề + biến thể* đã làm.
+   - Mỗi bài mới phải đổi **ít nhất 1 yếu tố**: bối cảnh, số người tham gia, sắc thái (`REGISTER_FOCUS`) hoặc bẫy nghe; và đổi dạng bài so với phiên trước.
+
+5. **Ưu tiên 4 — Tái kích hoạt từ vựng đến hạn Spaced Repetition:**
+   - Nhắc lại đúng các cụm trong `COLLOCATION_ERRORS`; **không** lặp lại cụm đã nằm trong `LEXICAL_BANK_USED` từ 2 phiên trở lên (đã dùng thành thạo).
    - Chọn 2–3 cụm từ đang ở mốc ôn `+1 / +3 / +7 / +14 / +30 ngày` (hoặc có dấu `(!)`) từ các phiên trước để gài tự nhiên vào hội thoại Block 1 hoặc đặt thành "từ khóa thưởng" cần sử dụng trong Block 5.
 
 ---

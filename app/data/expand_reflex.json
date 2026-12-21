@@ -1,0 +1,2479 @@
+[
+ {
+  "code": "E13",
+  "area": "Phản xạ",
+  "topic": "Nghe nhanh & tóm tắt quan điểm",
+  "titleVi": "Nghe nhanh giữa ồn ào, tóm gọn 2 câu và chốt quan điểm",
+  "titleEn": "Filtering Noise: Two-Sentence Recap & Stance",
+  "level": "B1+",
+  "format": "pitch60",
+  "register": "Neutral",
+  "goal": "Lọc nhanh ý cốt lõi khi người nói nói nhanh hoặc môi trường ồn ào, tóm gọn trong đúng 2 câu rồi nêu rõ quan điểm cá nhân kèm lý do thuyết phục.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Quán cà phê ồn ở Quận 1: chọn thuê nhà Bình Thạnh hay ở lại Quận 7",
+    "setting": "Minh và bạn thân Thảo ngồi ở quán cà phê đông khách gần phố đi bộ Nguyễn Huệ, tiếng máy xay cà phê và nhạc khá lớn. Thảo nói liên tục về việc đổi căn hộ.",
+    "tension": "Thảo nói nhanh, nhồi nhiều chi tiết tiền thuê, kẹt xe, bạn cùng phòng khiến người nghe rất dễ mất ý chính nếu không lọc kịp.",
+    "lines": [
+     {
+      "sp": "Thảo",
+      "role": "Bạn thân (người nói nhanh)",
+      "text": "Wait, can you hear me over the blender? Anyway, my lease in District 7 ends next Friday and the landlord wants two million more, plus the bridge traffic to Binh Thanh takes forty minutes every morning, though the gym downstairs is great—so I found a smaller studio near Hang Xanh for the same price, older building, zero noise insulation, what do you think?",
+      "vi": "Khoan, cậu nghe tớ nói át tiếng máy xay không? Thôi kệ, hợp đồng nhà bên Quận 7 của tớ hết thứ Sáu tuần sau mà chủ nhà đòi tăng thêm hai triệu, cộng thêm kẹt xe qua cầu sang Bình Thạnh mất bốn mươi phút mỗi sáng, dù phòng gym dưới nhà rất ổn—nên tớ tìm được căn studio nhỏ hơn gần Hàng Xanh giá y vậy, chung cư cũ hơn, cách âm kém lắm, cậu thấy sao?"
+     },
+     {
+      "sp": "Minh",
+      "role": "Người học (lọc ý & nêu quan điểm)",
+      "text": "If I'm hearing you right, it basically boils down to paying two million more to stay comfortable in District 7, or moving to Binh Thanh to cut your commute in a noisier studio. Did I catch the gist of it?",
+      "vi": "Nếu tớ nghe đúng ý cậu thì chuyện này gói gọn là: trả thêm hai triệu để ở thoải mái bên Quận 7, hoặc dọn sang Bình Thạnh cho gần đường đi làm nhưng chịu căn studio ồn hơn. Tớ nắm đúng ý chính chưa?"
+     },
+     {
+      "sp": "Thảo",
+      "role": "Bạn thân (người nói nhanh)",
+      "text": "Spot on! I've been going round in circles all week because both options annoy me in different ways.",
+      "vi": "Chuẩn luôn! Cả tuần nay tớ cứ lẩn quẩn vì phương án nào cũng có điểm khó chịu riêng."
+     },
+     {
+      "sp": "Minh",
+      "role": "Người học (lọc ý & nêu quan điểm)",
+      "text": "Well, when you weigh up the pros and cons, saving eighty minutes on the road every day should tip the balance. From where I stand, I'd still keep looking for one more week in Binh Thanh instead of rushing into that noisy studio.",
+      "vi": "Thật ra khi cân nhắc thiệt hơn thì tiết kiệm tám mươi phút đi đường mỗi ngày là yếu tố nghiêng hẳn cán cân. Theo góc nhìn của tớ, cậu vẫn nên tìm thêm một tuần ở Bình Thạnh thay vì vội chốt căn studio ồn đó."
+     },
+     {
+      "sp": "Thảo",
+      "role": "Bạn thân (người nói nhanh)",
+      "text": "Good point—the bottom line is I don't actually have to sign today if I ask my landlord for a short extension.",
+      "vi": "Có lý ghê—chốt lại là tớ đâu nhất thiết phải ký hôm nay nếu xin chủ nhà gia hạn ngắn thêm vài tuần."
+     },
+     {
+      "sp": "Minh",
+      "role": "Người học (lọc ý & nêu quan điểm)",
+      "text": "Exactly. Ask for one extra month on your current lease, then pick a quieter place closer to work.",
+      "vi": "Đúng rồi. Xin gia hạn thêm một tháng ở chỗ cũ, rồi thong thả chọn căn yên tĩnh hơn gần chỗ làm."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Cuộc gọi chập chờn từ sân bay Tân Sơn Nhất về việc chạy xe tải ca đêm",
+    "setting": "Daniel, Quản lý vận hành khu vực, gọi gấp cho Minh ngay trước cửa lên máy bay tại sân bay Tân Sơn Nhất. Tiếng loa gọi chuyến và sóng yếu làm câu nói bị đứt quãng.",
+    "tension": "Daniel chỉ có chưa đầy hai phút, giọng sốt ruột và không muốn lặp lại cả đoạn dài; Minh phải tóm tắt đúng trọng tâm và chốt lập trường ngay.",
+    "lines": [
+     {
+      "sp": "Daniel",
+      "role": "Quản lý vận hành khu vực",
+      "text": "Minh, quick one before they close the gate—sorry about the boarding announcements. Cat Lai gate queues were brutal this morning, our Binh Duong trucks lost three hours, and the carrier just offered a twelve percent discount if we shift pickups to after ten p.m., though our warehouse team will need overtime pay—you still with me?",
+      "vi": "Minh à, trao đổi nhanh trước khi họ đóng cửa ra máy bay nhé—xin lỗi vì tiếng loa thông báo. Sáng nay cổng Cát Lái kẹt kinh khủng, xe tải từ Bình Dương mất trắng ba tiếng, mà nhà vận tải vừa đề nghị giảm mười hai phần trăm cước nếu ta dời lịch lấy hàng sang sau mười giờ tối, tuy nhiên tổ kho sẽ phải tính thêm tiền tăng ca—em vẫn nghe rõ chứ?"
+     },
+     {
+      "sp": "Minh",
+      "role": "Chuyên viên Điều phối Logistics",
+      "text": "Mostly, yes—the line cut out slightly near the end, so let me check I caught the gist of it. The carrier will cut rates by twelve percent for post-ten-p.m. pickups to avoid Cat Lai congestion, which means paying warehouse overtime instead. Is that right?",
+      "vi": "Em nghe được phần lớn—đoạn cuối sóng hơi rớt một chút, nên em kiểm tra lại xem mình có nắm đúng ý chính không nhé. Nhà vận tải sẽ giảm mười hai phần trăm cước cho ca lấy hàng sau mười giờ tối để né kẹt xe Cát Lái, đổi lại ta phải trả lương tăng ca cho tổ kho. Đúng vậy không anh?"
+     },
+     {
+      "sp": "Daniel",
+      "role": "Quản lý vận hành khu vực",
+      "text": "Yes, that's it, and they need our answer by four today. Give me your honest take—I've got sixty seconds.",
+      "vi": "Đúng rồi, và họ cần câu trả lời của mình trước bốn giờ chiều nay. Cho anh biết quan điểm thật của em đi—anh còn đúng sáu mươi giây."
+     },
+     {
+      "sp": "Minh",
+      "role": "Chuyên viên Điều phối Logistics",
+      "text": "From where I stand, we should pilot night pickups for two weeks rather than committing long-term. The bottom line is the twelve percent freight saving easily outweighs overtime for two warehouse staff, and faster turnaround at Cat Lai protects our export cut-offs.",
+      "vi": "Theo góc nhìn của em, mình nên chạy thử ca lấy hàng ban đêm trong hai tuần thay vì chốt dài hạn ngay. Cốt lõi là khoản tiết kiệm mười hai phần trăm tiền cước vượt xa chi phí tăng ca cho hai nhân sự kho, còn xe quay đầu nhanh ở Cát Lái sẽ giúp ta giữ chắc hạn cắt máng xuất khẩu."
+     },
+     {
+      "sp": "Daniel",
+      "role": "Quản lý vận hành khu vực",
+      "text": "Smart—if we weigh up the pros and cons, a two-week trial keeps the risk low. Can you run the overtime numbers past Finance before three?",
+      "vi": "Khá sắc bén đấy—cân nhắc thiệt hơn thì chạy thử hai tuần giữ rủi ro ở mức thấp. Em gửi nhẩm con số tăng ca qua phòng Tài chính trước ba giờ được không?"
+     },
+     {
+      "sp": "Minh",
+      "role": "Chuyên viên Điều phối Logistics",
+      "text": "Already on it. I'll email you a three-line summary before you land.",
+      "vi": "Em làm ngay đây. Em sẽ gửi anh email tóm tắt ba dòng trước khi anh hạ cánh."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Hội thảo Logistics đông ồn ở Quận 7: bất ngờ bị khách hàng hỏi quan điểm 60 giây",
+    "setting": "Tại hành lang triển lãm Logistics ở SECC Quận 7 ồn ào tiếng loa và khách tham quan, đồng nghiệp Linh tóm vội phiên thảo luận về vận đơn điện tử (e-BL) cho Minh nghe.",
+    "tension": "Tiếng ồn hội trường làm Minh khó nghe hết chi tiết; chưa kịp chuẩn bị kỹ thì khách hàng lớn bất ngờ xuất hiện yêu cầu nêu quan điểm ngay.",
+    "twist": "Giữa chừng, anh Kenji—đại diện khách hàng nhập khẩu Nhật Bản—bước tới hỏi thẳng xem công ty Minh có sẵn sàng bỏ hẳn vận đơn giấy trong quý tới không.",
+    "lines": [
+     {
+      "sp": "Linh",
+      "role": "Đồng nghiệp phòng Xuất nhập khẩu",
+      "text": "Whoa, it's packed out here! Quick recap from the panel you missed: three major shipping lines are pushing full electronic bills of lading next quarter, promising two-day faster release, though two local banks still want paper originals for letters of credit—so half the room sounded sceptical.",
+      "vi": "Trời ơi, ngoài này đông nghẹt luôn! Tóm nhanh phiên tọa đàm cậu vừa lỡ nè: ba hãng tàu lớn đang đẩy mạnh vận đơn điện tử toàn phần từ quý tới, hứa hẹn giải phóng hàng nhanh hơn hai ngày, nhưng hai ngân hàng nội địa vẫn đòi bản gốc giấy cho L/C—nên nửa khán phòng có vẻ hoài nghi."
+     },
+     {
+      "sp": "Minh",
+      "role": "Chuyên viên Chuỗi cung ứng",
+      "text": "So if I'm hearing you right, e-BL cuts document release time by two days, but it boils down to whether partner banks actually accept it for L/C shipments.",
+      "vi": "Vậy nếu mình nghe đúng ý cậu thì e-BL rút ngắn được hai ngày giải phóng chứng từ, nhưng mấu chốt lại nằm ở việc các ngân hàng đối tác có thực sự chấp nhận nó cho lô hàng L/C hay không."
+     },
+     {
+      "sp": "Kenji",
+      "role": "Đại diện khách hàng Nhật Bản",
+      "text": "Minh, Linh—nice bumping into you! I heard you mentioning e-BL. We're planning our Q3 contract right now: honestly, should our companies drop paper B/Ls completely next quarter?",
+      "vi": "Minh, Linh—tình cờ gặp hai bạn ở đây vui quá! Tôi nghe hai bạn nhắc tới e-BL. Bên tôi đang lên kế hoạch hợp đồng quý 3: nói thật lòng, hai công ty chúng ta có nên bỏ hẳn vận đơn giấy vào quý tới không?"
+     },
+     {
+      "sp": "Minh",
+      "role": "Chuyên viên Chuỗi cung ứng",
+      "text": "Great to see you, Kenji. To put it simply, e-BL clearly speeds up cargo release, yet bank readiness on L/C deals is still uneven. From where I stand, we shouldn't go one hundred percent paperless overnight—instead, let's switch our regular open-account shipments to e-BL first.",
+      "vi": "Rất vui được gặp anh Kenji. Nói gọn lại thì e-BL rõ ràng giúp giải phóng hàng nhanh hơn, nhưng mức độ sẵn sàng của ngân hàng cho giao dịch L/C vẫn chưa đồng đều. Theo quan điểm của em, mình chưa nên bỏ giấy hoàn toàn ngay lập tức—thay vào đó, ta chuyển các lô thanh toán ghi sổ định kỳ sang e-BL trước."
+     },
+     {
+      "sp": "Kenji",
+      "role": "Đại diện khách hàng Nhật Bản",
+      "text": "That's a very grounded answer. What would tip the balance for moving L/C orders over later?",
+      "vi": "Câu trả lời rất thực tế. Vậy yếu tố nào sẽ làm nghiêng cán cân để sau này ta chuyển nốt đơn hàng L/C sang?"
+     },
+     {
+      "sp": "Minh",
+      "role": "Chuyên viên Chuỗi cung ứng",
+      "text": "The bottom line is written confirmation from both advising banks and one smooth test shipment. Once that's proven, we can roll it out across the board.",
+      "vi": "Chốt lại là cần xác nhận bằng văn bản từ cả hai ngân hàng thông báo và chạy thử trót lọt một lô hàng. Khi đã kiểm chứng xong, ta có thể triển khai đồng loạt."
+     },
+     {
+      "sp": "Linh",
+      "role": "Đồng nghiệp phòng Xuất nhập khẩu",
+      "text": "I can send you our bank checklist on Monday, Kenji, so we can review it together.",
+      "vi": "Thứ Hai em sẽ gửi anh bảng kiểm tra ngân hàng của bên em nhé anh Kenji, để hai bên cùng rà soát."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Quản lý vận hành đang gọi gấp từ nơi ồn ào (sân bay hoặc hội thảo)",
+   "userRole": "Chuyên viên Thu mua / Chuỗi cung ứng phải nghe nhanh, tóm tắt 2 câu và chốt quan điểm trong 60 giây",
+   "brief": "Sếp gọi gấp giữa môi trường ồn ào, kể liền một mạch về vấn đề kẹt cảng hoặc đổi phương án vận hành kèm nhiều số liệu rải rác. Bạn cần xác nhận mình nghe đúng bằng một bản tóm tắt tối đa 2 câu, rồi nêu rõ quan điểm chọn phương án nào và vì sao trong vòng 60 giây.",
+   "opening": "Hey, sorry for the airport noise—gate's boarding in two minutes! Quick issue: Cat Lai queues delayed two trucks again, our carrier offered twelve percent off for night pickups, but warehouse overtime goes up and two drivers aren't keen. Did you catch that, and what's your call?",
+   "hiddenConstraints": [
+    "Baseline: AI nói tốc độ hơi nhanh và lồng thêm 1 chi tiết nhiễu không liên quan (chuyện thời tiết hoặc ăn trưa) để xem người học có biết bỏ qua chi tiết thừa khi tóm tắt 2 câu không.",
+    "Friction: AI chỉ còn đúng 60 giây trước khi cúp máy; nếu người học tóm tắt dài hơn 2 câu hoặc vòng vo, AI sẽ cắt ngang nhắc nói thẳng vào trọng tâm.",
+    "Curveball: Sau khi người học nêu quan điểm xong, AI bất ngờ báo thêm rằng sếp tài chính vừa cắt ngân sách tăng ca tháng này, buộc người học điều chỉnh lập trường ngay trong 2 câu."
+   ],
+   "mustUse": [
+    "if I'm hearing you right",
+    "boil down to",
+    "from where I stand"
+   ],
+   "successCriteria": "Tóm tắt chính xác tình huống trong tối đa 2 câu (không chép lại chi tiết nhiễu), xác nhận ngắn xem đã hiểu đúng chưa, rồi nêu lập trường dứt khoát kèm 1–2 lý do thực tế trong dưới 60 giây."
+  },
+  "formatTask": {
+   "instructions": "Thực hành bài nói 60 giây theo khung 4 bước sau khi nghe xong đoạn thông tin nhanh/ồn. Ghi âm lại và kiểm tra xem phần tóm tắt có thực sự gọn trong 2 câu hay không.",
+   "items": [
+    "Bước 1 (0–15 giây) — Khẳng định đã bắt đúng ý chính: \"If I'm hearing you right, the issue basically boils down to [vấn đề A] versus [vấn đề B].\"",
+    "Bước 2 (15–30 giây) — Tóm câu thứ hai về ràng buộc lớn nhất: \"The main catch here is [chi phí / hạn chót / rủi ro], which means we have to decide by [mốc thời gian].\"",
+    "Bước 3 (30–48 giây) — Chốt quan điểm rõ ràng: \"From where I stand, we should [chọn phương án / chạy thử] because [lý do 1] and [lý do 2] really tip the balance.\"",
+    "Bước 4 (48–60 giây) — Chốt hành động tiếp theo: \"The bottom line is we can keep the risk low if we [bước kiểm chứng cụ thể] before committing.\""
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "catch the gist of",
+    "core": "catch the gist",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/kætʃ ðə ˈdʒɪst əv/",
+    "en": "To understand the main or general meaning of what someone says, even if you miss small details.",
+    "vi": "Nắm được ý chính đại khái (dù không nghe rõ từng chữ).",
+    "upgrade": {
+     "basic": "I understood the main idea.",
+     "better": "The connection was patchy, but I caught the gist of what she wanted."
+    },
+    "ex": "The café was packed, so I only caught the gist of his travel plan.",
+    "exVi": "Quán cà phê đông quá nên mình chỉ nắm được ý chính trong kế hoạch du lịch của cậu ấy.",
+    "pron": "catch‿the GIST‿of (đọc lướt 'of' thành /əv/)"
+   },
+   {
+    "phrase": "boil down to",
+    "core": "boil down",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/bɔɪl ˈdaʊn tuː/",
+    "en": "To have something as the main reason, choice, or most important factor.",
+    "vi": "Suy cho cùng là gói gọn ở, cốt lõi quy về.",
+    "upgrade": {
+     "basic": "The most important thing is cost or speed.",
+     "better": "Ultimately, the decision boils down to reliability versus unit cost."
+    },
+    "ex": "Choosing a good apartment in Ho Chi Minh City often boils down to commute time.",
+    "exVi": "Chọn một căn hộ ưng ý ở TP.HCM thường suy cho cùng vẫn là bài toán thời gian đi lại.",
+    "pron": "BOIL DOWN‿to (nhấn mạnh 'boil down', 'to' đọc nhẹ /tə/)"
+   },
+   {
+    "phrase": "if I'm hearing you right",
+    "core": "hearing you right",
+    "bucket": "marker",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ɪf aɪm ˈhɪərɪŋ juː raɪt/",
+    "en": "Used to check whether you have understood someone correctly before giving your response.",
+    "vi": "Nếu mình nghe đúng ý bạn thì...",
+    "upgrade": {
+     "basic": "Do you mean that...?",
+     "better": "If I'm hearing you right, you'd rather delay the launch than compromise on packaging."
+    },
+    "ex": "If I'm hearing you right, we need to submit the revised quote before noon.",
+    "exVi": "Nếu em nghe đúng ý anh thì mình cần nộp bảng báo giá sửa đổi trước trưa.",
+    "pron": "if‿I'm HEARing‿you RIGHT (âm 'you' lướt nhẹ /jə/)"
+   },
+   {
+    "phrase": "the bottom line is",
+    "core": "bottom line",
+    "bucket": "work",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ðə ˌbɒtəm ˈlaɪn ɪz/",
+    "en": "Used to introduce the most important fact or final conclusion of a discussion.",
+    "vi": "Chốt lại điều quan trọng nhất là, cốt lõi là.",
+    "upgrade": {
+     "basic": "Finally, the key point is we need more budget.",
+     "better": "The bottom line is we cannot risk missing the vessel cut-off."
+    },
+    "ex": "The bottom line is that a cheaper supplier costs more if they deliver late.",
+    "exVi": "Cốt lõi là một nhà cung cấp rẻ hơn sẽ khiến ta tốn kém hơn nếu họ giao hàng trễ.",
+    "pron": "the BOTtom LINE‿is (nối /n/ của 'line' sang 'is')"
+   },
+   {
+    "phrase": "weigh up the pros and cons",
+    "core": "pros and cons",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/weɪ ʌp ðə ˌprəʊz ən ˈkɒnz/",
+    "en": "To carefully compare the advantages and disadvantages of an option before deciding.",
+    "vi": "Cân nhắc thiệt hơn, đặt ưu và nhược điểm lên bàn cân.",
+    "upgrade": {
+     "basic": "Let's think about the good and bad points.",
+     "better": "Before signing a two-year lease, let's weigh up the pros and cons properly."
+    },
+    "ex": "She spent the weekend weighing up the pros and cons of the job offer in Binh Duong.",
+    "exVi": "Cô ấy dành cả cuối tuần để cân nhắc thiệt hơn về lời mời làm việc ở Bình Dương.",
+    "pron": "weigh‿UP the PROS‿and CONS ('and' đọc lướt /ən/)"
+   },
+   {
+    "phrase": "from where I stand",
+    "core": "where I stand",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/frəm weər aɪ ˈstænd/",
+    "en": "Used to introduce your personal opinion based on your perspective or role.",
+    "vi": "Theo góc nhìn của mình, đứng từ phía mình mà nói.",
+    "upgrade": {
+     "basic": "In my opinion, this plan is better.",
+     "better": "From where I stand, splitting the order across two vendors is the safer move."
+    },
+    "ex": "From where I stand, paying slightly more for express delivery saves us a lot of stress.",
+    "exVi": "Theo góc nhìn của mình, trả thêm chút tiền giao hỏa tốc giúp đỡ đau đầu hơn nhiều.",
+    "pron": "from where‿I STAND (nối /r/ của 'where' sang 'I')"
+   },
+   {
+    "phrase": "tip the balance",
+    "core": "tip the balance",
+    "bucket": "work",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌtɪp ðə ˈbæləns/",
+    "en": "To be the deciding factor that makes one choice or outcome win over another.",
+    "vi": "Làm nghiêng cán cân, là yếu tố quyết định giúp chọn phương án này.",
+    "upgrade": {
+     "basic": "This reason made me choose option A.",
+     "better": "Their flexible payment terms really tipped the balance in their favour."
+    },
+    "ex": "Free weekend support was the one detail that tipped the balance for our IT team.",
+    "exVi": "Hỗ trợ miễn phí cuối tuần là chi tiết duy nhất làm nghiêng cán cân với đội IT của bên mình.",
+    "pron": "TIP the BALance (nhấn 'tip' và âm tiết đầu 'BAL')"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "break up on the line",
+    "core": "break up",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ˌbreɪk ˈʌp ɒn ðə laɪn/",
+    "en": "When a phone call signal becomes unclear so the speaker's voice cuts in and out.",
+    "vi": "Bị chập chờn, rớt tiếng trên đường dây điện thoại.",
+    "upgrade": {
+     "basic": "The signal is bad and I can't hear you.",
+     "better": "Sorry, you're breaking up on the line—could you repeat the last figure?"
+    },
+    "ex": "You started breaking up on the line as soon as my Grab entered the Thu Thiem tunnel.",
+    "exVi": "Giọng cậu bắt đầu rớt tiếng ngay lúc xe Grab của tớ chui vào hầm Thủ Thiêm.",
+    "pron": "BREAK‿UP on the LINE (nối /k/ sang 'up')",
+    "context": "Khi gọi điện bị nhiễu sóng hoặc mất tiếng chập chờn"
+   },
+   {
+    "phrase": "drown out the sound",
+    "core": "drown out",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌdraʊn ˈaʊt ðə saʊnd/",
+    "en": "To be so loud that another voice or noise cannot be heard.",
+    "vi": "Lấn át hoàn toàn âm thanh hoặc giọng nói.",
+    "upgrade": {
+     "basic": "The traffic was too loud for me to hear him.",
+     "better": "The motorbike noise outside almost drowned out the sound of his voice."
+    },
+    "ex": "The loudspeaker at the gate completely drowned out the sound of our phone call.",
+    "exVi": "Tiếng loa phóng thanh ở cổng át sạch tiếng cuộc gọi của bọn mình.",
+    "pron": "DROWN‿OUT the SOUND (nối /n/ của 'drown' sang 'out')",
+    "context": "Khi tiếng ồn xung quanh lấn át giọng người nói"
+   },
+   {
+    "phrase": "put it in a nutshell",
+    "core": "in a nutshell",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/ˌpʊt ɪt ɪn ə ˈnʌtʃel/",
+    "en": "To summarize a complex situation in just a few clear words.",
+    "vi": "Nói ngắn gọn trong một câu, gói gọn lại.",
+    "upgrade": {
+     "basic": "To summarize shortly, we are out of stock.",
+     "better": "To put it in a nutshell, demand jumped faster than our safety stock could cover."
+    },
+    "ex": "To put it in a nutshell, the new route saves fuel but adds half an hour.",
+    "exVi": "Nói ngắn gọn thì tuyến đường mới tiết kiệm xăng nhưng tốn thêm nửa tiếng.",
+    "pron": "put‿it‿in‿a NUTshell (4 từ đầu nối liền nhịp nhanh)",
+    "context": "Khi cần rút gọn câu chuyện dài thành một câu siêu ngắn"
+   },
+   {
+    "phrase": "on the flip side",
+    "core": "flip side",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/ɒn ðə ˈflɪp saɪd/",
+    "en": "Used to introduce the opposite, less obvious, or contrasting aspect of a situation.",
+    "vi": "Ở chiều ngược lại, mặt trái là.",
+    "upgrade": {
+     "basic": "On the other hand, it is cheaper.",
+     "better": "Remote work saves commute time; on the flip side, quick teamwork takes more effort."
+    },
+    "ex": "Air freight gets samples here overnight; on the flip side, it triples the shipping budget.",
+    "exVi": "Đi hàng không giúp mẫu về qua đêm; ngược lại, nó làm ngân sách vận chuyển tăng gấp ba.",
+    "pron": "on the FLIP SIDE (giữ hơi nhẹ ở /p/ trước /s/)",
+    "context": "Khi chuyển sang mặt trái hoặc góc nhìn ngược lại của vấn đề"
+   },
+   {
+    "phrase": "make a strong case for",
+    "core": "strong case",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌmeɪk ə strɒŋ ˈkeɪs fɔː(r)/",
+    "en": "To give convincing arguments and evidence in support of a decision or proposal.",
+    "vi": "Đưa ra lập luận thuyết phục ủng hộ cho một phương án.",
+    "upgrade": {
+     "basic": "She gave good reasons to buy the software.",
+     "better": "The procurement team made a strong case for consolidating our local couriers."
+    },
+    "ex": "Her data on port delays made a strong case for adding two days to our lead time.",
+    "exVi": "Số liệu của cô ấy về việc kẹt cảng đã tạo lập luận rất thuyết phục để cộng thêm hai ngày vào thời gian giao hàng.",
+    "pron": "make‿a STRONG CASE for (nối /k/ sang 'a', nhấn 'strong case')",
+    "context": "Khi cần bảo vệ lập trường ngắn gọn trước cấp trên hoặc đối tác"
+   }
+  ],
+  "listenTraps": [
+   "Bẫy nối âm & nói nhanh (Baseline): Câu của Thảo 'the landlord wants two million more, plus the bridge traffic... takes forty minutes' đọc liền mạch không ngắt hơi, âm /s/ của 'wants' và 'plus' rất dễ dính sang từ sau. Hãy tập bắt các từ khóa có trọng âm ('TWO MILlion', 'FORty MINutes', 'NOISE insuLAtion') thay vì cố nghe từng từ nhỏ.",
+   "Bẫy giảm âm yếu (Friction): Cụm 'run the overtime numbers past Finance before three' khi Daniel nói vội ở sân bay sẽ rút gọn 'the' và nối 'past Finance' nghe giống /pɑːs ˈfaɪnæns/ (nuốt nhẹ âm /t/ ở cuối 'past'). Nghe ngữ cảnh 'numbers... Finance' sẽ đoán chuẩn ngay.",
+   "Bẫy ý ngầm trong câu hỏi bất ngờ (Curveball): Khi Kenji hỏi 'should our companies drop paper B/Ls completely next quarter?', từ nhấn nằm ở 'comPLETEly' — anh ấy đang thử xem bạn có nhìn ra rủi ro chuyển đổi 100% quá vội hay không, chứ không ép bạn phải trả lời 'Yes'."
+  ],
+  "questions": [
+   "Trong biến thể Baseline, hai lựa chọn thuê nhà của Thảo khác nhau ở những điểm nào, và Minh khuyên Thảo nên làm gì? (Quận 7 đắt thêm 2 triệu và kẹt xe nhưng thoải mái vs Bình Thạnh gần nhưng studio cũ và ồn; Minh khuyên xin gia hạn ngắn chỗ cũ để tìm căn yên tĩnh hơn ở Bình Thạnh.)",
+   "Trong biến thể Friction, vì sao Minh đề xuất chạy thử 2 tuần thay vì chốt ngay hợp đồng chạy ca đêm dài hạn? (Khoản tiết kiệm 12% cước vượt tiền tăng ca và giúp giữ hạn cắt máng ở Cát Lái, nhưng chạy thử 2 tuần giúp giảm rủi ro trước khi cam kết lâu dài.)",
+   "Trong biến thể Curveball, điều kiện nào sẽ khiến Minh đồng ý chuyển nốt các lô hàng L/C sang vận đơn điện tử e-BL? (Có xác nhận bằng văn bản từ cả hai ngân hàng thông báo và chạy thử trót lọt một lô hàng.)"
+  ]
+ },
+ {
+  "code": "E14",
+  "area": "Phản xạ",
+  "topic": "Hỏi làm rõ & kiểm chứng chỉ dẫn",
+  "titleVi": "Gỡ rối chỉ dẫn mơ hồ: hỏi từng bước và kiểm chứng lại",
+  "titleEn": "Unpacking Vague Instructions Step by Step",
+  "level": "B1+",
+  "format": "roleplay",
+  "register": "Neutral",
+  "goal": "Kịp thời chặn nhịp khi nghe chỉ dẫn quá nhanh hoặc mơ hồ, đặt câu hỏi làm rõ từng bước cụ thể và kiểm chứng lại đúng thứ tự thực hiện để tránh sai sót.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Quầy giao dịch ngân hàng: kích hoạt chuyển khoản quốc tế và xác thực sinh trắc học",
+    "setting": "Tuấn đến chi nhánh một ngân hàng lớn ở Quận 3 TP.HCM để kích hoạt tính năng thanh toán quốc tế cho thẻ ghi nợ. Giao dịch viên tên Hà nói khá nhanh theo thói quen nghề nghiệp.",
+    "tension": "Chị Hà liệt kê liền 4 thao tác trên app và tại quầy trong một hơi nói, rất dễ nhầm thứ tự làm trước—làm sau.",
+    "lines": [
+     {
+      "sp": "Hà",
+      "role": "Giao dịch viên ngân hàng",
+      "text": "Alright, your card is ready—just scan your chip ID on the app, toggle overseas payments on, link your e-token, oh and don't forget to change the temporary PIN at the ATM outside before you test any online order, okay?",
+      "vi": "Rồi thẻ của anh xong rồi nhé—anh chỉ cần quét căn cước gắn chip trên app, bật thanh toán nước ngoài, liên kết mã e-token, à đừng quên đổi mã PIN tạm ngoài cây ATM trước khi thử đặt đơn online nha?"
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Khách hàng (người học)",
+      "text": "Hold on a sec—could you walk me through that again a bit more slowly? I want to double-check the order so I don't lock the card.",
+      "vi": "Chờ em một giây nhé—chị có thể dẫn em qua lại từng bước chậm hơn chút không ạ? Em muốn kiểm tra lại đúng thứ tự để đỡ bị khóa thẻ."
+     },
+     {
+      "sp": "Hà",
+      "role": "Giao dịch viên ngân hàng",
+      "text": "Sure, sorry I went too fast. First, change the temporary PIN at the ATM right outside. Only after that will the app let you link the e-token.",
+      "vi": "Được chứ, xin lỗi chị nói nhanh quá. Đầu tiên em đổi mã PIN tạm ở cây ATM ngay bên ngoài. Chỉ sau bước đó app mới cho liên kết e-token."
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Khách hàng (người học)",
+      "text": "Got it. And when does the chip ID scan happen? Just to be on the safe side, should I scan my ID right here before I walk over to the ATM?",
+      "vi": "Em hiểu rồi. Thế bước quét căn cước gắn chip làm lúc nào ạ? Để cho chắc ăn, em có nên quét căn cước ngay tại đây trước khi ra cây ATM không?"
+     },
+     {
+      "sp": "Hà",
+      "role": "Giao dịch viên ngân hàng",
+      "text": "Yes, do the biometric scan on the app first while you're still at my desk, in case your phone NFC plays up. Then ATM PIN, then e-token, and finally switch overseas payments on.",
+      "vi": "Đúng rồi, em quét sinh trắc học trên app trước ngay khi còn ở quầy chị, lỡ NFC điện thoại trục trặc chị hỗ trợ luôn. Xong mới tới đổi PIN ATM, rồi e-token, cuối cùng mới bật thanh toán quốc tế."
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Khách hàng (người học)",
+      "text": "Perfect—so ID scan here, ATM PIN, e-token, and overseas toggle last. Thanks for spelling out the steps!",
+      "vi": "Tuyệt luôn—vậy là quét căn cước ở đây, đổi PIN ATM, e-token rồi mới bật thanh toán quốc tế cuối cùng. Cảm ơn chị đã nói rõ từng bước ạ!"
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Bàn giao gấp tại kho trước giờ cut-off với trưởng ca đang vội",
+    "setting": "Anh Dũng, Trưởng ca kho tại khu công nghiệp Sóng Thần (Bình Dương), đang vội chạy sang cuộc họp kiểm toán nên dặn dò Tuấn rất qua loa về lô hàng mẫu xuất đi Nhật.",
+    "tension": "Anh Dũng cáu gắt khi bị giữ lại hỏi nhiều, còn chỉ dẫn ban đầu lại thiếu hàng loạt chi tiết dễ gây kẹt hải quan.",
+    "lines": [
+     {
+      "sp": "Dũng",
+      "role": "Trưởng ca kho (đang vội)",
+      "text": "Tuấn, I'm already late for the audit meeting—just handle the sample cartons for Tokyo the usual way before the courier shows up at four, alright?",
+      "vi": "Tuấn ơi anh trễ họp kiểm toán rồi—em cứ xử lý mấy thùng hàng mẫu đi Tokyo như bình thường trước khi bên chuyển phát tới lúc bốn giờ nhé?"
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Trợ lý Thu mua & Kho vận",
+      "text": "Hold on a sec, Dũng—I know you're rushing, I just need thirty seconds to nail down the details so nothing goes wrong with customs.",
+      "vi": "Khoan một giây anh Dũng ơi—em biết anh đang vội, em chỉ xin đúng ba mươi giây để chốt mấy chi tiết kẻo vướng hải quan thôi."
+     },
+     {
+      "sp": "Dũng",
+      "role": "Trưởng ca kho (đang vội)",
+      "text": "Alright, shoot—what's unclear? Same box labels, same packing list.",
+      "vi": "Rồi nói nhanh đi—chỗ nào chưa rõ? Vẫn nhãn thùng đó, vẫn bảng kê đó thôi."
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Trợ lý Thu mua & Kho vận",
+      "text": "Run that past me again on the packing list: does this batch include the revised metal clips from yesterday, or only the plastic samples? And should we mark the invoice as 'no commercial value'?",
+      "vi": "Anh nói lại giúp em vụ bảng kê với: lô này có kèm mấy chiếc kẹp kim loại mới sửa hôm qua không, hay chỉ gồm mẫu nhựa thôi? Và hóa đơn có ghi 'không có giá trị thương mại' không anh?"
+     },
+     {
+      "sp": "Dũng",
+      "role": "Trưởng ca kho (đang vội)",
+      "text": "Oh—good thing you asked! Skip the metal clips, they failed the drop test. And yes, declare ten dollars nominal value for customs, not zero, or the courier will bounce it back.",
+      "vi": "À—may quá em hỏi! Bỏ kẹp kim loại ra nhé, chúng trượt bài kiểm tra rơi rồi. Và đúng, khai giá trị tượng trưng mười đô cho hải quan chứ đừng ghi số không, kẻo bên chuyển phát trả ngược lại đấy."
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Trợ lý Thu mua & Kho vận",
+      "text": "Just to be on the safe side, let me double-check the order: plastic samples only, ten-dollar customs value, and attach two signed copies of the invoice outside the pouch before four. Correct?",
+      "vi": "Để cho chắc ăn, em kiểm tra lại toàn bộ nhé: chỉ có mẫu nhựa, giá trị hải quan mười đô, và kẹp hai bản hóa đơn đã ký bên ngoài túi dán thùng trước bốn giờ. Chuẩn chưa anh?"
+     },
+     {
+      "sp": "Dũng",
+      "role": "Trưởng ca kho (đang vội)",
+      "text": "Spot on. Sorry I snapped earlier—go ahead and send me a photo once the courier scans it.",
+      "vi": "Chuẩn luôn. Xin lỗi nãy anh hơi gắt—em cứ làm rồi chụp ảnh gửi anh khi bên giao nhận quét mã nhé."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Nhờ nhận bưu kiện giá trị cao & trông thợ sửa máy lạnh tại chung cư Thủ Đức",
+    "setting": "Chị Mai (chủ căn hộ đang đi công tác) gọi nhờ Tuấn qua nhận giúp kiện hàng Shopee Mall giá trị cao gửi ở lễ tân và mở cửa cho thợ bảo trì máy lạnh.",
+    "tension": "Chị Mai dặn chung chung 'cứ xuống lễ tân lấy rồi ký giúp chị', nhưng khi Tuấn hỏi rõ thì thủ tục tòa nhà lại phức tạp hơn.",
+    "twist": "Giữa cuộc gọi, Tuấn đang đứng ngay quầy lễ tân thì nhân viên báo phải có mã OTP giao nhận từ số chị Mai, đồng thời thợ sửa máy lạnh vừa mở máy ra báo cần thay tụ điện thêm 450.000 đồng ngay lập tức.",
+    "lines": [
+     {
+      "sp": "Mai",
+      "role": "Chủ căn hộ (đang đi công tác)",
+      "text": "Thanks so much for helping, Tuấn! Just grab the Shopee box from reception, let the AC technician in, and sign off when he's done—super simple.",
+      "vi": "Cảm ơn Tuấn nhiều lắm vì đã giúp chị! Em cứ lấy thùng hàng Shopee ở lễ tân, mở cửa cho thợ máy lạnh vào, rồi ký xác nhận lúc xong thôi—đơn giản cực kỳ."
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Người nhận giúp (người học)",
+      "text": "Happy to help! Before you hang up, could you spell out the steps for the AC check? Am I only letting him clean the filters, or are you expecting any repairs?",
+      "vi": "Em sẵn lòng ạ! Trước khi chị cúp máy, chị nói rõ từng bước phần máy lạnh giúp em nhé? Em chỉ mở cửa cho anh ấy vệ sinh lưới lọc thôi, hay chị có dặn sửa thêm gì không?"
+     },
+     {
+      "sp": "Mai",
+      "role": "Chủ căn hộ (đang đi công tác)",
+      "text": "Only routine cleaning—already prepaid three hundred thousand. Oh, wait, why is someone talking in the background?",
+      "vi": "Chỉ vệ sinh định kỳ thôi—chị trả trước ba trăm nghìn rồi. Ơ khoan, sao đằng sau em có tiếng ai nói thế?"
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Người nhận giúp (người học)",
+      "text": "Hold on a sec—two surprises at once. Reception says they won't release the high-value parcel without the six-digit OTP sent to your phone, and the technician just stepped out saying the capacitor is burnt and costs four hundred fifty thousand extra.",
+      "vi": "Chị chờ em một giây—hai chuyện bất ngờ cùng lúc luôn ạ. Lễ tân báo không giao kiện hàng giá trị cao nếu không có mã OTP sáu số gửi về máy chị, còn anh thợ vừa bước ra báo tụ điện bị cháy, thay thêm hết bốn trăm năm mươi nghìn."
+     },
+     {
+      "sp": "Mai",
+      "role": "Chủ căn hộ (đang đi công tác)",
+      "text": "Ugh, what a mess! Okay, text me a photo of the burnt part first—if it looks legit, approve it and I'll transfer you right away. For the parcel, I'm forwarding the OTP on Zalo now.",
+      "vi": "Trời ơi, rối quá! Được rồi, em nhắn cho chị ảnh chụp linh kiện bị cháy trước đã—nếu nhìn ổn thì duyệt cho anh ấy làm rồi chị chuyển khoản em ngay. Còn vụ kiện hàng, chị chuyển tiếp mã OTP qua Zalo bây giờ đây."
+     },
+     {
+      "sp": "Tuấn",
+      "role": "Người nhận giúp (người học)",
+      "text": "Just to be on the safe side, let me nail down the details: first I grab the parcel with your Zalo OTP, second I send you a photo of the capacitor and wait for your green light before he touches anything, and third I only sign the receipt once the AC cools properly. Sound right?",
+      "vi": "Để cho chắc ăn, em chốt lại từng chi tiết nhé: một là em lấy kiện hàng bằng mã OTP chị gửi Zalo, hai là em chụp ảnh cái tụ điện gửi chị và chờ chị bật đèn xanh rồi mới cho anh thợ đụng vào, ba là em chỉ ký biên bản khi máy lạnh chạy mát đàng hoàng. Đúng vậy không chị?"
+     },
+     {
+      "sp": "Mai",
+      "role": "Chủ căn hộ (đang đi công tác)",
+      "text": "Exactly—you're a lifesaver, Tuấn. Don't pay a single dong until I reply to the photo.",
+      "vi": "Chuẩn luôn—em đúng là cứu tinh của chị, Tuấn ơi. Đừng trả một đồng nào cho đến khi chị nhắn lại dưới tấm ảnh nhé."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Trưởng ca kho hoặc sếp đang vội, đưa ra chỉ dẫn mơ hồ kiểu 'cứ làm như cũ'",
+   "userRole": "Trợ lý Thu mua / Kho vận cần hỏi làm rõ từng bước và kiểm chứng lại trước khi làm",
+   "brief": "Sếp sắp chạy vào họp nên giao gấp cho bạn xử lý lô hàng mẫu xuất đi nước ngoài nhưng chỉ nói rất chung chung. Bạn cần chặn nhịp lịch sự, hỏi đúng các chi tiết dễ gây sai sót (hàng gì, khai trị giá bao nhiêu, cần chữ ký ai, hạn chót mấy giờ) và đọc lại toàn bộ quy trình để sếp xác nhận.",
+   "opening": "Hey, I've got to dash into a director meeting—can you just wrap up the sample shipment for our Japanese client the usual way before the courier arrives this afternoon? Thanks!",
+   "hiddenConstraints": [
+    "Baseline: AI cố tình bỏ sót thứ tự thực hiện (ví dụ phải gửi bản nháp invoice trước khi đóng thùng), chỉ nói ra nếu người học hỏi cụ thể về trình tự.",
+    "Friction: AI tỏ ra sốt ruột ('Tôi chỉ có 30 giây thôi') và trả lời cụt lủn; nếu người học hỏi câu đóng mờ nhạt kiểu 'Is there anything else?' thì AI sẽ nói 'Không', nhưng nếu hỏi đúng chi tiết cụ thể (giá trị khai báo, sản phẩm loại trừ) thì AI mới nhớ ra chi tiết quan trọng.",
+    "Curveball: Khi người học đã chốt xong các bước, AI bất ngờ nhớ ra một trong hai mẫu hàng bị lỗi kiểm định hôm qua phải loại ra và bên chuyển phát đổi giờ đến sớm hơn 45 phút."
+   ],
+   "mustUse": [
+    "walk me through",
+    "nail down the details",
+    "just to be on the safe side"
+   ],
+   "successCriteria": "Giữ được thái độ điềm tĩnh dù đối phương vội, đặt tối thiểu 2 câu hỏi cụ thể tháo gỡ điểm mơ hồ, và tóm tắt kiểm chứng lại đúng thứ tự từng bước trước khi kết thúc."
+  },
+  "formatTask": {
+   "instructions": "Thực hiện bài đóng vai qua 4 lượt mục tiêu dưới đây. Đừng ngại cắt nhịp nhẹ nhàng khi đối phương nói quá nhanh.",
+   "items": [
+    "Lượt 1 — Chặn nhịp lịch sự & xin 30 giây làm rõ: dùng 'Hold on a sec' hoặc 'Before you rush off, could we nail down a couple of details?' để giữ đối phương lại mà không gây khó chịu.",
+    "Lượt 2 — Hỏi chi tiết cụ thể thay vì hỏi chung chung: tránh hỏi 'Anything else?', hãy hỏi thẳng về phạm vi hàng hóa, con số khai báo, hoặc người ký duyệt.",
+    "Lượt 3 — Kiểm tra thứ tự làm trước–sau: dùng 'Just to be on the safe side, let me double-check the order...' để tránh lỗi quy trình.",
+    "Lượt 4 — Chốt xác nhận cuối & phương thức báo cáo sau khi xong: đề nghị gửi ảnh chụp hoặc tin nhắn xác nhận ngay khi hoàn thành."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "walk me through",
+    "core": "walk me through",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˈwɔːk mi θruː/",
+    "en": "To explain a process, document, or set of steps carefully from start to finish.",
+    "vi": "Hướng dẫn mình đi qua từng bước một cách rõ ràng.",
+    "upgrade": {
+     "basic": "Can you explain this process to me?",
+     "better": "Could you walk me through the customs clearance steps for this first order?"
+    },
+    "ex": "My mentor walked me through how to compare three supplier quotes in Excel.",
+    "exVi": "Người hướng dẫn đã chỉ mình từng bước cách so sánh ba báo giá nhà cung cấp trên Excel.",
+    "pron": "WALK me THROUGH (nhấn 'walk' và 'through', 'me' đọc nhẹ)"
+   },
+   {
+    "phrase": "just to be on the safe side",
+    "core": "on the safe side",
+    "bucket": "daily",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ˌdʒʌst tə bi ɒn ðə ˈseɪf saɪd/",
+    "en": "Done as an extra precaution to avoid mistakes or unexpected trouble.",
+    "vi": "Để cho chắc ăn, phòng hờ rủi ro.",
+    "upgrade": {
+     "basic": "I want to be careful, so I will check again.",
+     "better": "Just to be on the safe side, I'll bring a printed copy of the booking confirmation."
+    },
+    "ex": "Let's leave for Tan Son Nhat thirty minutes early, just to be on the safe side.",
+    "exVi": "Mình ra Tân Sơn Nhất sớm hơn ba mươi phút đi, để cho chắc ăn.",
+    "pron": "just‿to be‿on the SAFE SIDE (nuốt /t/ ở 'just' trước 'to')"
+   },
+   {
+    "phrase": "nail down the details",
+    "core": "nail down",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌneɪl ˈdaʊn ðə ˈdiːteɪlz/",
+    "en": "To agree on or confirm exact, specific facts so nothing remains vague.",
+    "vi": "Chốt rõ các chi tiết cụ thể, không để mập mờ.",
+    "upgrade": {
+     "basic": "We need to confirm the exact information.",
+     "better": "Before issuing the PO, let's nail down the details on packaging and Incoterms."
+    },
+    "ex": "We spent ten minutes after the meeting nailing down the details of the delivery schedule.",
+    "exVi": "Bọn mình dành mười phút sau buổi họp để chốt rõ từng chi tiết của lịch giao hàng.",
+    "pron": "NAIL DOWN the DEtails (nhấn mạnh 'nail down')"
+   },
+   {
+    "phrase": "run that past me again",
+    "core": "run that past me",
+    "bucket": "daily",
+    "type": "sentence frame",
+    "tone": "Informal",
+    "ipa": "/ˌrʌn ðæt ˈpɑːst mi əˈɡen/",
+    "en": "A natural way to ask someone to repeat or explain something quickly one more time.",
+    "vi": "Nói lại cho mình nghe chỗ đó một lần nữa được không?",
+    "upgrade": {
+     "basic": "Please repeat what you just said.",
+     "better": "Sorry, could you run that past me again about the warehouse access code?"
+    },
+    "ex": "Run that past me again—are we meeting at Gate 2 or Gate 4?",
+    "exVi": "Nói lại tớ nghe cái—mình hẹn nhau ở Cổng 2 hay Cổng 4 ấy nhỉ?",
+    "pron": "RUN that PAST me‿aGAIN (âm /t/ ở 'past' lướt nhẹ trước /m/)"
+   },
+   {
+    "phrase": "spell out the steps",
+    "core": "spell out",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌspel ˈaʊt ðə steps/",
+    "en": "To explain something very clearly and explicitly, leaving nothing to guesswork.",
+    "vi": "Nói rõ từng bước một, không bỏ sót hay nói chung chung.",
+    "upgrade": {
+     "basic": "Please explain clearly what I need to do.",
+     "better": "The onboarding email spelled out the steps for submitting expense claims."
+    },
+    "ex": "Our supervisor spelled out the steps for checking damaged pallets on arrival.",
+    "exVi": "Giám sát đã chỉ rõ từng bước kiểm tra pallet hư hỏng khi hàng về kho.",
+    "pron": "SPELL‿OUT the STEPS (nối /l/ của 'spell' sang 'out')"
+   },
+   {
+    "phrase": "hold on a sec",
+    "core": "hold on",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/ˌhəʊld ˈɒn ə sek/",
+    "en": "Used to politely pause someone for a moment when they are moving too fast.",
+    "vi": "Khoan một giây đã, chờ chút nhé.",
+    "upgrade": {
+     "basic": "Wait a minute, please stop.",
+     "better": "Hold on a sec—let me grab a pen so I don't miss that tracking number."
+    },
+    "ex": "Hold on a sec, did you say Tuesday morning or Thursday morning?",
+    "exVi": "Khoan một giây đã, cậu vừa bảo sáng thứ Ba hay sáng thứ Năm đấy?",
+    "pron": "HOLD‿ON‿a SEC (nối liền /d/ sang 'on' và /n/ sang 'a')"
+   },
+   {
+    "phrase": "double-check the order",
+    "core": "double-check",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˌdʌbl ˈtʃek ði ˈɔːdə(r)/",
+    "en": "To verify a sequence or purchase order a second time to make sure there are no errors.",
+    "vi": "Kiểm tra kỹ lại thứ tự (hoặc đơn hàng) lần thứ hai cho chắc.",
+    "upgrade": {
+     "basic": "I will check the sequence again.",
+     "better": "Let me double-check the order of the forms before I upload them."
+    },
+    "ex": "Always double-check the order of steps before restarting the warehouse scanner.",
+    "exVi": "Luôn kiểm tra kỹ lại thứ tự các bước trước khi khởi động lại máy quét kho.",
+    "pron": "DOUble-CHECK the‿ORder ('the' đọc /ði/ trước nguyên âm)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "cross our wires",
+    "core": "cross our wires",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/ˌkrɒs aʊə ˈwaɪəz/",
+    "en": "To misunderstand each other because of unclear communication.",
+    "vi": "Hiểu nhầm nhau, lệch sóng thông tin.",
+    "upgrade": {
+     "basic": "We misunderstood each other about the time.",
+     "better": "I think we crossed our wires—I waited at the lobby while you were at the coffee shop."
+    },
+    "ex": "Let's confirm the pickup address by text so we don't cross our wires.",
+    "exVi": "Mình nhắn xác nhận địa chỉ lấy hàng đi để khỏi hiểu nhầm nhau.",
+    "pron": "CROSS our WIRES ('our' đọc lướt /ɑː/ hoặc /aʊə/)",
+    "context": "Khi hai bên hiểu nhầm nhau về giờ giấc hoặc chỉ dẫn"
+   },
+   {
+    "phrase": "slip through the cracks",
+    "core": "through the cracks",
+    "bucket": "work",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌslɪp θruː ðə ˈkræks/",
+    "en": "To be accidentally forgotten or missed during a busy process.",
+    "vi": "Bị bỏ sót, lọt lưới trong quy trình nhiều việc.",
+    "upgrade": {
+     "basic": "Small requests are sometimes forgotten.",
+     "better": "Without a shared checklist, urgent sample requests easily slip through the cracks."
+    },
+    "ex": "Because nobody wrote it down, the certificate of origin slipped through the cracks.",
+    "exVi": "Vì không ai ghi lại nên giấy chứng nhận xuất xứ đã bị bỏ sót.",
+    "pron": "SLIP through the CRACKS (âm /p/ khép nhẹ trước /θ/)",
+    "context": "Khi một chi tiết nhỏ dễ bị bỏ sót trong quy trình nhiều bước"
+   },
+   {
+    "phrase": "bear with me",
+    "core": "bear with me",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/ˈbeə wɪð mi/",
+    "en": "A polite way to ask someone to be patient for a few seconds while you check or note something.",
+    "vi": "Chờ mình một chút nhé, kiên nhẫn giúp mình vài giây.",
+    "upgrade": {
+     "basic": "Please wait while I write this down.",
+     "better": "Bear with me for ten seconds while I pull up the vendor code on my screen."
+    },
+    "ex": "Bear with me—the banking app is taking a moment to load the OTP screen.",
+    "exVi": "Chờ em chút nhé—app ngân hàng đang mất vài giây để tải màn hình OTP.",
+    "pron": "BEAR with me (nhấn 'bear', 'with me' đọc nhẹ nhịp)",
+    "context": "Khi cần đối phương chờ vài giây để mình ghi chép hoặc tra lại"
+   },
+   {
+    "phrase": "take it one step at a time",
+    "core": "one step at a time",
+    "bucket": "daily",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ˌteɪk ɪt wʌn ˈstep ət ə taɪm/",
+    "en": "To deal with a complicated process slowly, finishing each part before starting the next.",
+    "vi": "Làm từng bước một, đừng vội gộp lại cho đỡ rối.",
+    "upgrade": {
+     "basic": "Let's do each step slowly.",
+     "better": "There are five forms to fill out, so let's take it one step at a time."
+    },
+    "ex": "Learning customs procedures feels overwhelming at first, so just take it one step at a time.",
+    "exVi": "Học thủ tục hải quan lúc đầu thấy ngợp lắm, nên cứ đi từng bước một thôi.",
+    "pron": "take‿it ONE STEP‿at‿a TIME ('at a' nối nhanh thành /ətə/)",
+    "context": "Khi hướng dẫn quá dồn dập cần chia nhỏ từng bước"
+   },
+   {
+    "phrase": "leave room for doubt",
+    "core": "room for doubt",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˌliːv ruːm fə ˈdaʊt/",
+    "en": "To leave something unclear so that people could still be unsure or guess wrongly.",
+    "vi": "Để lại chỗ mơ hồ, gây nghi ngờ hoặc dễ hiểu sai.",
+    "upgrade": {
+     "basic": "Make the email clear so nobody is confused.",
+     "better": "Her step-by-step handover left no room for doubt."
+    },
+    "ex": "Write the exact building block and gate number so we leave no room for doubt.",
+    "exVi": "Ghi rõ tên tòa nhà và số cổng vào để không còn chỗ nào mơ hồ cả.",
+    "pron": "leave ROOM for DOUBT (chữ 'b' trong 'doubt' là âm câm /daʊt/)",
+    "context": "Khi muốn chốt thật rõ để không còn chỗ nào mơ hồ"
+   }
+  ],
+  "listenTraps": [
+   "Bẫy thứ tự ẩn trong câu dặn nhanh (Baseline): Chị Hà nói 'scan your chip ID... toggle overseas payments on... oh and don't forget to change the temporary PIN... before you test'. Từ 'before' đặt tận cuối câu nhưng thực chất bước đổi PIN phải làm TRƯỚC khi liên kết e-token. Nếu chỉ nghe theo thứ tự kể, người học sẽ làm ngược ngay.",
+   "Bẫy cụm động từ nói nhanh (Friction): Trong câu 'or the courier will bounce it back', từ 'bounce it back' nối âm thành /baʊnsɪt bæk/ và 'will' rút gọn thành /l/ sau 'courier'. Đây là cách nói thực tế chỉ việc bị bên chuyển phát trả ngược bưu kiện.",
+   "Bẫy điều kiện phủ định cuối câu (Curveball): Câu 'Don't pay a single dong until I reply to the photo' có trọng âm rơi mạnh vào 'SINgle' và 'unTIL'. Nếu nghe lướt đoạn trước 'approve it and I'll transfer you' mà bỏ sót điều kiện 'until I reply', người học sẽ thanh toán nhầm khi chưa được duyệt."
+  ],
+  "questions": [
+   "Trong biến thể Baseline, thứ tự đúng của 4 bước kích hoạt thẻ quốc tế là gì? (1. Quét căn cước sinh trắc học tại quầy → 2. Đổi mã PIN tạm ở cây ATM → 3. Liên kết e-token → 4. Bật thanh toán quốc tế.)",
+   "Trong biến thể Friction, nhờ đặt câu hỏi cụ thể mà Tuấn đã tránh được hai sai sót nghiêm trọng nào? (Không gửi nhầm kẹp kim loại bị trượt kiểm tra rơi và không khai trị giá 0 USD khiến bên chuyển phát trả ngược hàng—phải khai 10 USD tượng trưng.)",
+   "Trong biến thể Curveball, Tuấn phải xử lý tình huống bất ngờ về máy lạnh theo quy trình nào? (Chụp ảnh tụ điện bị cháy gửi chị Mai, chờ chị xác nhận rồi mới cho thay, và chỉ ký biên bản khi máy lạnh chạy mát.)"
+  ]
+ },
+ {
+  "code": "E15",
+  "area": "Phản xạ",
+  "topic": "Chắt lọc hành động từ tin nhắn thoại",
+  "titleVi": "Chắt lọc quyết định và người phụ trách từ voice note lan man",
+  "titleEn": "Distilling Decisions & Owners from Rambling Voice Notes",
+  "level": "B2",
+  "format": "errorspot",
+  "register": "Neutral",
+  "goal": "Tách bỏ chi tiết kể lể lan man trong tin nhắn thoại dài để rút gọn thành danh sách quyết định rõ ràng, gắn đúng người phụ trách và hạn chót.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Nhóm bạn lên kế hoạch đi Đà Lạt: giải mã voice note dài 2 phút",
+    "setting": "Vy gửi một tin nhắn thoại rất dài vào nhóm chat lên kế hoạch đi Đà Lạt cuối tuần; Khoa nghe xong liền gọi nhanh để chốt lại ai làm việc gì kẻo sát ngày vỡ kế hoạch.",
+    "tension": "Vy vừa kể chuyện kẹt xe cao tốc, vừa chê quán cũ, vừa đổi homestay giữa câu khiến cả nhóm không biết cuối cùng đã chốt chỗ ở và xe chưa.",
+    "lines": [
+     {
+      "sp": "Vy",
+      "role": "Bạn trong nhóm (gửi voice note lan man)",
+      "text": "Hey guys, sorry for the long voice note—so I looked at that pine-hill homestay on TikTok and honestly the reviews about hot water scared me off, plus traffic on Dau Giay was crazy last month, anyway my cousin owns a nicer villa near Xuan Huong Lake and she can hold three rooms until tomorrow noon, oh and Nam said he's busy so maybe Khoa can book the sleeper bus, wait no, let's check flights first—actually flights are pricey, stick with the limo van!",
+      "vi": "Ê mọi người, xin lỗi vì voice note hơi dài—tớ xem cái homestay đồi thông trên TikTok mà đọc đánh giá vụ nước nóng thấy sợ quá, cộng thêm tháng trước cao tốc Dầu Giây kẹt kinh khủng, mà thôi chị họ tớ có căn villa đẹp hơn gần hồ Xuân Hương giữ được ba phòng tới trưa mai, à Nam bảo bận nên chắc Khoa đặt xe giường nằm nhé, khoan đừng, xem vé máy bay trước đi—thôi máy bay đắt lắm, chốt xe limousine đi!"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Người học (chắt lọc & phân công)",
+      "text": "Haha, okay Vy, we got sidetracked by the traffic story there, so let me cut through the noise. So just to recap, it comes down to two confirmed decisions: we're booking your cousin's villa near Xuan Huong Lake, and we're taking the limo van instead of flying.",
+      "vi": "Haha, rồi Vy ơi, mình hơi bị lạc sang chuyện kẹt xe một chút nên để tớ lọc gọn lại nhé. Tóm lại thì gói gọn thành hai quyết định đã chốt: tụi mình đặt villa nhà chị họ cậu gần hồ Xuân Hương, và đi xe limousine thay vì bay."
+     },
+     {
+      "sp": "Vy",
+      "role": "Bạn trong nhóm (gửi voice note lan man)",
+      "text": "Yes, exactly! I just didn't want to lose the three rooms.",
+      "vi": "Đúng chuẩn luôn! Tại tớ chỉ sợ mất ba phòng đó thôi."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Người học (chắt lọc & phân công)",
+      "text": "Got it. Let's pin down the owners and deadlines right now: can you take charge of transferring the villa deposit by ten a.m. tomorrow, and put me down for booking the limo van seats by six tonight?",
+      "vi": "Hiểu rồi. Mình chốt luôn người phụ trách và hạn chót ngay bây giờ nhé: cậu phụ trách chuyển tiền cọc villa trước mười giờ sáng mai, còn cứ ghi tên tớ đặt chỗ xe limousine trước sáu giờ tối nay được không?"
+     },
+     {
+      "sp": "Vy",
+      "role": "Bạn trong nhóm (gửi voice note lan man)",
+      "text": "Works for me! Should we ask Minh to collect everyone's deposit share?",
+      "vi": "Ổn áp luôn! Có cần nhờ Minh gom tiền cọc của mọi người không?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Người học (chắt lọc & phân công)",
+      "text": "Good call—I'll pin down a deadline of nine tonight for everyone to transfer Minh, then drop a three-bullet summary in the chat.",
+      "vi": "Hợp lý đấy—tớ sẽ chốt hạn chín giờ tối nay để cả nhóm chuyển khoản cho Minh, xong thả bản tóm tắt ba gạch đầu dòng vào nhóm chat."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Voice note lúc 9 giờ tối của Quản lý Thu mua khi đang đi công tác",
+    "setting": "Rachel, Quản lý Thu mua đang công tác ở Đà Nẵng, gửi voice note đầy bức xúc về nhà cung cấp thùng carton ở Đồng Nai và liên tục thay đổi yêu cầu trong cùng một tin nhắn.",
+    "tension": "Rachel vừa bực bội vừa nói chồng chéo hai quyết định trái ngược; Khoa phải lọc sạch cảm xúc tiêu cực, xác nhận đúng việc cần làm sáng mai và người ký duyệt.",
+    "lines": [
+     {
+      "sp": "Rachel",
+      "role": "Quản lý Thu mua (đang bức xúc)",
+      "text": "Khoa, quick voice note from the hotel—I'm honestly fed up with Dong Nai Packaging, their print colours drifted again and their sales rep keeps blaming humidity, I almost want to cancel the Q4 order, wait—we can't afford a stockout before Tet, so keep them for the plain inner boxes only, send a fresh RFQ to two backup vendors for the branded outer cartons, and don't let me forget Finance needs the cost comparison before Friday.",
+      "vi": "Khoa ơi, chị gửi voice note nhanh từ khách sạn—chị thực sự phát chán bên Bao bì Đồng Nai rồi, màu in của họ lại lệch nữa mà bạn kinh doanh cứ đổ lỗi tại độ ẩm, chị suýt muốn hủy luôn đơn quý 4, khoan—mình không thể để đứt hàng trước Tết được, nên chỉ giữ họ làm thùng trơn bên trong thôi, gửi RFQ mới cho hai nhà cung cấp dự phòng cho thùng in thương hiệu bên ngoài, mà đừng để chị quên phòng Tài chính cần bảng so sánh giá trước thứ Sáu nhé."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Chuyên viên Thu mua",
+      "text": "Thanks for the update, Rachel—I hear how frustrating that colour issue is. Just to cut through the noise before tomorrow morning, let me confirm the exact decisions and owners.",
+      "vi": "Cảm ơn chị Rachel đã cập nhật—em hiểu lỗi lệch màu đó gây ức chế thật. Để lọc gọn thông tin trước sáng mai, em xin xác nhận chính xác các quyết định và người phụ trách nhé."
+     },
+     {
+      "sp": "Rachel",
+      "role": "Quản lý Thu mua (đang bức xúc)",
+      "text": "Please do, my brain is fried after four flights this week.",
+      "vi": "Em làm giúp chị đi, tuần này bay bốn chuyến đầu chị quay cuồng hết rồi."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Chuyên viên Thu mua",
+      "text": "So just to recap: decision one, we keep Dong Nai Packaging strictly for plain inner boxes. Decision two, we source branded outer cartons from two backup vendors. You can put me down for issuing the new RFQ by eleven a.m. tomorrow and drafting the comparison sheet.",
+      "vi": "Em tóm lại nhé: quyết định một, mình chỉ giữ Bao bì Đồng Nai cho thùng trơn bên trong. Quyết định hai, mình tìm nguồn thùng in thương hiệu bên ngoài từ hai nhà cung cấp dự phòng. Chị cứ giao em gửi RFQ mới trước mười một giờ trưa mai và soạn bảng so sánh giá."
+     },
+     {
+      "sp": "Rachel",
+      "role": "Quản lý Thu mua (đang bức xúc)",
+      "text": "Great, and who's checking the print specs with Marketing so we don't repeat the colour mess?",
+      "vi": "Tốt lắm, thế ai kiểm tra thông số màu in với phòng Marketing để khỏi lặp lại vụ lệch màu nữa?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Chuyên viên Thu mua",
+      "text": "I'll ask Linh to take charge of the artwork sign-off, and let's pin down a deadline of Thursday three p.m. for your review before it goes to Finance on Friday.",
+      "vi": "Em sẽ nhờ Linh phụ trách phần duyệt file thiết kế in, và mình chốt hạn ba giờ chiều thứ Năm để chị duyệt trước khi gửi Tài chính vào thứ Sáu nhé."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Chiến dịch siêu sale Shopee: voice note vòng vo và cú đổi người phụ trách giữa chừng",
+    "setting": "Hoàng, Trưởng nhóm vận hành kho hoàn tất đơn (fulfilment) ở Tân Bình, gửi tin nhắn thoại dài kể chuyện thiếu hộp và nhân sự đóng gói cho đợt sale ngày đôi.",
+    "tension": "Hoàng nói vòng vo chuyện nhân sự cũ nghỉ việc rồi mới chen vào yêu cầu đặt gấp vật tư đóng gói.",
+    "twist": "Giữa lúc Khoa đang chốt lại người phụ trách, Hoàng sực nhớ ra mình đã bàn giao hẳn mảng đặt vật tư đóng gói cho chị Trang từ sáng nay nhưng quên báo nhóm.",
+    "lines": [
+     {
+      "sp": "Hoàng",
+      "role": "Trưởng nhóm Vận hành kho",
+      "text": "Morning Khoa—sorry I'm rambling while walking the floor, two temp packers called in sick and our tape guns jammed twice, anyway Shopee traffic jumped forty percent overnight so we're burning through medium mailers fast, I think we need five thousand more by Wednesday, oh and someone needs to ask HR for three extra weekend temps.",
+      "vi": "Chào buổi sáng Khoa—xin lỗi anh vừa đi quanh kho vừa nói hơi lan man, hai bạn đóng gói thời vụ báo ốm mà súng bắn băng keo kẹt hai lần, thôi kệ, lượng truy cập Shopee tối qua tăng vọt bốn mươi phần trăm nên hộp cỡ vừa hết nhanh lắm, anh nghĩ mình cần thêm năm nghìn hộp trước thứ Tư, à ai đó cũng phải xin Nhân sự thêm ba thời vụ cuối tuần nữa."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Điều phối Chuỗi cung ứng",
+      "text": "Got it, Hoàng—let's not get sidetracked by the tape-gun drama. So just to recap, it comes down to two urgent actions: ordering five thousand medium mailers for Wednesday delivery, and requesting three weekend temps from HR. Shall I take charge of the mailer PO while you handle HR?",
+      "vi": "Em nắm rồi anh Hoàng—mình đừng để lạc sang chuyện súng bắn băng keo nhé. Tóm lại là có hai việc gấp: đặt năm nghìn hộp cỡ vừa giao trong thứ Tư, và xin Nhân sự ba bạn thời vụ cuối tuần. Em đứng ra phụ trách lên đơn PO hộp còn anh làm việc với Nhân sự nhé?"
+     },
+     {
+      "sp": "Hoàng",
+      "role": "Trưởng nhóm Vận hành kho",
+      "text": "Wait—scratch that! I completely forgot I handed all packaging orders over to Trang this morning because her cost centre covers campaign materials now. If you raise a PO too, we'll double-order!",
+      "vi": "Khoan—hủy đoạn đó ngay! Anh quên béng mất sáng nay anh đã bàn giao toàn bộ đơn đặt bao bì sang cho chị Trang rồi vì quỹ chi phí bên chị ấy gánh vật tư chiến dịch. Em mà lên PO nữa là đặt trùng gấp đôi đấy!"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Điều phối Chuỗi cung ứng",
+      "text": "Whoa, glad we checked! Let's re-align the owners immediately: Trang takes charge of the five-thousand-mailer PO, you handle the HR request for three temps, and put me down for confirming the courier pickup slots once Trang locks in delivery.",
+      "vi": "Ôi, may quá mình kiểm tra lại! Ta chốt lại người phụ trách ngay nhé: chị Trang phụ trách PO năm nghìn hộp, anh xử lý yêu cầu xin ba thời vụ với Nhân sự, còn cứ ghi tên em xác nhận khung giờ xe lấy hàng ngay khi chị Trang chốt lịch giao."
+     },
+     {
+      "sp": "Hoàng",
+      "role": "Trưởng nhóm Vận hành kho",
+      "text": "Perfect. Can we pin down a deadline of two p.m. today so Trang doesn't miss the supplier's same-day run?",
+      "vi": "Tuyệt vời. Mình chốt hạn hai giờ chiều nay luôn được không để chị Trang không lỡ chuyến giao trong ngày của nhà cung cấp?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Điều phối Chuỗi cung ứng",
+      "text": "Done—I'm looping Trang into a quick message right now with the two p.m. cut-off clearly highlighted.",
+      "vi": "Xong ngay—em đưa chị Trang vào tin nhắn nhóm ngay bây giờ và tô rõ mốc hai giờ chiều."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Quản lý Thu mua đang đi công tác, gửi voice note dài, lẫn nhiều than phiền và thay đổi ý định giữa chừng",
+   "userRole": "Chuyên viên Thu mua cần chắt lọc quyết định cuối cùng, gắn rõ người phụ trách và hạn chót",
+   "brief": "Sếp vừa gửi một đoạn nói dài đầy bức xúc về nhà cung cấp giao lệch màu, giữa câu lại tự đổi ý từ 'hủy đơn' sang 'chỉ giữ một phần và hỏi giá thêm 2 bên khác'. Bạn cần ghi nhận ngắn gọn cảm xúc của sếp, rồi chắt lọc thành danh sách quyết định, người phụ trách (owner) và hạn chót (deadline) thật rõ ràng.",
+   "opening": "Hey, sorry for dumping this on you late—I'm so tired of Dong Nai Packaging blaming the weather for colour defects! Half of me wants to drop them completely, wait no, Tet stock would crash, so keep them on plain boxes only, get two backup quotes for printed cartons, oh and Marketing still hasn't checked the artwork while Finance keeps chasing the comparison sheet!",
+   "hiddenConstraints": [
+    "Baseline: AI tự đổi ý ngay trong câu mở đầu (từ hủy đơn sang giữ thùng trơn); người học phải bắt đúng quyết định cuối chứ không bám theo ý ban đầu.",
+    "Friction: AI cố tình bỏ lửng ai là người làm việc với Marketing và không nêu rõ hạn chót; người học phải chủ động đề xuất người phụ trách và mốc giờ cụ thể để AI duyệt.",
+    "Curveball: Khi người học chốt xong phân công, AI bất ngờ nhớ ra một đầu việc vừa được chuyển sang đồng nghiệp khác từ sáng nay, buộc người học cập nhật lại bảng phân công để tránh làm trùng."
+   ],
+   "mustUse": [
+    "cut through the noise",
+    "take charge of",
+    "pin down a deadline"
+   ],
+   "successCriteria": "Không bị cuốn theo chi tiết than phiền, tách đúng quyết định cuối cùng (bỏ ý đã tự rút lại), gán rõ người phụ trách và hạn chót cho từng đầu việc."
+  },
+  "formatTask": {
+   "instructions": "Tìm lỗi sai (sai collocation, sai văn phong hoặc câu quá mơ hồ thiếu người phụ trách/hạn chót) trong 5 câu phản hồi sau khi nghe voice note, rồi đối chiếu 2 cách sửa tự nhiên chuẩn công sở.",
+   "items": [
+    {
+     "wrong": "Let me do a quick summary of your voice note so we don't make a confusion.",
+     "fix1": "Just to recap your voice note so we're completely aligned.",
+     "fix2": "Let me cut through the noise and sum up the main actions.",
+     "why": "Lỗi collocation: tiếng Anh không dùng 'do a summary' (dùng 'give/provide a summary' hoặc động từ 'recap / sum up') và không dùng 'make a confusion' (dùng 'avoid confusion' hoặc 'cause confusion')."
+    },
+    {
+     "wrong": "Somebody should handle the backup RFQ soon and tell Finance later.",
+     "fix1": "Put me down for sending the backup RFQ by 11 a.m. tomorrow, and I'll update Finance by Friday.",
+     "fix2": "I'll take charge of the backup RFQ tomorrow morning and share the comparison with Finance by Thursday afternoon.",
+     "why": "Lỗi câu mơ hồ (vague action item): 'somebody', 'soon', 'later' không có người phụ trách cụ thể và không có hạn chót, rất dễ khiến đầu việc bị rơi vào quên lãng."
+    },
+    {
+     "wrong": "You talked too much off-topic, so I only listen to the last two things.",
+     "fix1": "There's a lot to unpack there, so let me double-check the two key decisions.",
+     "fix2": "Just to make sure we stay on track, it sounds like this comes down to two main actions.",
+     "why": "Lỗi văn phong (quá thẳng thừng, thiếu lịch sự với sếp/đồng nghiệp) và sai ngữ pháp thì ('listen' đáng lẽ quá khứ). Nên dùng cách nói ngoại giao như 'a lot to unpack' hoặc 'stay on track'."
+    },
+    {
+     "wrong": "Can we fix a tight deadline for Linh to take responsibility about the artwork?",
+     "fix1": "Can we pin down a deadline for Linh to take charge of the artwork sign-off?",
+     "fix2": "Let's set a clear deadline for Linh to take responsibility for checking the artwork.",
+     "why": "Lỗi giới từ & collocation: đi với 'responsibility' là giới từ 'for' (không dùng 'about'), còn 'pin down a deadline' / 'set a deadline' tự nhiên hơn 'fix a tight deadline' trong giao tiếp nói."
+    },
+    {
+     "wrong": "I will pass the job for Trang because she is responsible of campaign budget.",
+     "fix1": "I'll hand this over to Trang since her team owns the campaign budget.",
+     "fix2": "Let's pass the baton to Trang—she's in charge of the campaign budget now.",
+     "why": "Lỗi collocation và giới từ: không nói 'pass the job for' (dùng 'hand over to' hoặc 'pass the baton to') và 'responsible' luôn đi với 'for', không dùng 'of'."
+    }
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "cut through the noise",
+    "core": "cut through",
+    "bucket": "work",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌkʌt θruː ðə ˈnɔɪz/",
+    "en": "To ignore unnecessary details or distractions and focus directly on what matters most.",
+    "vi": "Lọc bỏ thông tin nhiễu để đi thẳng vào cốt lõi.",
+    "upgrade": {
+     "basic": "Let's ignore the extra details and focus on the main point.",
+     "better": "That email thread had twenty replies, so let's cut through the noise and check the final price."
+    },
+    "ex": "A one-page summary helps busy managers cut through the noise before a supplier meeting.",
+    "exVi": "Một bản tóm tắt một trang giúp các quản lý bận rộn lọc bỏ thông tin nhiễu trước buổi họp nhà cung cấp.",
+    "pron": "CUT through the NOISE (nhấn 'cut' và 'noise')"
+   },
+   {
+    "phrase": "take charge of",
+    "core": "take charge",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌteɪk ˈtʃɑːdʒ əv/",
+    "en": "To assume direct responsibility and control over completing a task or coordinating a process.",
+    "vi": "Đứng ra phụ trách chính, đảm nhận trọn gói một đầu việc.",
+    "upgrade": {
+     "basic": "I will be responsible for this task.",
+     "better": "I'm happy to take charge of the vendor comparison sheet this week."
+    },
+    "ex": "Someone needs to take charge of tracking every open PO before the audit.",
+    "exVi": "Cần có người đứng ra phụ trách chính việc theo dõi mọi đơn PO đang mở trước kỳ kiểm toán.",
+    "pron": "TAKE CHARGE‿of (nối /dʒ/ sang 'of' đọc nhẹ /əv/)"
+   },
+   {
+    "phrase": "pin down a deadline",
+    "core": "pin down",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌpɪn ˈdaʊn ə ˈdedlaɪn/",
+    "en": "To establish and confirm an exact due date or time instead of leaving it vague.",
+    "vi": "Chốt cứng một hạn chót cụ thể.",
+    "upgrade": {
+     "basic": "Let's decide on an exact date.",
+     "better": "Before we wrap up, let's pin down a deadline for the supplier samples."
+    },
+    "ex": "It took three follow-up calls to pin down a deadline with the customs broker.",
+    "exVi": "Mất tận ba cuộc gọi thúc giục mới chốt cứng được hạn chót với bên dịch vụ hải quan.",
+    "pron": "PIN DOWN‿a DEADline (nối /n/ của 'down' sang 'a')"
+   },
+   {
+    "phrase": "get sidetracked by",
+    "core": "get sidetracked",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ɡet ˈsaɪdtrækt baɪ/",
+    "en": "To be distracted from the main topic or goal by minor or unrelated details.",
+    "vi": "Bị cuốn lạc hướng, mất tập trung bởi chuyện bên lề.",
+    "upgrade": {
+     "basic": "Sorry, we started talking about another topic.",
+     "better": "Sorry, I got sidetracked by the shipping drama—let's lock in the hotel deposit first."
+    },
+    "ex": "Whenever we plan a group trip, we get sidetracked by café reviews for twenty minutes.",
+    "exVi": "Mỗi lần lên lịch đi chơi nhóm là tụi mình lại bị cuốn lạc sang chuyện review quán cà phê suốt hai mươi phút.",
+    "pron": "get SIDEtracked by (nhấn mạnh âm đầu 'SIDE')"
+   },
+   {
+    "phrase": "come down to",
+    "core": "come down to",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/kʌm ˈdaʊn tuː/",
+    "en": "To be reduced to the most basic choice, issue, or deciding factor.",
+    "vi": "Rút cục lại chỉ còn xoay quanh, quy về.",
+    "upgrade": {
+     "basic": "In the end, there are only two things to decide.",
+     "better": "After an hour of debate, it really came down to budget and timing."
+    },
+    "ex": "Picking a good weekend trip usually comes down to how far everyone wants to drive.",
+    "exVi": "Chọn một chuyến đi chơi cuối tuần thường rút cục lại chỉ xoay quanh việc mọi người muốn đi xa cỡ nào.",
+    "pron": "COME DOWN‿to ('to' đọc nhẹ /tə/ khi đứng trước danh từ)"
+   },
+   {
+    "phrase": "so just to recap",
+    "core": "just to recap",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/səʊ ˌdʒʌst tə ˈriːkæp/",
+    "en": "Used to signal that you are about to summarize the key points or decisions briefly.",
+    "vi": "Vậy để tóm lại ngắn gọn thì...",
+    "upgrade": {
+     "basic": "Let me repeat everything we decided.",
+     "better": "So just to recap, we're keeping Vendor A for trays and testing Vendor B for lids."
+    },
+    "ex": "So just to recap, we're meeting at the station at seven and splitting the taxi fare.",
+    "exVi": "Vậy để tóm lại nhé, bọn mình gặp nhau ở ga lúc bảy giờ và chia đều tiền taxi.",
+    "pron": "so just‿to REcap (nuốt âm /t/ ở cuối 'just')"
+   },
+   {
+    "phrase": "put someone down for",
+    "core": "put someone down",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/pʊt ˌsʌmwʌn ˈdaʊn fɔː(r)/",
+    "en": "To record someone's name on a list as the person responsible for a task or activity.",
+    "vi": "Ghi tên ai đó phụ trách một đầu việc hoặc tham gia một suất.",
+    "upgrade": {
+     "basic": "Write my name as the person who will bring drinks.",
+     "better": "You can put me down for bringing snacks and booking the badminton court."
+    },
+    "ex": "Go ahead and put me down for the morning shift on Saturday.",
+    "exVi": "Cứ ghi tên mình vào ca sáng thứ Bảy đi nhé.",
+    "pron": "PUT me DOWN for (thay 'someone' bằng đại từ đọc nhẹ)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "lose track of",
+    "core": "lose track",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˌluːz ˈtræk əv/",
+    "en": "To fail to stay aware of details, time, or where something is in a conversation.",
+    "vi": "Mất dấu, không còn theo kịp (thời gian, chi tiết, mạch nói).",
+    "upgrade": {
+     "basic": "I forgot which version we are using.",
+     "better": "With five different chat groups, it's easy to lose track of the latest quote."
+    },
+    "ex": "I got so absorbed in cleaning the Excel file that I completely lost track of time.",
+    "exVi": "Mình mải mê làm sạch file Excel tới mức quên khuấy cả giờ giấc.",
+    "pron": "LOSE TRACK‿of (nối /k/ của 'track' sang 'of')",
+    "context": "Khi tin nhắn hoặc cuộc họp quá dài khiến người nghe mất dấu ý chính"
+   },
+   {
+    "phrase": "get straight to the point",
+    "core": "straight to the point",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ɡet ˌstreɪt tə ðə ˈpɔɪnt/",
+    "en": "To talk directly about the most important matter without wasting time on side stories.",
+    "vi": "Đi thẳng vào trọng tâm, không vòng vo.",
+    "upgrade": {
+     "basic": "Let's talk directly about the main issue.",
+     "better": "Since everyone is short on time, let's get straight to the point on Q3 supplier targets."
+    },
+    "ex": "I love working with her because she always gets straight to the point in voice notes.",
+    "exVi": "Mình rất thích làm việc với chị ấy vì trong tin nhắn thoại chị luôn đi thẳng vào trọng tâm.",
+    "pron": "get STRAIGHT to the POINT (nhấn 'straight' và 'point')",
+    "context": "Khi kéo cuộc trao đổi quay thẳng vào trọng tâm"
+   },
+   {
+    "phrase": "pass the baton to",
+    "core": "pass the baton",
+    "bucket": "work",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌpɑːs ðə ˈbætɒn tuː/",
+    "en": "To hand over responsibility for a task or project smoothly to another person.",
+    "vi": "Chuyển giao gậy tiếp sức, bàn giao đầu việc sang người phụ trách mới.",
+    "upgrade": {
+     "basic": "I will give this project to another colleague.",
+     "better": "Once the contract is signed, Sourcing passes the baton to Operations."
+    },
+    "ex": "Before going on leave, Minh passed the baton to Lan for all import follow-ups.",
+    "exVi": "Trước khi nghỉ phép, Minh đã bàn giao toàn bộ phần theo dõi hàng nhập cho Lan.",
+    "pron": "PASS the BATon to (nhấn âm tiết đầu 'BAT')",
+    "context": "Khi bàn giao đầu việc sang một người phụ trách khác"
+   },
+   {
+    "phrase": "long story short",
+    "core": "long story short",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/ˌlɒŋ stɔːri ˈʃɔːt/",
+    "en": "Used to skip unnecessary background details and jump straight to the outcome.",
+    "vi": "Nói ngắn gọn lại thì, tóm tắt câu chuyện dài thành một câu là.",
+    "upgrade": {
+     "basic": "To make a long story shorter, we changed vendors.",
+     "better": "Long story short, our backup vendor saved the shipment with an overnight delivery."
+    },
+    "ex": "Long story short, the homestay double-booked us so we switched to a hotel near the market.",
+    "exVi": "Nói gọn lại là homestay bị trùng lịch nên tụi mình đổi sang khách sạn gần chợ.",
+    "pron": "LONG STOry SHORT (nhấn rõ 'long' và 'short')",
+    "context": "Khi rút gọn câu chuyện dài thành kết luận cuối cùng"
+   },
+   {
+    "phrase": "sort out the logistics",
+    "core": "sort out",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ˌsɔːt ˈaʊt ðə ləˈdʒɪstɪks/",
+    "en": "To organize the practical arrangements for an event, trip, or shipment.",
+    "vi": "Thu xếp ổn thỏa các khâu hậu cần, đi lại, tổ chức.",
+    "upgrade": {
+     "basic": "We need to arrange the transport and rooms.",
+     "better": "Once everyone confirms their dates, I'll sort out the logistics for the team trip."
+    },
+    "ex": "My sister sorted out all the logistics for our parents' anniversary dinner.",
+    "exVi": "Chị gái mình đã lo liệu gọn gàng mọi khâu hậu cần cho bữa tiệc kỷ niệm của bố mẹ.",
+    "pron": "SORT‿OUT the loGIStics (nối /t/ sang 'out', nhấn âm 'GIS')",
+    "context": "Khi lo liệu các khâu hậu cần cho chuyến đi hoặc sự kiện"
+   }
+  ],
+  "listenTraps": [
+   "Bẫy tự rút lại ý giữa câu (Baseline & Friction): Cả Vy ('wait no, let's check flights first—actually flights are pricey, stick with the limo van!') và Rachel ('I almost want to cancel... wait—we can't afford a stockout') đều dùng từ 'wait' / 'actually' để đảo ngược quyết định vừa nói. Người nghe cần bám vào vế SAU từ đảo chiều.",
+   "Bẫy cụm động từ ẩn trong dòng kể (Curveball): Câu 'we're burning through medium mailers fast' đọc nhanh cụm 'burning through' (/ˈbɜːnɪŋ θruː/) nghĩa là đang dùng cạn rất nhanh, chứ không liên quan tới cháy nổ.",
+   "Bẫy rút gọn câu mệnh lệnh (Curveball): Khi Hoàng nói 'Wait—scratch that!', cụm 'scratch that' (/skrætʃ ðæt/) là khẩu ngữ công sở bản xứ nghĩa là 'bỏ ngay ý vừa nói đi', đòi hỏi người nghe phải lập tức xóa phương án phân công cũ."
+  ],
+  "questions": [
+   "Trong biến thể Baseline, Khoa đã chắt lọc ra 2 quyết định cuối cùng và phân công thế nào cho chuyến Đà Lạt? (Đặt villa chị họ Vy và đi xe limousine; Vy chuyển cọc villa trước 10h sáng mai, Khoa đặt xe trước 6h tối nay, Minh gom tiền cọc trước 9h tối nay.)",
+   "Trong biến thể Friction, dù Rachel rất bực Bao bì Đồng Nai nhưng quyết định thực tế cuối cùng là gì? (Vẫn giữ họ làm thùng trơn bên trong để tránh đứt hàng trước Tết, đồng thời gửi RFQ cho 2 nhà cung cấp dự phòng cho thùng in thương hiệu bên ngoài.)",
+   "Trong biến thể Curveball, rủi ro nào suýt xảy ra nếu Khoa không kiểm tra lại người phụ trách với Hoàng? (Sẽ bị đặt trùng gấp đôi 5.000 hộp cỡ vừa vì Hoàng đã bàn giao mảng bao bì sang cho chị Trang từ sáng mà quên báo.)"
+  ]
+ },
+ {
+  "code": "E16",
+  "area": "Phản xạ",
+  "topic": "Điều phối & tìm điểm chung khi bất đồng",
+  "titleVi": "Lắng nghe hai luồng ý kiến trái chiều: trung hòa và kéo về điểm chung",
+  "titleEn": "Bridging Opposing Views & Finding Common Ground",
+  "level": "B2",
+  "format": "multiparty",
+  "register": "Formal",
+  "goal": "Lắng nghe hai người tranh luận trái chiều mà không đứng hẳn về một phía, ghi nhận giá trị hợp lý của cả hai rồi đề xuất điểm chung khả thi.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Ba bạn thuê chung căn hộ TP.HCM: tự chia lịch dọn hay thuê giúp việc theo tuần",
+    "setting": "Khang, Trang và Huy thuê chung một căn hộ 3 phòng ngủ ở Quận Bình Thạnh. Cuối tuần họ tranh luận khá căng về việc có nên thuê dịch vụ dọn nhà theo giờ mỗi tuần hay không.",
+    "tension": "Khang ưu tiên tiết kiệm thời gian sau giờ làm muộn, còn Trang muốn giữ chặt chi phí sinh hoạt; không khí bắt đầu căng.",
+    "lines": [
+     {
+      "sp": "Khang",
+      "role": "Bạn cùng nhà (ủng hộ thuê dọn dẹp)",
+      "text": "Honestly, I'm working until eight most nights—paying two hundred thousand each week for a cleaner is totally worth it so we aren't arguing over the kitchen sink every Sunday.",
+      "vi": "Thật lòng thì hầu hết tối nào tớ cũng làm tới tám giờ—bỏ hai trăm nghìn mỗi tuần thuê người dọn cực kỳ đáng để tụi mình khỏi cãi nhau chuyện bồn rửa bát mỗi Chủ nhật."
+     },
+     {
+      "sp": "Trang",
+      "role": "Bạn cùng nhà (muốn tự dọn tiết kiệm)",
+      "text": "Two hundred thousand a week is eight hundred thousand a month, Khang! That's a big jump for my budget, and wiping down a counter takes fifteen minutes if everyone actually sticks to the roster.",
+      "vi": "Hai trăm nghìn một tuần là tám trăm nghìn một tháng đấy Khang ơi! Khoản đó đội ngân sách của tớ lên nhiều lắm, mà lau cái bếp chỉ mất mười lăm phút nếu ai cũng chịu làm đúng lịch."
+     },
+     {
+      "sp": "Huy",
+      "role": "Bạn cùng nhà (người học — điều phối)",
+      "text": "To be fair to both sides, I can see where you're both coming from. Khang wants our weekends stress-free after long shifts, and Trang doesn't want fixed costs creeping up—so we actually share the same goal of a clean flat without friction.",
+      "vi": "Công bằng cho cả hai bên thì tớ hiểu góc nhìn của cả hai cậu. Khang muốn cuối tuần đỡ mệt sau mấy ngày làm muộn, còn Trang không muốn chi phí cố định phình to—vậy thực ra tụi mình có chung mục tiêu là nhà sạch mà không cãi vã."
+     },
+     {
+      "sp": "Khang",
+      "role": "Bạn cùng nhà (ủng hộ thuê dọn dẹp)",
+      "text": "Sure, we all want a clean place, I just don't think a strict weekly roster works when my deadlines blow up.",
+      "vi": "Ừ thì ai chẳng muốn nhà sạch, chỉ là tớ không nghĩ chia lịch cứng mỗi tuần khả thi lúc công việc của tớ dồn đột xuất."
+     },
+     {
+      "sp": "Huy",
+      "role": "Bạn cùng nhà (người học — điều phối)",
+      "text": "What if we meet halfway and strike a balance between cost and effort? We each handle quick ten-minute tidy-ups on weekdays, then split a deep-clean service just once a month—that cuts the bill by seventy-five percent.",
+      "vi": "Hay tụi mình nhượng bộ nhau một nửa để cân bằng giữa chi phí và công sức nhé? Ngày thường mỗi đứa dọn nhanh mười phút, rồi góp tiền thuê tổng vệ sinh đúng một lần mỗi tháng—như vậy giảm được bảy mươi lăm phần trăm chi phí."
+     },
+     {
+      "sp": "Trang",
+      "role": "Bạn cùng nhà (muốn tự dọn tiết kiệm)",
+      "text": "Once a month? That's roughly seventy thousand each—I can live with that, as long as dishes don't pile up overnight.",
+      "vi": "Một tháng một lần á? Tính ra mỗi người khoảng bảy mươi nghìn—mức đó tớ chịu được, miễn là chén bát không để chất đống qua đêm."
+     },
+     {
+      "sp": "Khang",
+      "role": "Bạn cùng nhà (ủng hộ thuê dọn dẹp)",
+      "text": "Deal. That bridges the gap nicely—I'll book the first deep clean for next Saturday.",
+      "vi": "Chốt luôn. Cách này nối gọn khoảng cách hai bên rồi—để tớ đặt lịch tổng vệ sinh đầu tiên vào thứ Bảy tuần sau."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Họp Thu mua và Sản xuất tại Bình Dương: giữ NCC cũ tăng giá hay đổi NCC mới giá rẻ",
+    "setting": "Cuộc họp nội bộ tại nhà máy ở KCN VSIP Bình Dương giữa Marcus (Quản lý sản xuất), Phương (Kiểm soát chi phí) và Huy (Chuyên viên Thu mua điều phối).",
+    "tension": "Marcus lo đứt chuyền sản xuất nếu đổi nguyên liệu, còn Phương kiên quyết không duyệt mức tăng giá 9% của nhà cung cấp hiện tại; cả hai bắt đầu ngắt lời nhau gay gắt.",
+    "lines": [
+     {
+      "sp": "Marcus",
+      "role": "Quản lý Sản xuất (ưu tiên chất lượng & ổn định)",
+      "text": "Look, Phương, if we switch resin suppliers mid-quarter just to save a few percent, one bad batch will halt Line 2 and cost us ten times more. We have to accept the nine percent increase and move on!",
+      "vi": "Nghe này Phương, nếu ta đổi nhà cung cấp hạt nhựa giữa quý chỉ để tiết kiệm vài phần trăm, chỉ cần một mẻ lỗi là dừng chuyền 2 và thiệt hại gấp mười lần. Ta buộc phải chấp nhận mức tăng chín phần trăm rồi làm tiếp thôi!"
+     },
+     {
+      "sp": "Phương",
+      "role": "Chuyên viên Kiểm soát chi phí (ưu tiên ngân sách)",
+      "text": "That's easy to say when you don't defend the variance to HQ, Marcus! Nine percent blows past our Q4 cap, and the new vendor in Long An passed initial lab checks at seven percent below our old rate.",
+      "vi": "Anh nói thì dễ vì anh không phải giải trình phần vượt định mức với trụ sở chính, Marcus à! Tăng chín phần trăm là vỡ trần quý 4, trong khi nhà cung cấp mới ở Long An đã qua kiểm tra phòng thí nghiệm bước đầu với giá thấp hơn bảy phần trăm so với giá cũ."
+     },
+     {
+      "sp": "Huy",
+      "role": "Chuyên viên Thu mua (người học — trung hòa)",
+      "text": "Let's pause for a second—to be fair to both sides, you're actually protecting the same thing: our total Q4 margin. Marcus needs zero line stoppages, and Phương needs unit costs back inside budget. Let's weigh the trade-offs instead of treating this as all-or-nothing.",
+      "vi": "Mình dừng một chút nhé—công bằng cho cả hai phía thì anh chị thực chất đang bảo vệ cùng một thứ: biên lợi nhuận quý 4 của nhà máy. Anh Marcus cần tuyệt đối không dừng chuyền, còn chị Phương cần đơn giá quay về trong ngân sách. Ta cùng cân nhắc các đánh đổi thay vì coi đây là chuyện được ăn cả ngã về không."
+     },
+     {
+      "sp": "Marcus",
+      "role": "Quản lý Sản xuất (ưu tiên chất lượng & ổn định)",
+      "text": "Fair enough, Huy, but lab checks aren't real production runs. How do we bridge the gap without gambling on Line 2?",
+      "vi": "Nghe cũng hợp lý đấy Huy, nhưng kiểm tra phòng thí nghiệm không giống chạy chuyền thật. Làm sao ta thu hẹp khoảng cách mà không đánh cược với chuyền 2?"
+     },
+     {
+      "sp": "Huy",
+      "role": "Chuyên viên Thu mua (người học — trung hòa)",
+      "text": "Here's a way to find common ground: we keep eighty percent volume with our incumbent for sixty days, while running a controlled twenty percent trial with the Long An vendor on non-urgent SKUs. That also gives me leverage to push our old supplier down from nine percent to four.",
+      "vi": "Đây là cách để ta tìm điểm chung: mình giữ tám mươi phần trăm sản lượng cho nhà cung cấp hiện tại trong sáu mươi ngày, đồng thời chạy thử có kiểm soát hai mươi phần trăm với nhà cung cấp Long An trên các mã hàng không gấp. Cách đó cũng cho em đòn bẩy ép nhà cung cấp cũ hạ mức tăng từ chín phần trăm xuống bốn phần trăm."
+     },
+     {
+      "sp": "Phương",
+      "role": "Chuyên viên Kiểm soát chi phí (ưu tiên ngân sách)",
+      "text": "If the blended cost stays within two percent of budget, Finance can sign off on a sixty-day transition.",
+      "vi": "Nếu chi phí bình quân giữ trong biên độ hai phần trăm so với ngân sách, phòng Tài chính có thể ký duyệt giai đoạn chuyển tiếp sáu mươi ngày."
+     },
+     {
+      "sp": "Marcus",
+      "role": "Quản lý Sản xuất (ưu tiên chất lượng & ổn định)",
+      "text": "And keeping trials off peak SKUs protects my line. Alright, Huy—draft the split plan and let's review it tomorrow.",
+      "vi": "Và tách hàng chạy thử khỏi các mã cao điểm sẽ bảo vệ chuyền của anh. Được rồi Huy—em soạn phương án chia tỷ lệ rồi mai mình duyệt."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Chọn tuyến tàu xuất từ Cát Lái: chạy thẳng nhanh hay chuyển tải rẻ — và cú twist điều khoản phạt",
+    "setting": "Cuộc gọi ba bên giữa Bảo (Phụ trách Xuất nhập khẩu), Elena (Giám đốc tài chính bên đối tác nhập khẩu châu Âu) và Huy (Điều phối Chuỗi cung ứng) để chốt tuyến tàu đi Rotterdam.",
+    "tension": "Bảo muốn đi tuyến chạy thẳng đắt hơn 450 USD/cont để kịp lịch kho, còn Elena kiên quyết chọn tuyến chuyển tải qua Singapore để tiết kiệm cước.",
+    "twist": "Giữa cuộc tranh luận, Elena buột miệng tiết lộ hợp đồng với chuỗi siêu thị bán lẻ bên họ có điều khoản phạt trễ hàng 2% giá trị lô hàng mỗi tuần—lớn hơn rất nhiều so với khoản tiết kiệm tiền cước.",
+    "lines": [
+     {
+      "sp": "Bảo",
+      "role": "Phụ trách Xuất nhập khẩu",
+      "text": "Elena, the direct sailing from Cat Lai gets your goods to Rotterdam in twenty-seven days. Transshipment via Singapore is four hundred fifty dollars cheaper per container, sure, but one missed feeder connection costs us a full week.",
+      "vi": "Elena ơi, chuyến tàu chạy thẳng từ Cát Lái đưa hàng tới Rotterdam trong hai mươi bảy ngày. Chuyển tải qua Singapore đúng là rẻ hơn bốn trăm năm mươi đô mỗi container, nhưng chỉ cần lỡ một chuyến tàu trung chuyển là mình mất đứt cả tuần."
+     },
+     {
+      "sp": "Elena",
+      "role": "Giám đốc Tài chính bên mua",
+      "text": "I understand the delay risk, Bảo, yet across four containers that's eighteen hundred dollars straight off our freight spend. My board is scrutinizing every shipping invoice this quarter.",
+      "vi": "Tôi hiểu rủi ro trễ chuyến, Bảo ạ, nhưng tính trên bốn container thì khoản đó tiết kiệm thẳng một nghìn tám trăm đô chi phí cước. Ban giám đốc bên tôi quý này soi kỹ từng hóa đơn vận chuyển."
+     },
+     {
+      "sp": "Huy",
+      "role": "Điều phối Chuỗi cung ứng (người học — trung hòa)",
+      "text": "I can see where you're both coming from—we need to strike a balance between freight savings and delivery certainty. Elena, just so we weigh the trade-offs accurately, what happens on your side if the cargo arrives seven days late?",
+      "vi": "Em hiểu góc nhìn của cả hai anh chị—mình cần cân bằng giữa tiết kiệm cước và độ chắc chắn giao hàng. Chị Elena ơi, để ta cân nhắc thiệt hơn cho chính xác, bên chị sẽ gặp hệ quả gì nếu lô hàng cập cảng trễ bảy ngày ạ?"
+     },
+     {
+      "sp": "Elena",
+      "role": "Giám đốc Tài chính bên mua",
+      "text": "Well, honestly... our retail buyer charges a two percent late-delivery penalty per week, which would be around three thousand two hundred dollars on this shipment—though only on the seasonal lines.",
+      "vi": "Ừm, nói thật thì... chuỗi bán lẻ mua hàng bên tôi áp mức phạt giao trễ hai phần trăm mỗi tuần, tính trên lô này rơi vào khoảng ba nghìn hai trăm đô—tuy nhiên chỉ áp dụng cho các mã hàng theo mùa thôi."
+     },
+     {
+      "sp": "Bảo",
+      "role": "Phụ trách Xuất nhập khẩu",
+      "text": "See! One missed connection wipes out the freight saving almost twice over!",
+      "vi": "Thấy chưa! Lỡ một chuyến nối tàu là bay sạch khoản tiết kiệm cước, thậm chí lỗ gần gấp đôi!"
+     },
+     {
+      "sp": "Huy",
+      "role": "Điều phối Chuỗi cung ứng (người học — trung hòa)",
+      "text": "Hold on—that detail actually helps us find common ground right away. Since only two containers carry penalty-sensitive seasonal lines, let's put those two on the direct sailing and send the two core stock containers via transshipment. We protect the three-thousand-dollar penalty risk and still save Elena nine hundred dollars.",
+      "vi": "Khoan đã—chi tiết đó thực ra giúp hai bên tìm được điểm chung ngay lập tức. Vì chỉ có hai container chở mã hàng mùa vụ chịu phạt trễ, mình đưa hai cont đó đi tàu chạy thẳng và cho hai cont hàng tồn kho tiêu chuẩn đi tuyến chuyển tải. Ta vừa chặn được rủi ro phạt hơn ba nghìn đô vừa giúp chị Elena tiết kiệm chín trăm đô."
+     },
+     {
+      "sp": "Elena",
+      "role": "Giám đốc Tài chính bên mua",
+      "text": "That's a brilliant way to meet halfway, Huy—I can easily justify nine hundred dollars saved plus zero penalty exposure to my board.",
+      "vi": "Cách nhượng bộ dung hòa đó quá thông minh, Huy ạ—tôi có thể dễ dàng giải trình với ban giám đốc chuyện vừa tiết kiệm chín trăm đô vừa triệt tiêu rủi ro bị phạt."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Hai nhân vật có quan điểm đối lập trong cùng cuộc họp (Sản xuất vs Kiểm soát chi phí)",
+   "userRole": "Chuyên viên Thu mua điều phối cuộc họp để hạ nhiệt và chốt phương án dung hòa",
+   "brief": "Hai đồng nghiệp cấp trên đang tranh luận gay gắt: Marcus (Sản xuất) muốn chấp nhận mức tăng giá 9% của nhà cung cấp cũ để tránh dừng chuyền, còn Phương (Tài chính) muốn đổi ngay sang nhà cung cấp mới giá rẻ hơn 7%. Bạn cần lắng nghe cả hai, ghi nhận điểm hợp lý của từng phía, chỉ ra mục tiêu chung và đề xuất phương án chia tỷ lệ khả thi.",
+   "opening": "Marcus: We cannot switch suppliers mid-quarter and risk halting Line 2—just approve the nine percent hike!\nPhương: Absolutely not, Marcus! Nine percent blows our budget when the Long An vendor is seven percent cheaper!",
+   "hiddenConstraints": [
+    "Baseline: Nếu người học đứng hẳn về phía Marcus hoặc Phương ngay lập tức, bên còn lại sẽ phản ứng gay gắt hơn và từ chối hợp tác.",
+    "Friction: Hai vai AI sẽ ngắt lời nhau ít nhất một lần và yêu cầu người học đứng ra chọn một trong hai; người học phải kéo cuộc họp về mục tiêu chung (tổng lợi nhuận / tổng chi phí) thay vì chọn cực đoan.",
+    "Curveball: Giữa cuộc họp, Phương tiết lộ ngân sách chỉ cho phép vượt trần tối đa 2% trong giai đoạn chuyển tiếp 60 ngày, buộc người học tính nhanh phương án chia sản lượng (ví dụ 80/20) kèm đàm phán hạ giá NCC cũ."
+   ],
+   "mustUse": [
+    "see where someone is coming from",
+    "find common ground",
+    "strike a balance between"
+   ],
+   "successCriteria": "Giữ thái độ trung lập tôn trọng cả hai phía, tóm được mối lo cốt lõi của từng người, chỉ ra mục tiêu chung và chốt được một giải pháp dung hòa khiến cả hai cùng gật đầu.",
+   "aiRoles": [
+    {
+     "name": "Marcus (Quản lý Sản xuất)",
+     "stance": "Ưu tiên tuyệt đối sự ổn định chất lượng và không dừng chuyền; sẵn sàng chấp nhận tăng giá 9% của nhà cung cấp quen thay vì mạo hiểm thử nhà cung cấp mới."
+    },
+    {
+     "name": "Phương (Chuyên viên Kiểm soát chi phí)",
+     "stance": "Kiên quyết giữ ngân sách quý 4 không vượt trần; muốn chuyển sang nhà cung cấp mới ở Long An rẻ hơn 7% đã qua kiểm tra phòng thí nghiệm."
+    }
+   ]
+  },
+  "formatTask": {
+   "instructions": "Trong phiên đóng vai 3 bên, hai vai AI sẽ lần lượt tung ra 4 tình tiết dưới đây. Hãy chuẩn bị cách lắng nghe, ghi nhận và kéo hai bên về điểm chung cho từng tình tiết.",
+   "items": [
+    "Tình tiết 1 — Hai bên mở màn gay gắt: Marcus nhấn mạnh rủi ro dừng chuyền tốn gấp 10 lần; Phương phản pháo rằng Marcus không phải giải trình vượt ngân sách với trụ sở chính.",
+    "Tình tiết 2 — Cả hai ép bạn chọn phe: một bên hỏi thẳng 'So whose side are you on here?' để thử khả năng giữ trung lập của bạn.",
+    "Tình tiết 3 — Phản bác giải pháp chung chung: nếu bạn chỉ nói 'let's test the new supplier', Marcus sẽ chất vấn độ tin cậy giữa kiểm tra phòng lab với chạy chuyền thật.",
+    "Tình tiết 4 — Điều kiện trần ngân sách bất ngờ: Phương đưa ra giới hạn tối đa +2% trong 60 ngày, đòi hỏi bạn chốt tỷ lệ chia đơn hàng cụ thể (vd 80/20) để vừa an toàn chuyền vừa đạt chuẩn tài chính."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "find common ground",
+    "core": "common ground",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/faɪnd ˌkɒmən ˈɡraʊnd/",
+    "en": "To identify shared interests, goals, or points of agreement between people who disagree.",
+    "vi": "Tìm được tiếng nói chung, điểm đồng thuận giữa hai phía.",
+    "upgrade": {
+     "basic": "We need to find something we both agree on.",
+     "better": "Even with different priorities, both departments can find common ground on lead time."
+    },
+    "ex": "My parents and I finally found common ground on choosing a university close to home.",
+    "exVi": "Bố mẹ và mình cuối cùng cũng tìm được điểm chung trong việc chọn trường đại học gần nhà.",
+    "pron": "find COMmon GROUND (nhấn 'common' và 'ground')"
+   },
+   {
+    "phrase": "meet halfway",
+    "core": "meet halfway",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌmiːt hɑːfˈweɪ/",
+    "en": "To reach a compromise where both sides give up part of what they originally wanted.",
+    "vi": "Nhượng bộ nhau một nửa, thỏa hiệp công bằng giữa hai bên.",
+    "upgrade": {
+     "basic": "Both sides can compromise a little bit.",
+     "better": "They asked for net 60 and we wanted net 30, so we agreed to meet halfway at net 45."
+    },
+    "ex": "If you cover the airport taxi, I'll meet you halfway and pay for dinner.",
+    "exVi": "Nếu cậu trả tiền taxi ra sân bay thì tớ chia đôi gánh nặng bằng cách mời bữa tối nhé.",
+    "pron": "MEET halfWAY (nhấn 'meet' và âm tiết 'WAY')"
+   },
+   {
+    "phrase": "see where someone is coming from",
+    "core": "coming from",
+    "bucket": "daily",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ˌsiː weə ˈsʌmwʌn ɪz ˈkʌmɪŋ frɒm/",
+    "en": "To understand why another person has a particular opinion or feeling, even if you partly disagree.",
+    "vi": "Hiểu được góc nhìn và lý do của đối phương.",
+    "upgrade": {
+     "basic": "I understand your reason.",
+     "better": "I see where you're coming from on quality risk, though budget is just as tight."
+    },
+    "ex": "I didn't agree at first, but after hearing her schedule I could see where she was coming from.",
+    "exVi": "Lúc đầu mình không đồng ý đâu, nhưng nghe lịch trình của cô ấy xong thì mình hiểu góc nhìn của cô ấy.",
+    "pron": "SEE where‿you're COMing from ('from' đọc nhẹ /frəm/ ở giữa câu)"
+   },
+   {
+    "phrase": "strike a balance between",
+    "core": "strike a balance",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌstraɪk ə ˈbæləns bɪˈtwiːn/",
+    "en": "To achieve a fair and practical compromise between two competing priorities.",
+    "vi": "Đạt được sự cân bằng hợp lý giữa hai mục tiêu cạnh tranh.",
+    "upgrade": {
+     "basic": "We must balance low price and good quality.",
+     "better": "Good buyers always strike a balance between cost savings and supply security."
+    },
+    "ex": "Remote teams have to strike a balance between quick chats and deep focused work.",
+    "exVi": "Các nhóm làm việc từ xa phải cân bằng giữa trao đổi nhanh và thời gian làm việc tập trung sâu.",
+    "pron": "STRIKE‿a BALance between (nối /k/ sang 'a')"
+   },
+   {
+    "phrase": "bridge the gap",
+    "core": "bridge the gap",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌbrɪdʒ ðə ˈɡæp/",
+    "en": "To reduce or connect the difference between two opposing views, figures, or positions.",
+    "vi": "Thu hẹp khoảng cách, nối lại chênh lệch giữa hai phía.",
+    "upgrade": {
+     "basic": "This idea reduces the difference between us.",
+     "better": "A phased rollout can bridge the gap between Finance's cap and Operations' timeline."
+    },
+    "ex": "Offering a quarterly volume rebate helped bridge the gap between our target price and their quote.",
+    "exVi": "Đề xuất chiết khấu sản lượng theo quý đã giúp thu hẹp khoảng cách giữa giá mục tiêu của ta và báo giá của họ.",
+    "pron": "BRIDGE the GAP (nhấn rõ 'bridge' và 'gap')"
+   },
+   {
+    "phrase": "to be fair to both sides",
+    "core": "to be fair",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/tə bi ˈfeə tə bəʊθ ˈsaɪdz/",
+    "en": "Used to signal an impartial, balanced view that gives credit to each perspective.",
+    "vi": "Công bằng mà nói cho cả hai bên thì...",
+    "upgrade": {
+     "basic": "Actually, both of you are partly right.",
+     "better": "To be fair to both sides, the original spec sheet left out the testing timeline."
+    },
+    "ex": "To be fair to both sides, neither team knew the port fee would rise overnight.",
+    "exVi": "Công bằng cho cả hai bên thì không đội nào biết trước phí cảng sẽ tăng ngay trong đêm.",
+    "pron": "to be FAIR to BOTH SIDES ('to' đọc nhẹ /tə/)"
+   },
+   {
+    "phrase": "weigh the trade-offs",
+    "core": "trade-offs",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌweɪ ðə ˈtreɪd ɒfs/",
+    "en": "To carefully evaluate what you gain versus what you give up with each option.",
+    "vi": "Cân nhắc các sự đánh đổi (được gì và mất gì).",
+    "upgrade": {
+     "basic": "Let's compare what we lose and win.",
+     "better": "Before choosing sea or air freight, we need to weigh the trade-offs on shelf life."
+    },
+    "ex": "The committee spent an hour weighing the trade-offs of opening a second warehouse in Da Nang.",
+    "exVi": "Ban lãnh đạo dành một tiếng để cân nhắc các sự đánh đổi khi mở thêm kho thứ hai ở Đà Nẵng.",
+    "pron": "WEIGH the TRADE-offs (nhấn 'weigh' và 'trade')"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "take a step back",
+    "core": "step back",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˌteɪk ə step ˈbæk/",
+    "en": "To pause and look at a situation calmly from a wider perspective.",
+    "vi": "Lùi lại một bước để nhìn toàn cảnh một cách bình tĩnh.",
+    "upgrade": {
+     "basic": "Let's stop arguing and think calmly.",
+     "better": "Let's take a step back and look at what the customer actually needs this Friday."
+    },
+    "ex": "When negotiations stall, taking a step back for ten minutes often clears the air.",
+    "exVi": "Khi đàm phán bị bế tắc, lùi lại nghỉ mười phút thường giúp giải tỏa bầu không khí.",
+    "pron": "take‿a STEP BACK (nối /k/ sang 'a', nhấn 'step back')",
+    "context": "Khi cuộc tranh luận nóng lên và cần lùi lại nhìn toàn cảnh"
+   },
+   {
+    "phrase": "talk past each other",
+    "core": "talk past",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌtɔːk ˈpɑːst iːtʃ ˈʌðə(r)/",
+    "en": "When two people argue without truly listening or addressing the same underlying point.",
+    "vi": "Ông nói gà bà nói vịt, nói lướt qua nhau mà không thực sự nghe nhau.",
+    "upgrade": {
+     "basic": "You two are not listening to each other.",
+     "better": "I think we're talking past each other—you're quoting FOB while I'm looking at CIF."
+    },
+    "ex": "Halfway through the call we realised we were talking past each other about two different orders.",
+    "exVi": "Đi nửa cuộc gọi tụi mình mới nhận ra cả hai đang nói lệch pha về hai đơn hàng khác nhau.",
+    "pron": "TALK PAST‿each‿Other (nối /t/ sang 'each' và /tʃ/ sang 'other')",
+    "context": "Khi hai bên nói liên tục nhưng không thực sự nghe ý của nhau"
+   },
+   {
+    "phrase": "reach a middle ground",
+    "core": "middle ground",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌriːtʃ ə ˈmɪdl ɡraʊnd/",
+    "en": "To arrive at an acceptable compromise positioned between two extreme demands.",
+    "vi": "Đạt được phương án trung dung giữa hai đòi hỏi đối lập.",
+    "upgrade": {
+     "basic": "We found a middle solution.",
+     "better": "After two rounds of talks, Procurement and Legal reached a middle ground on liability caps."
+    },
+    "ex": "Both unions and management hope to reach a middle ground before the peak season starts.",
+    "exVi": "Cả công đoàn lẫn ban quản lý đều hy vọng đạt được phương án trung dung trước mùa cao điểm.",
+    "pron": "REACH‿a MIDdle GROUND (nối /tʃ/ sang 'a')",
+    "context": "Khi hai bộ phận chốt phương án dung hòa lợi ích"
+   },
+   {
+    "phrase": "that being said",
+    "core": "being said",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Formal",
+    "ipa": "/ˌðæt biːɪŋ ˈsed/",
+    "en": "Used to acknowledge the previous point before introducing a balancing contrast or condition.",
+    "vi": "Nói vậy nhưng, tuy đã thừa nhận điều đó thì vẫn cần lưu ý rằng.",
+    "upgrade": {
+     "basic": "However, we still need to check the cost.",
+     "better": "Their quality record is spotless; that being said, we still need a backup vendor."
+    },
+    "ex": "The new software is pricey; that being said, it cuts manual reporting time in half.",
+    "exVi": "Phần mềm mới khá đắt; nói vậy nhưng nó cắt giảm một nửa thời gian làm báo cáo thủ công.",
+    "pron": "that BEing SAID (nhấn mạnh 'said' và nghỉ nhẹ trước vế sau)",
+    "context": "Khi thừa nhận quan điểm trước đó rồi khéo léo đưa ra điểm cân bằng"
+   },
+   {
+    "phrase": "cool things down",
+    "core": "cool things down",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ˌkuːl θɪŋz ˈdaʊn/",
+    "en": "To make a tense or heated argument calmer and less emotional.",
+    "vi": "Hạ nhiệt căng thẳng, làm dịu bầu không khí.",
+    "upgrade": {
+     "basic": "Let's make everyone less angry.",
+     "better": "A quick coffee break helped cool things down before we revisited the pricing."
+    },
+    "ex": "Her calm joke right in the middle of the debate instantly cooled things down.",
+    "exVi": "Câu đùa nhẹ nhàng của cô ấy ngay giữa cuộc tranh cãi lập tức làm dịu bầu không khí.",
+    "pron": "COOL things DOWN (nhấn 'cool' và 'down')",
+    "context": "Khi làm dịu không khí căng thẳng giữa bạn bè hoặc đồng nghiệp"
+   }
+  ],
+  "listenTraps": [
+   "Bẫy sắc thái công kích cá nhân (Friction): Câu của Phương 'That's easy to say when you don't defend the variance to HQ!' mang giọng châm chọc khá gắt, nhấn mạnh vào 'EASy' và 'YOU'. Người điều phối cần tách bỏ thái độ gắt đó để chỉ lấy thông tin lõi: 'áp lực giải trình ngân sách với trụ sở chính'.",
+   "Bẫy chi tiết hé lộ sau tiếng ngập ngừng (Curveball): Khi Elena nói 'Well, honestly... our retail buyer charges a two percent late-delivery penalty... though only on the seasonal lines', mấu chốt giải quyết xung đột nằm ngay ở vế phụ 'only on the seasonal lines' sau từ 'though' đọc nhỏ và nhanh.",
+   "Bẫy nối âm cụm điều kiện (Baseline): Câu 'I can live with that, as long as dishes don't pile up overnight' nối rất nhanh đoạn 'as long as' (/əz ˈlɒŋ əz/) và 'pile up overnight' (/paɪl ʌp əʊvəˈnaɪt/). Nghe cụm 'live with that' nghĩa là 'chấp nhận được', không phải nghĩa đen 'sống chung'."
+  ],
+  "questions": [
+   "Trong biến thể Baseline, phương án dung hòa của Huy giúp ba bạn tiết kiệm bao nhiêu phần trăm tiền dọn dẹp và Trang đặt điều kiện gì? (Giảm 75% chi phí bằng cách thuê tổng vệ sinh 1 lần/tháng thay vì mỗi tuần; Trang yêu cầu không để chén bát chất đống qua đêm.)",
+   "Trong biến thể Friction, kế hoạch chia tỷ lệ 80/20 của Huy mang lại lợi ích kép nào cho cả Sản xuất và Tài chính? (Bảo vệ chuyền sản xuất bằng cách giữ 80% ở NCC cũ và chỉ chạy thử 20% trên mã không gấp, đồng thời tạo đòn bẩy ép NCC cũ hạ mức tăng giá từ 9% xuống 4%.)",
+   "Trong biến thể Curveball, nhờ thông tin mới nào mà Huy chia được 4 container sang 2 tuyến tàu khác nhau? (Chỉ 2 container chở mã hàng mùa vụ chịu phạt trễ 2%/tuần nên cho đi tàu chạy thẳng, còn 2 container hàng tiêu chuẩn đi tuyến chuyển tải để vẫn tiết kiệm 900 USD.)"
+  ]
+ },
+ {
+  "code": "E17",
+  "area": "Phản xạ",
+  "topic": "Read-back số liệu & đàm phán lịch trình",
+  "titleVi": "Nghe số liệu và lịch đổi liên tục: read-back chuẩn xác khi chốt cước",
+  "titleEn": "Rapid-Fire Figures & Read-Back Confirmation in Freight Booking",
+  "level": "B2+",
+  "format": "negotiation",
+  "register": "Formal",
+  "goal": "Nghe chính xác chuỗi số liệu, ngày giờ và giá cước thay đổi nhanh, thực hiện đọc lại xác nhận (read-back) để bắt lỗi nghe nhầm và thương lượng điều khoản có lợi.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Chốt booking 2 container 40HC xuất từ cảng Cát Lái sang Singapore",
+    "setting": "An gọi cho Kevin, nhân viên kinh doanh của một công ty giao nhận (forwarder) tại TP.HCM, để chốt booking tàu biển tuần tới. Kevin đọc liên tiếp thông số container, giá cước và giờ cắt máng.",
+    "tension": "Các con số 1,450 và 1,540 dễ nghe nhầm qua điện thoại, cộng thêm lịch cắt máng SI/VGM sát nút đòi hỏi An phải read-back kỹ và xin thêm ngày miễn lưu container.",
+    "lines": [
+     {
+      "sp": "Kevin",
+      "role": "Nhân viên kinh doanh Forwarder",
+      "text": "Hi An, space is open on the MV Pacific Star—ETD Cat Lai on Friday the seventeenth, two forty-foot high-cube containers, ocean freight is one thousand four hundred fifty per box, local THC two ten, VGM cut-off Wednesday at fourteen hundred, and standard seven days free detention at destination.",
+      "vi": "Chào An, tàu MV Pacific Star còn chỗ nhé—ngày tàu chạy từ Cát Lái là thứ Sáu ngày mười bảy, hai container bốn mươi feet cao, cước biển một nghìn bốn trăm năm mươi đô mỗi cont, phụ phí THC nội địa hai trăm mười đô, hạn cắt máng VGM mười bốn giờ thứ Tư, và mặc định bảy ngày miễn lưu container tại cảng đích."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Wait a second, let me verify—I want to read those numbers back just to make sure we're on the same page. That's two forty-HC boxes on MV Pacific Star, ETD Friday the seventeenth, ocean freight one-four-five-zero—not one-five-four-zero—plus two hundred ten for local THC, and VGM cut-off Wednesday at two p.m. Correct?",
+      "vi": "Anh chờ em một giây để kiểm tra lại nhé—em muốn đọc lại các con số cho chắc chắn hai bên khớp nhau. Đó là hai cont 40HC trên tàu MV Pacific Star, ETD thứ Sáu ngày mười bảy, cước biển một-bốn-năm-không—chứ không phải một-năm-bốn-không—cộng hai trăm mười đô THC nội địa, và hạn VGM hai giờ chiều thứ Tư. Đúng không anh?"
+     },
+     {
+      "sp": "Kevin",
+      "role": "Nhân viên kinh doanh Forwarder",
+      "text": "Good catch reading digits individually—yes, one-four-five-zero per box. Everything else matches.",
+      "vi": "Em đọc tách từng chữ số kỹ đấy—đúng là một-bốn-năm-không mỗi cont. Mấy thông số khác khớp hết rồi."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Great. Before we lock in the rate, our buyer in Singapore needs extra clearance buffer—could you push free detention from seven days to fourteen, and push back the VGM cut-off to Wednesday at five p.m.?",
+      "vi": "Tuyệt ạ. Trước khi em chốt mức giá này, bên mua ở Singapore cần thêm thời gian đệm thông quan—anh có thể nâng miễn lưu container từ bảy lên mười bốn ngày, và lùi giờ cắt máng VGM sang năm giờ chiều thứ Tư được không?"
+     },
+     {
+      "sp": "Kevin",
+      "role": "Nhân viên kinh doanh Forwarder",
+      "text": "Fourteen days is tough on this carrier, but I can get you ten days free detention and move VGM to four p.m. Wednesday if you confirm the booking today.",
+      "vi": "Mười bốn ngày thì hãng tàu này hơi căng, nhưng anh có thể xin cho em mười ngày miễn lưu và lùi VGM tới bốn giờ chiều thứ Tư nếu em xác nhận booking trong hôm nay."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Ten days free detention and four p.m. Wednesday VGM works for us. Could you send the full booking confirmation so we have it in black and white within the hour?",
+      "vi": "Mười ngày miễn lưu và bốn giờ chiều thứ Tư VGM bên em đồng ý. Anh xác nhận bằng văn bản kèm phiếu booking đầy đủ trong vòng một tiếng để em ký duyệt nhé?"
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Hàng nhập gấp từ Thâm Quyến về Hải Phòng: báo giá nhảy liên tục và bị ép chốt trong 15 phút",
+    "setting": "Sophia, đại lý giao nhận, gọi giục An chốt gấp lô hàng linh kiện nhập từ Thâm Quyến về Hải Phòng vì hãng tàu vừa cập nhật lịch và thêm phụ phí mùa cao điểm.",
+    "tension": "Sophia thúc ép chốt trong 15 phút, đồng thời sửa liên tiếp ngày tàu chạy và phụ phí PSS khiến tổng chi phí tăng vọt nếu An không đọc lại đối chiếu kịp.",
+    "lines": [
+     {
+      "sp": "Sophia",
+      "role": "Đại lý giao nhận (đang ép chốt gấp)",
+      "text": "An, quick heads-up—the Thursday feeder from Shenzhen rolled to Saturday the twenty-fifth, so ETA Hai Phong moves to Tuesday the twenty-eighth, and the carrier just bumped up the peak season surcharge by one eighty per container, meaning total all-in is now nine hundred twenty—I need your green light in fifteen minutes or we lose the slots.",
+      "vi": "An ơi báo gấp—chuyến tàu gom hàng thứ Năm từ Thâm Quyến bị dời sang thứ Bảy ngày hai mươi lăm, nên ETA Hải Phòng lùi sang thứ Ba ngày hai mươi tám, mà hãng tàu vừa tăng phụ phí mùa cao điểm thêm một trăm tám mươi đô mỗi cont, thành ra tổng trọn gói giờ là chín trăm hai mươi đô—em cần duyệt trong mười lăm phút kẻo mất chỗ."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Wait a second, let me verify every single number before I rush anything. Yesterday's quote was seven hundred ten all-in. If they bumped up the fee by one eighty, seven ten plus one eighty is eight ninety—not nine twenty. Where did the extra thirty dollars come from?",
+      "vi": "Chờ một giây để mình kiểm tra từng con số đã nhé, không vội được đâu. Báo giá hôm qua là bảy trăm mười đô trọn gói. Nếu họ tăng phụ phí thêm một trăm tám mươi, thì bảy trăm mười cộng một trăm tám mươi là tám trăm chín mươi—chứ không phải chín trăm hai mươi. Ba mươi đô dư ra ở đâu vậy?"
+     },
+     {
+      "sp": "Sophia",
+      "role": "Đại lý giao nhận (đang ép chốt gấp)",
+      "text": "Oh—my mistake, I accidentally kept the thirty-dollar doc fee that we already included in the base quote. Yes, it's eight hundred ninety all-in, ETD Saturday twenty-fifth, ETA Tuesday twenty-eighth.",
+      "vi": "À—lỗi của mình, mình lỡ cộng đúp ba mươi đô phí chứng từ vốn đã nằm trong giá gốc rồi. Đúng là tám trăm chín mươi đô trọn gói, ETD thứ Bảy hai lăm, ETA thứ Ba hai tám."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Thanks for checking. Even at eight ninety, we're losing two transit days from the rollover. If we lock in the rate right now for three containers, can you waive half of that peak surcharge so we land at eight hundred flat?",
+      "vi": "Cảm ơn bạn đã kiểm tra lại. Kể cả ở mức tám trăm chín mươi, bên mình vẫn mất hai ngày vận chuyển do bị rớt tàu. Nếu mình chốt giá ngay bây giờ cho cả ba container, bạn có thể miễn một nửa phụ phí cao điểm đó để chốt tròn tám trăm đô được không?"
+     },
+     {
+      "sp": "Sophia",
+      "role": "Đại lý giao nhận (đang ép chốt gấp)",
+      "text": "Eight hundred is below my cost, An, especially with peak space this tight. The lowest I can stretch to is eight hundred forty all-in, with guaranteed loading on Saturday's vessel.",
+      "vi": "Tám trăm thì dưới giá vốn của mình rồi An ơi, nhất là lúc chỗ mùa cao điểm căng thế này. Mức thấp nhất mình cố được là tám trăm bốn mươi đô trọn gói, cam kết chắc chắn xếp hàng lên tàu thứ Bảy."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Alright, let me read those numbers back just to make sure we're on the same page: three containers at eight-four-zero all-in, zero hidden local fees, ETD Shenzhen Saturday the twenty-fifth, ETA Hai Phong Tuesday the twenty-eighth with priority loading. Send that over by email so we have it in black and white in ten minutes and I'll confirm immediately.",
+      "vi": "Được rồi, để mình đọc lại các con số cho khớp hoàn toàn: ba container giá tám-bốn-không trọn gói, không phụ phí ẩn nội địa, ETD Thâm Quyến thứ Bảy ngày hai lăm, ETA Hải Phòng thứ Ba ngày hai tám với cam kết ưu tiên xếp tàu. Bạn gửi email xác nhận trong mười phút là mình chốt ngay."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Gửi hàng mẫu hỏa tốc Tân Sơn Nhất – Nội Bài: chuyến bay bị hủy tải phút chót",
+    "setting": "An gọi cho anh Tài, điều phối viên hàng hóa hàng không nội địa tại TP.HCM, để gửi gấp 3 kiện hàng mẫu ra Hà Nội kịp buổi mở thầu 8 giờ sáng mai.",
+    "tension": "Hạn giao hàng tại kho sân bay Tân Sơn Nhất và khung giờ nhận hàng ở Nội Bài cực sát, chỉ sai lệch một tiếng là trễ buổi thầu.",
+    "twist": "Đúng lúc An sắp xác nhận, anh Tài báo chuyến 18:30 vừa bị cắt tải hàng (offloaded), chỉ còn chuyến 21:15 nhưng phí hỏa tốc tăng thêm 35%.",
+    "lines": [
+     {
+      "sp": "Tài",
+      "role": "Điều phối hàng hóa hàng không",
+      "text": "Hi An, we can fit your three cartons—forty-two kilos—on the eighteen-thirty flight to Noi Bai. Cut-off at Tan Son Nhat is sixteen-fifteen, rate forty-eight thousand dong per kilo, and Hanoi pickup opens at twenty-one-forty-five.",
+      "vi": "Chào An, bên anh xếp được ba thùng hàng của em—bốn mươi hai ký—lên chuyến mười tám giờ ba mươi đi Nội Bài. Hạn nộp hàng ở Tân Sơn Nhất là mười sáu giờ mười lăm, giá bốn mươi tám nghìn đồng một ký, và đầu Hà Nội mở trả hàng lúc hai mươi mốt giờ bốn lăm."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Let me read those numbers back: forty-two kilos, cut-off four-fifteen p.m. at Tan Son Nhat, forty-eight thousand a kilo, Hanoi pickup nine-forty-five tonight. Let's book—",
+      "vi": "Để em đọc lại số liệu nhé: bốn mươi hai ký, hạn nộp hàng bốn giờ mười lăm chiều ở Tân Sơn Nhất, bốn mươi tám nghìn một ký, đầu Hà Nội lấy hàng chín giờ bốn lăm tối nay. Mình chốt—"
+     },
+     {
+      "sp": "Tài",
+      "role": "Điều phối hàng hóa hàng không",
+      "text": "Hold everything—ops just pinged me! The eighteen-thirty jet swapped to a smaller aircraft, so cargo is offloaded. Next flight is twenty-one-fifteen, cut-off nineteen hundred, Noi Bai release zero-zero-thirty, and the express surcharge bumps up the fee by thirty-five percent.",
+      "vi": "Khoan dừng lại—bên khai thác vừa báo anh! Chuyến mười tám giờ ba mươi đổi sang máy bay nhỏ hơn nên hàng bị cắt tải rồi. Chuyến kế tiếp là hai mươi mốt giờ mười lăm, hạn nộp mười chín giờ, Nội Bài trả hàng không giờ ba mươi sáng, và phụ phí hỏa tốc đẩy giá tăng thêm ba mươi lăm phần trăm."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Wait a second, let me verify the timing—zero-zero-thirty release still beats our eight a.m. tender in Hanoi, so we'll take the twenty-one-fifteen flight. Still, since the offload is on the airline side, we can't absorb a thirty-five percent hike.",
+      "vi": "Anh chờ em một giây kiểm tra lại giờ đã—không giờ ba mươi trả hàng vẫn kịp buổi mở thầu tám giờ sáng ở Hà Nội, nên bên em đi chuyến hai mươi mốt giờ mười lăm được. Dù vậy, vì việc cắt tải do phía hãng bay nên bên em không thể gánh mức tăng ba mươi lăm phần trăm."
+     },
+     {
+      "sp": "Tài",
+      "role": "Điều phối hàng hóa hàng không",
+      "text": "Fair point, An. Under your corporate account I can cut that late-flight surcharge to twenty percent—or keep thirty-five percent and throw in free dawn van delivery to your Hanoi office by six-thirty a.m.",
+      "vi": "Cũng có lý, An ạ. Theo mã tài khoản doanh nghiệp của em, anh có thể hạ phụ phí chuyến đêm xuống hai mươi phần trăm—hoặc giữ ba mươi lăm phần trăm nhưng anh tặng luôn xe tải giao sáng sớm tận văn phòng Hà Nội trước sáu giờ rưỡi."
+     },
+     {
+      "sp": "An",
+      "role": "Chuyên viên Thu mua & Logistics (người học)",
+      "text": "Let's take the corporate rate at plus twenty percent—fifty-seven thousand six hundred per kilo—plus your standard van fee separately. Just to make sure we're on the same page: cut-off seven p.m., flight nine-fifteen p.m., Hanoi door delivery by six-thirty a.m. Please send that over so we have it in black and white right now.",
+      "vi": "Mình chọn giá doanh nghiệp cộng hai mươi phần trăm—năm mươi bảy nghìn sáu trăm đồng một ký—cộng riêng phí xe tải tiêu chuẩn nhé. Để khớp hoàn toàn: hạn nộp hàng bảy giờ tối, bay chín giờ mười lăm tối, giao tận cửa Hà Nội trước sáu giờ rưỡi sáng. Anh gửi xác nhận bằng văn bản ngay giúp em nhé."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Đại lý giao nhận (Forwarder) báo giá cước và lịch tàu thay đổi nhanh, thúc ép chốt sớm",
+   "userRole": "Chuyên viên Thu mua / Logistics cần read-back chính xác mọi con số và đàm phán chốt giá trọn gói",
+   "brief": "Đại lý giao nhận gọi gấp báo lô 3 container nhập từ Thâm Quyến về Hải Phòng bị dời tàu từ thứ Năm sang thứ Bảy và tăng phụ phí mùa cao điểm thêm 180 USD/cont, tổng báo 920 USD (lệch 30 USD so với giá hôm qua là 710 USD + 180 USD). Bạn cần bình tĩnh read-back từng số, bắt lỗi cộng sai, đàm phán kéo giá xuống mức mục tiêu và yêu cầu xác nhận bằng văn bản.",
+   "opening": "Hi there, quick update on your three containers from Shenzhen to Hai Phong—Thursday's feeder rolled to Saturday the twenty-fifth, ETA moves to Tuesday the twenty-eighth, and the carrier just added a one-hundred-eighty-dollar peak surcharge, so we're looking at nine hundred twenty all-in per box. I need confirmation in fifteen minutes before space sells out!",
+   "hiddenConstraints": [
+    "Baseline: AI cố tình cộng dư 30 USD (710 + 180 = 890 nhưng đọc thành 920); AI chỉ thừa nhận nếu người học tính nhẩm và read-back chất vấn đúng khoản chênh lệch.",
+    "Friction: AI tạo áp lực thời gian ('chỉ còn 15 phút là hết chỗ') và từ chối mức giá đầu tiên người học đưa ra; chỉ nhượng bộ xuống mức 840 USD nếu người học cam kết chốt ngay cả 3 container.",
+    "Curveball: Khi đã chốt xong giá 840 USD, AI bất ngờ thêm câu 'À quên, phụ phí vệ sinh container ở đầu Hải Phòng 25 USD chưa tính vào giá đó đâu nhé', buộc người học phải đòi chốt giá all-in thực sự và yêu cầu ghi rõ bằng văn bản."
+   ],
+   "mustUse": [
+    "read those numbers back",
+    "lock in the rate",
+    "have it in black and white"
+   ],
+   "successCriteria": "Read-back chính xác cả ngày giờ lẫn số tiền (đọc tách chữ số khi dễ nhầm), phát hiện ra khoản chênh lệch 30 USD, đàm phán đạt giá trọn gói ≤ 850 USD/cont không phí ẩn và chốt xác nhận bằng văn bản.",
+   "negotiation": {
+    "target": "Giá cước trọn gói (all-in) tối đa 840 USD/container (mục tiêu mở đầu 800 USD), cam kết chắc chắn xếp tàu thứ Bảy và không phát sinh phụ phí ẩn.",
+    "walkaway": "Không chấp nhận quá 860 USD/container hoặc bất kỳ điều khoản nào không đảm bảo chỗ trên chuyến tàu thứ Bảy (vì trễ hơn sẽ làm đứt nguyên liệu sản xuất).",
+    "concessions": [
+     "Nhượng bộ 1: Chấp nhận lùi lịch ETD từ thứ Năm sang thứ Bảy (chậm 2 ngày) nếu được cam kết ưu tiên xếp tàu.",
+     "Nhượng bộ 2: Đồng ý xác nhận booking ngay trong vòng 15 phút cho trọn gói cả 3 container để đổi lấy giảm phụ phí mùa cao điểm.",
+     "Nhượng bộ 3: Chấp nhận mức 840 USD/container (cao hơn mục tiêu mở đầu 40 USD) nhưng kiên quyết giữ nguyên tắc all-in và yêu cầu gửi xác nhận bằng văn bản."
+    ]
+   }
+  },
+  "formatTask": {
+   "instructions": "Áp dụng 4 nước đi read-back và đàm phán cước vận tải dưới đây trong cuộc gọi với forwarder. Tập đọc tách từng chữ số (ví dụ one-four-five-zero) ở những số dễ nghe nhầm.",
+   "items": [
+    "Wait a second, let me read those numbers back digit by digit just to make sure we're on the same page.",
+    "Hold on—yesterday's base quote was seven ten, plus one eighty makes eight ninety, not nine twenty. Could you walk me through that extra thirty dollars?",
+    "Since we're already absorbing a two-day rollover, if I lock in all three containers right now, can you waive half of the peak surcharge?",
+    "Alright, we have a deal at eight-four-zero strictly all-in with priority loading—please email the confirmation within ten minutes so we have it in black and white."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "read those numbers back",
+    "core": "read those numbers back",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌriːd ðəʊz ˈnʌmbəz bæk/",
+    "en": "To repeat figures, dates, or codes aloud to the speaker to confirm complete accuracy.",
+    "vi": "Đọc lại các con số để đối chiếu xác nhận không nghe nhầm.",
+    "upgrade": {
+     "basic": "Let me repeat the numbers to check.",
+     "better": "Before we issue the invoice, let me read those numbers back to you."
+    },
+    "ex": "Always read those numbers back when booking container weights over a noisy phone call.",
+    "exVi": "Luôn đọc lại các con số để kiểm chứng khi chốt trọng lượng container qua cuộc gọi ồn ào.",
+    "pron": "READ those NUMbers BACK (nhấn 'read', 'numbers', 'back')"
+   },
+   {
+    "phrase": "lock in the rate",
+    "core": "lock in",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌlɒk ˈɪn ðə reɪt/",
+    "en": "To secure a fixed price or freight tariff so it cannot increase later.",
+    "vi": "Chốt cứng mức giá/cước để không bị tăng thêm sau đó.",
+    "upgrade": {
+     "basic": "We want to fix this price now.",
+     "better": "Let's lock in the rate for Q4 before peak-season surcharges kick in."
+    },
+    "ex": "They signed a six-month freight agreement to lock in the rate from Cat Lai to Busan.",
+    "exVi": "Họ đã ký thỏa thuận cước sáu tháng để chốt cứng giá tuyến Cát Lái đi Busan.",
+    "pron": "LOCK‿IN the RATE (nối /k/ của 'lock' sang 'in')"
+   },
+   {
+    "phrase": "push back the cut-off",
+    "core": "push back",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/ˌpʊʃ ˈbæk ðə ˈkʌt ɒf/",
+    "en": "To move a strict deadline or port submission time to a later hour or date.",
+    "vi": "Lùi hạn chót / giờ cắt máng muộn hơn.",
+    "upgrade": {
+     "basic": "Can we make the deadline later?",
+     "better": "Could the carrier push back the VGM cut-off by two hours while our truck clears traffic?"
+    },
+    "ex": "Because of heavy rain in Binh Duong, we asked the warehouse to push back the receiving cut-off.",
+    "exVi": "Vì mưa lớn ở Bình Dương, tụi mình đã xin kho lùi giờ chốt nhận hàng.",
+    "pron": "PUSH BACK the CUT-off (nhấn 'push back' và 'cut')"
+   },
+   {
+    "phrase": "just to make sure we're on the same page",
+    "core": "on the same page",
+    "bucket": "daily",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ˌdʒʌst tə meɪk ʃɔː wɪər ɒn ðə ˌseɪm ˈpeɪdʒ/",
+    "en": "Used when confirming that both sides have the exact same understanding of the facts or agreement.",
+    "vi": "Để chắc chắn hai bên đang hiểu khớp hoàn toàn với nhau.",
+    "upgrade": {
+     "basic": "I want to make sure we understand the same thing.",
+     "better": "Just to make sure we're on the same page, delivery includes unloading at our dock."
+    },
+    "ex": "Let's review the departure time once more, just to make sure we're on the same page.",
+    "exVi": "Mình rà lại giờ khởi hành một lần nữa nhé, cho chắc là cả hai hiểu khớp nhau.",
+    "pron": "make SURE we're‿on the SAME PAGE ('we're' đọc lướt /wɪər/)"
+   },
+   {
+    "phrase": "have it in black and white",
+    "core": "in black and white",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌhæv ɪt ɪn ˌblæk ən ˈwaɪt/",
+    "en": "To have an agreement, rate, or promise confirmed clearly in written or printed form so there is proof.",
+    "vi": "Có giấy trắng mực đen rõ ràng (bằng email, hợp đồng hoặc xác nhận văn bản).",
+    "upgrade": {
+     "basic": "Please write this agreement in an email.",
+     "better": "If they agree to waive detention fees, make sure we have it in black and white."
+    },
+    "ex": "The landlord promised not to raise rent this year, so I asked to have it in black and white.",
+    "exVi": "Chủ nhà hứa năm nay không tăng tiền thuê, nên mình xin ghi rõ thành giấy trắng mực đen.",
+    "pron": "have‿it‿in BLACK‿and WHITE ('and' đọc lướt /ən/)"
+   },
+   {
+    "phrase": "wait a second, let me verify",
+    "core": "let me verify",
+    "bucket": "marker",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ˌweɪt ə ˈsekənd let mi ˈverɪfaɪ/",
+    "en": "Used to pause a fast conversation while you check a figure, date, or calculation.",
+    "vi": "Chờ một giây đã, để mình kiểm chứng lại số liệu này.",
+    "upgrade": {
+     "basic": "Wait, I need to check if that number is right.",
+     "better": "Wait a second, let me verify the tariff code before we file the declaration."
+    },
+    "ex": "Wait a second, let me verify the bank account number before hitting transfer.",
+    "exVi": "Chờ một giây đã, để mình kiểm tra lại số tài khoản ngân hàng trước khi bấm chuyển.",
+    "pron": "WAIT‿a SEcond, let me VERify (nối /t/ sang 'a')"
+   },
+   {
+    "phrase": "bump up the fee",
+    "core": "bump up",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ˌbʌmp ˈʌp ðə fiː/",
+    "en": "To suddenly increase a price, charge, or surcharge.",
+    "vi": "Đẩy giá lên, tăng thêm mức phí.",
+    "upgrade": {
+     "basic": "They increased the charge suddenly.",
+     "better": "Couriers always bump up the fee during the two weeks before Lunar New Year."
+    },
+    "ex": "Grab bumped up the fee right as the afternoon downpour hit District 1.",
+    "exVi": "Grab đẩy giá cước lên ngay lúc cơn mưa chiều trút xuống Quận 1.",
+    "pron": "BUMP‿UP the FEE (nối /p/ của 'bump' sang 'up')"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "mix up the figures",
+    "core": "mix up",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ˌmɪks ˈʌp ðə ˈfɪɡəz/",
+    "en": "To accidentally confuse or swap two numbers or pieces of information.",
+    "vi": "Nhầm lẫn hoặc đảo lộn các con số với nhau.",
+    "upgrade": {
+     "basic": "I confused the two numbers.",
+     "better": "Sorry, I mixed up the figures for Container 1 and Container 2."
+    },
+    "ex": "It's easy to mix up the figures when someone reads fifteen and fifty too fast.",
+    "exVi": "Rất dễ nghe nhầm lẫn các con số khi ai đó đọc số mười lăm và năm mươi quá nhanh.",
+    "pron": "MIX‿UP the FIgures (nối /s/ sang 'up', trọng âm đầu 'FI')",
+    "context": "Khi dễ nghe nhầm hoặc đảo lộn hai con số tương tự nhau qua điện thoại"
+   },
+   {
+    "phrase": "pencilled in for",
+    "core": "pencilled in",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ˌpensld ˈɪn fɔː(r)/",
+    "en": "Provisionally scheduled for a date or time that could still change.",
+    "vi": "Mới ghi lịch tạm thời bằng bút chì, chưa chốt cứng hoàn toàn.",
+    "upgrade": {
+     "basic": "The meeting is planned temporarily for Tuesday.",
+     "better": "We have the supplier audit pencilled in for next Thursday, pending final confirmation."
+    },
+    "ex": "I've pencilled you in for a coffee catch-up at three, let me know if your flight shifts.",
+    "exVi": "Mình tạm ghi lịch hẹn cà phê với cậu lúc ba giờ nhé, chuyến bay đổi thì báo mình.",
+    "pron": "PENcilled‿IN for (nối /d/ sang 'in')",
+    "context": "Khi mới ghi lịch tạm thời, chưa chốt cứng hoàn toàn"
+   },
+   {
+    "phrase": "all-in cost",
+    "core": "all-in",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌɔːl ˈɪn kɒst/",
+    "en": "The complete final price including all taxes, surcharges, and handling fees.",
+    "vi": "Tổng chi phí trọn gói đã bao gồm mọi phụ phí.",
+    "upgrade": {
+     "basic": "The total price with every extra fee included.",
+     "better": "Always compare vendors on their all-in cost, not just the headline freight rate."
+    },
+    "ex": "Once you add local port fees and trucking, the all-in cost is twenty percent higher.",
+    "exVi": "Cộng thêm phí cảng nội địa và xe kéo thì tổng chi phí trọn gói cao hơn hai mươi phần trăm.",
+    "pron": "ALL-IN COST (nối /l/ sang 'in', nhấn đều ba âm)",
+    "context": "Khi hỏi tổng chi phí trọn gói đã gồm mọi phụ phí để tránh phát sinh ẩn"
+   },
+   {
+    "phrase": "just to clarify",
+    "core": "to clarify",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/ˌdʒʌst tə ˈklærəfaɪ/",
+    "en": "Used to introduce a quick question that checks one specific detail for accuracy.",
+    "vi": "Để làm rõ thêm một chút thì...",
+    "upgrade": {
+     "basic": "I want to ask clearly about one thing.",
+     "better": "Just to clarify, does the seven-day free time cover combined demurrage and detention?"
+    },
+    "ex": "Just to clarify, is that rate quoted in US dollars or Vietnamese dong?",
+    "exVi": "Cho mình hỏi rõ một chút, mức giá đó đang báo bằng đô la Mỹ hay tiền đồng vậy?",
+    "pron": "just‿to CLArify (nuốt /t/ ở cuối 'just', nhấn âm đầu 'CLA')",
+    "context": "Khi chen vào xác nhận lại một mốc giờ hoặc con số vừa thay đổi"
+   },
+   {
+    "phrase": "knock something off the price",
+    "core": "knock something off",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ˌnɒk ˈsʌmθɪŋ ɒf ðə praɪs/",
+    "en": "To reduce a price by a specific amount during negotiation.",
+    "vi": "Bớt xuống một khoản tiền khỏi giá chào.",
+    "upgrade": {
+     "basic": "Can you reduce the price by fifty dollars?",
+     "better": "If we book five pallets together, could you knock fifty dollars off the price?"
+    },
+    "ex": "The bike shop knocked two hundred thousand off the price because I paid in cash.",
+    "exVi": "Tiệm xe đạp bớt cho mình hai trăm nghìn khỏi giá bán vì mình trả tiền mặt.",
+    "pron": "KNOCK fifty‿OFF the PRICE (chữ 'k' đầu câm /nɒk/)",
+    "context": "Khi mặc cả xin bớt một khoản nhỏ trong đời sống hoặc thương lượng nhanh"
+   }
+  ],
+  "listenTraps": [
+   "Bẫy đảo chữ số gần âm (Baseline): Khi Kevin đọc nhanh 'one thousand four hundred fifty' (1,450), rất dễ nghe nhầm thành 'one thousand five hundred forty' (1,540). Mẹo read-back chuẩn quốc tế là đọc tách từng chữ số: 'one-four-five-zero' để triệt tiêu 100% lỗi nhầm âm.",
+   "Bẫy nhầm số 'teen' vs 'ty' & cộng nhẩm nhanh (Friction): Trong câu 'one eighty... nine hundred twenty', tốc độ nói gấp dễ khiến người nghe tin luôn tổng số 920 mà quên cộng nhẩm từ giá cũ 710 + 180 = 890. Luôn kiểm tra toán học ngay lúc read-back.",
+   "Bẫy giờ 24h hàng không (Curveball): Anh Tài dùng giờ 24 tiếng kiểu khai thác sân bay ('eighteen-thirty', 'sixteen-fifteen', 'zero-zero-thirty'). Khi đọc 'zero-zero-thirty', đó là 00:30 sáng hôm sau—An chuyển sang cách nói thân thiện hơn khi xác nhận ('seven p.m.', 'nine-fifteen p.m.') để chắc chắn không lệch ngày."
+  ],
+  "questions": [
+   "Trong biến thể Baseline, An đã dùng kỹ thuật gì để xác nhận giá cước 1,450 USD và đàm phán thêm được những gì? (Đọc tách từng chữ số 'one-four-five-zero'; kéo dài miễn lưu container từ 7 lên 10 ngày và lùi hạn VGM từ 14h sang 16h thứ Tư.)",
+   "Trong biến thể Friction, An phát hiện lỗi gì trong báo giá 920 USD của Sophia và chốt cuối cùng ở mức nào? (Phát hiện Sophia cộng đúp 30 USD phí chứng từ vì 710 + 180 = 890; sau đó thương lượng chốt trọn gói 840 USD/cont kèm cam kết ưu tiên xếp tàu thứ Bảy.)",
+   "Trong biến thể Curveball, khi chuyến 18:30 bị cắt tải, An đã chọn phương án giá nào thay vì mức tăng 35% của anh Tài? (Chọn áp mã tài khoản doanh nghiệp chỉ tăng 20% lên 57.600 đồng/kg và trả riêng phí xe tải giao Hà Nội trước 6h30 sáng cho minh bạch.)"
+  ]
+ },
+ {
+  "code": "E18",
+  "area": "Phản xạ",
+  "topic": "Đọc vị ý ngầm & chuyển văn phong linh hoạt",
+  "titleVi": "Bắt sóng hedging, mỉa mai & từ chối khéo: phản hồi đúng văn phong",
+  "titleEn": "Reading Between the Lines: Hedging, Indirect Refusals & Register Shift",
+  "level": "B2+",
+  "format": "errorspot",
+  "register": "Formal",
+  "goal": "Nhận diện nhanh ẩn ý sau cách nói giảm nói tránh (hedging), mỉa mai nhẹ hoặc từ chối gián tiếp, đồng thời phản hồi khéo léo và chuyển đổi linh hoạt giữa thân mật ↔ trang trọng, 10 giây ↔ 45 giây.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Góp ý kiểu Anh từ Giám đốc Chuỗi cung ứng: nhận ra lời từ chối gián tiếp",
+    "setting": "Châu trình bày đề xuất chuyển đổi toàn bộ 12 nhà cung cấp bao bì trong vòng ba tuần với Claire, Giám đốc Chuỗi cung ứng người Anh tại văn phòng Quận 1.",
+    "tension": "Claire không hề nói 'No', nhưng từng câu hedging của chị đều báo hiệu đề xuất hiện tại không khả thi; nếu Châu hiểu theo nghĩa đen sẽ tưởng sếp đang khen.",
+    "lines": [
+     {
+      "sp": "Claire",
+      "role": "Giám đốc Chuỗi cung ứng (người Anh)",
+      "text": "Thanks for putting this together, Châu. That's certainly an ambitious timeline for onboarding twelve new vendors, and I'm not entirely convinced Operations has the bandwidth before next month. Perhaps we might want to revisit the scope slightly?",
+      "vi": "Cảm ơn Châu đã chuẩn bị bản này. Đó chắc chắn là một lộ trình khá tham vọng để đưa mười hai nhà cung cấp mới vào hệ thống, và chị chưa hoàn toàn tin là khối Vận hành đủ nguồn lực trước tháng sau. Có lẽ mình nên xem lại phạm vi một chút nhỉ?"
+     },
+     {
+      "sp": "Châu",
+      "role": "Chuyên viên Thu mua (người học)",
+      "text": "Thanks for being candid, Claire. If I'm reading this right, switching all twelve vendors in three weeks isn't realistic right now, and you'd prefer a smaller pilot first.",
+      "vi": "Cảm ơn chị Claire đã góp ý thẳng thắn ạ. Nếu em hiểu đúng ý chị thì việc chuyển cả mười hai nhà cung cấp trong ba tuần lúc này là chưa khả thi, và chị muốn chạy thí điểm quy mô nhỏ hơn trước."
+     },
+     {
+      "sp": "Claire",
+      "role": "Giám đốc Chuỗi cung ứng (người Anh)",
+      "text": "Exactly—you read between the lines very well. I didn't want to dismiss your hard work, I just want a plan that actually lands.",
+      "vi": "Chuẩn luôn—em đọc vị ẩn ý rất tốt. Chị không muốn gạt bỏ công sức của em, chị chỉ muốn một kế hoạch thực sự triển khai được."
+     },
+     {
+      "sp": "Châu",
+      "role": "Chuyên viên Thu mua (người học)",
+      "text": "I completely appreciate that—no need to soften the blow. Do you want the ten-second version of how I can trim it, or the full forty-five-second breakdown?",
+      "vi": "Em rất trân trọng điều đó—chị không cần phải nói giảm nói tránh đâu ạ. Chị muốn nghe bản tóm tắt mười giây cách em thu gọn lại, hay bản phân tích đầy đủ bốn mươi lăm giây ạ?"
+     },
+     {
+      "sp": "Claire",
+      "role": "Giám đốc Chuỗi cung ứng (người Anh)",
+      "text": "Give me the short version now, and send the detail before our Thursday review.",
+      "vi": "Cho chị bản ngắn trước ngay bây giờ, rồi gửi chi tiết trước buổi rà soát thứ Năm nhé."
+     },
+     {
+      "sp": "Châu",
+      "role": "Chuyên viên Thu mua (người học)",
+      "text": "The short answer is we onboard only our top three high-spend packaging vendors this month, track defect rates for four weeks, and leave the remaining nine for next quarter.",
+      "vi": "Câu trả lời ngắn gọn là tháng này mình chỉ đưa ba nhà cung cấp bao bì chiếm chi tiêu cao nhất vào trước, theo dõi tỷ lệ lỗi trong bốn tuần, rồi để chín đơn vị còn lại sang quý sau ạ."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Mỉa mai nhẹ & từ chối khéo giữa hai người bạn thân về kèo làm thêm cuối tuần",
+    "setting": "Sau giờ làm tại quán ăn ở Phú Nhuận, Châu rủ bạn thân Quốc góp sức mở gian hàng nhập đồ gia dụng bán online vào mỗi cuối tuần. Quốc không muốn làm nhưng ngại từ chối thẳng.",
+    "tension": "Quốc dùng giọng đùa mỉa mai nhẹ và hẹn 'để tính sau'; nếu Châu cứ hiểu theo nghĩa đen và ép tiếp, tình bạn sẽ gượng gạo.",
+    "lines": [
+     {
+      "sp": "Châu",
+      "role": "Bạn thân (người học)",
+      "text": "Come on, Quốc, importing kitchen organizers from Guangzhou is booming—if we pack orders every Saturday and Sunday, we'll make great side money! You in?",
+      "vi": "Thôi nào Quốc, nhập đồ sắp xếp nhà bếp từ Quảng Châu đang chạy lắm—cứ đóng hàng mỗi thứ Bảy Chủ nhật là kiếm thêm ngon ơ! Cậu tham gia nhé?"
+     },
+     {
+      "sp": "Quốc",
+      "role": "Bạn thân (từ chối gián tiếp & mỉa mai nhẹ)",
+      "text": "Wow, packing boxes for ten hours after a sixty-hour week—sounds like a lovely way to kiss my weekends goodbye! Let's maybe play it by ear next quarter when work calms down, yeah?",
+      "vi": "Chà, đóng thùng mười tiếng sau một tuần làm sáu mươi tiếng—nghe đúng kiểu cách tuyệt vời để tạm biệt luôn ngày cuối tuần của tớ đấy! Hay để quý sau công việc bớt bận rồi tính tiếp nhé?"
+     },
+     {
+      "sp": "Châu",
+      "role": "Bạn thân (người học)",
+      "text": "Haha, okay—I shouldn't take 'lovely' at face value! I can take the hint: you're completely burnt out and really need your weekends back.",
+      "vi": "Haha, thôi được rồi—tớ không nên tin chữ 'tuyệt vời' theo nghĩa đen! Tớ hiểu ý rồi: cậu đang kiệt sức thật sự và cần giữ lại cuối tuần để nghỉ."
+     },
+     {
+      "sp": "Quốc",
+      "role": "Bạn thân (từ chối gián tiếp & mỉa mai nhẹ)",
+      "text": "Sorry, I was being a bit sarcastic there—I do love your drive, I just genuinely don't have the energy right now.",
+      "vi": "Xin lỗi nhé, nãy tớ nói hơi mỉa chút—tớ rất thích năng lượng của cậu, chỉ là lúc này tớ thật sự không còn sức."
+     },
+     {
+      "sp": "Châu",
+      "role": "Bạn thân (người học)",
+      "text": "Fair enough, zero pressure at all! To put it diplomatically, I'll stop pitching you business ideas over noodles—how about you just give me five minutes of honest feedback on my product list someday?",
+      "vi": "Hoàn toàn dễ hiểu, không áp lực gì đâu! Nói một cách khéo léo thì tớ sẽ ngừng chào mời ý tưởng kinh doanh bên tô bún—thỉnh thoảng cậu chỉ cần cho tớ năm phút góp ý thật lòng về danh sách hàng là được rồi."
+     },
+     {
+      "sp": "Quốc",
+      "role": "Bạn thân (từ chối gián tiếp & mỉa mai nhẹ)",
+      "text": "Now that I can gladly say yes to—send the list anytime.",
+      "vi": "Riêng việc đó thì tớ gật đầu cái rụp—cứ gửi danh sách lúc nào cũng được."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Từ lời nhắc khéo trong thang máy đến báo cáo chuyển tông 10 giây ↔ 45 giây cho Giám đốc Tài chính",
+    "setting": "Trong thang máy tòa nhà văn phòng ở Quận 1, đồng nghiệp thân là Đức liếc bản in so sánh báo giá của Châu và buông câu mỉa nhẹ để nhắc lỗi ẩn phụ phí cước.",
+    "tension": "Đức nói nửa đùa nửa thật; Châu vừa phải nhận ra lỗi nghiêm trọng trong câu đùa đó vừa phải chuyển đổi văn phong lập tức khi gặp sếp lớn.",
+    "twist": "Cửa thang máy mở ra đúng tầng 18, ông Tanaka—Giám đốc Tài chính—bước vào hỏi thẳng tiến độ chọn nhà cung cấp trong 10 giây, rồi khi vào phòng họp lại yêu cầu Châu trình bày trang trọng trong 45 giây.",
+    "lines": [
+     {
+      "sp": "Đức",
+      "role": "Đồng nghiệp thân (nhắc khéo kiểu mỉa nhẹ)",
+      "text": "Whoa, bold choice hiding the ocean freight surcharge in tiny grey footnote text, Châu—I'm sure Finance will just breeze right past it!",
+      "vi": "Chà, lựa chọn táo bạo ghê khi giấu phụ phí cước biển vào dòng chú thích chữ xám tí xíu đấy Châu—chắc phòng Tài chính sẽ lướt qua luôn không thèm nhìn đâu ha!"
+     },
+     {
+      "sp": "Châu",
+      "role": "Chuyên viên Thu mua (người học)",
+      "text": "Oof, message received—I definitely won't take that at face value! You're right, hiding it makes the quote look misleading. I'll call it out upfront before they even ask.",
+      "vi": "Úi, nhận tín hiệu liền—mình chắc chắn không hiểu câu đó theo nghĩa đen đâu! Cậu nói đúng, để nhỏ vậy trông báo giá dễ bị hiểu lầm lắm. Mình sẽ chủ động nêu thẳng ngay từ đầu trước khi họ hỏi."
+     },
+     {
+      "sp": "Tanaka",
+      "role": "Giám đốc Tài chính (bất ngờ xuất hiện)",
+      "text": "Good morning, Châu. We have ten seconds before I step into my call—where are we on the packaging vendor selection?",
+      "vi": "Chào buổi sáng Châu. Tôi có đúng mười giây trước khi vào cuộc gọi—tiến độ chọn nhà cung cấp bao bì tới đâu rồi?"
+     },
+     {
+      "sp": "Châu",
+      "role": "Chuyên viên Thu mua (người học)",
+      "text": "Good morning, Mr. Tanaka. The short answer is we've shortlisted Vendor B at six percent below budget, even after factoring in the revised ocean freight surcharge.",
+      "vi": "Chào buổi sáng ông Tanaka ạ. Câu trả lời ngắn gọn là bên em đã chọn lọc nhà cung cấp B với mức giá thấp hơn ngân sách sáu phần trăm, ngay cả sau khi đã tính đầy đủ phụ phí cước biển mới cập nhật."
+     },
+     {
+      "sp": "Tanaka",
+      "role": "Giám đốc Tài chính (bất ngờ xuất hiện)",
+      "text": "Oh, my call just got pushed back ten minutes. Walk into the boardroom with me and give me the full forty-five-second version—especially on that freight surcharge.",
+      "vi": "Ồ, cuộc gọi của tôi vừa bị dời lại mười phút. Em đi vào phòng họp cùng tôi và trình bày bản đầy đủ bốn mươi lăm giây đi—nhất là phần phụ phí cước biển đó."
+     },
+     {
+      "sp": "Châu",
+      "role": "Chuyên viên Thu mua (người học)",
+      "text": "Certainly, Mr. Tanaka. To put it diplomatically, Vendor A's headline unit price looks lower on paper, yet once we include port handling and the seasonal freight surcharge, Vendor B delivers a net six percent saving with a shorter fourteen-day lead time. I've highlighted the full landed-cost breakdown on page two so Finance can audit every line transparently, and we're ready to issue the trial PO once you approve.",
+      "vi": "Vâng thưa ông Tanaka. Nói một cách khách quan thì đơn giá chào mặt ngoài của nhà cung cấp A nhìn trên giấy có vẻ thấp hơn, nhưng khi cộng đủ phí cảng và phụ phí cước mùa vụ, nhà cung cấp B mang lại mức tiết kiệm ròng sáu phần trăm kèm thời gian giao hàng ngắn hơn chỉ mười bốn ngày. Em đã đánh dấu rõ bảng bóc tách tổng chi phí về kho ở trang hai để phòng Tài chính rà soát minh bạch từng dòng, và bên em sẵn sàng phát hành PO chạy thử ngay khi ông phê duyệt ạ."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Giám đốc người Anh hay dùng hedging/nói giảm nói tránh, hoặc sếp tài chính yêu cầu đổi nhanh từ bản 10 giây sang 45 giây",
+   "userRole": "Chuyên viên Thu mua cần đọc vị ý ngầm và phản hồi đúng văn phong, đúng độ dài",
+   "brief": "Sếp người Anh xem đề xuất của bạn và nhận xét bằng những câu hedging rất lịch sự ('quite an ambitious timeline', 'not entirely convinced it's viable right now'). Bạn cần chứng tỏ mình đọc được ý thật (không ngây thơ tưởng sếp đồng ý), phản hồi khéo léo bằng văn phong chuyên nghiệp và linh hoạt chuyển giữa bản tóm tắt 10 giây với bản giải thích 45 giây theo yêu cầu.",
+   "opening": "Thanks for putting this proposal together—it's certainly a brave timeline to replace twelve vendors in three weeks, and I'm not entirely sure Operations will be thrilled about the workload. Perhaps there's a slightly gentler way to phase this?",
+   "hiddenConstraints": [
+    "Baseline: AI dùng liên tiếp 2 lớp hedging kiểu Anh ('brave timeline', 'not entirely sure'); nếu người học hiểu theo nghĩa đen và cảm ơn vì tưởng sếp khen, AI sẽ hỏi xoáy lại để kiểm tra xem người học có thật sự nắm ý không.",
+    "Friction: Khi người học nhận ra lời từ chối, AI đột ngột yêu cầu 'Give me the ten-second answer right now' — nếu người học nói dài hơn 2 câu, AI sẽ ngắt lời.",
+    "Curveball: Ngay sau khi người học xong bản 10 giây, AI đổi ý nói cuộc họp sau bị hủy và yêu cầu bản trình bày trang trọng 45 giây có số liệu cụ thể để báo cáo giám đốc tài chính."
+   ],
+   "mustUse": [
+    "if I'm reading this right",
+    "read between the lines",
+    "the short answer is"
+   ],
+   "successCriteria": "Nhận ra chính xác ý từ chối/cảnh báo đằng sau lời hedging hoặc mỉa mai, không phản ứng phòng thủ, và chuyển đổi mượt mà giữa văn phong thân mật–trang trọng cũng như độ dài 10 giây–45 giây."
+  },
+  "formatTask": {
+   "instructions": "Phát hiện lỗi sai (hiểu nhầm ý ngầm, sai văn phong quá suồng sã hoặc quá cứng, sai collocation) trong 5 câu phản hồi dưới đây và học 2 cách diễn đạt chuẩn xác hơn.",
+   "items": [
+    {
+     "wrong": "Thanks! I'm so glad you think my three-week timeline is ambitious—I'll start tomorrow!",
+     "fix1": "If I'm reading this right, three weeks feels too tight for Operations, so I should scale back the first phase.",
+     "fix2": "I hear your concern on the timeline—would a three-vendor pilot over four weeks feel more realistic?",
+     "why": "Lỗi hiểu nhầm hedging kiểu Anh: trong môi trường công sở quốc tế, 'ambitious timeline' hay 'brave choice' thường là cách nói lịch sự của 'không khả thi / quá rủi ro', không phải lời khen để làm luôn."
+    },
+    {
+     "wrong": "Hey Mr. Tanaka, long story short, Vendor B is way cheaper, so let's just grab them!",
+     "fix1": "Good morning, Mr. Tanaka. The short answer is Vendor B delivers a net six percent saving even after freight surcharges.",
+     "fix2": "In brief, Mr. Tanaka, Vendor B offers the lowest landed cost and is ready for your approval.",
+     "why": "Lỗi văn phong (quá thân mật/suồng sã với Giám đốc Tài chính): 'Hey', 'way cheaper', 'just grab them' hợp nói với bạn bè hơn là báo cáo cấp điều hành. Cần đổi sang cụm trang trọng như 'deliver a net saving' và 'ready for approval'."
+    },
+    {
+     "wrong": "You don't need to make the blow soft, just tell me directly why you hate my plan.",
+     "fix1": "No need to soften the blow—I'd really appreciate your candid feedback on the weak spots.",
+     "fix2": "Please don't sugarcoat it; I'd rather catch any flaws before we present to Finance.",
+     "why": "Lỗi collocation & sắc thái phòng thủ: collocation chuẩn là 'soften the blow' (không phải 'make the blow soft'), và từ 'hate my plan' nghe cảm tính, dễ gây căng thẳng trong công sở."
+    },
+    {
+     "wrong": "I read inside the lines and realised you are not happy with the surcharge footnote.",
+     "fix1": "Reading between the lines, I can see that putting the surcharge in a footnote could raise concerns.",
+     "fix2": "Point taken—burying the surcharge in a footnote looks misleading, so I'll highlight it upfront.",
+     "why": "Lỗi thành ngữ (idiom): thành ngữ chuẩn là 'read between the lines' (đọc giữa các dòng chữ), không bao giờ dùng 'inside the lines'."
+    },
+    {
+     "wrong": "Okay, I catch your hint, so I won't bother you again—whatever.",
+     "fix1": "Fair enough—I can take the hint, zero pressure at all!",
+     "fix2": "Totally get it, you need your weekends back—no worries at all.",
+     "why": "Lỗi collocation & thái độ: collocation chuẩn là 'take the hint' (không dùng 'catch your hint'), và từ 'whatever' ở cuối câu mang sắc thái dỗi/thô lỗ làm hỏng mối quan hệ."
+    }
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "read between the lines",
+    "core": "between the lines",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌriːd bɪˌtwiːn ðə ˈlaɪnz/",
+    "en": "To understand the hidden or real meaning behind what someone says or writes.",
+    "vi": "Đọc vị ẩn ý, hiểu điều người ta không nói thẳng ra.",
+    "upgrade": {
+     "basic": "I understood their real hidden meaning.",
+     "better": "Reading between the lines of their email, they're hesitant about our payment terms."
+    },
+    "ex": "If you read between the lines of his reply, he's politely turning down the invitation.",
+    "exVi": "Nếu cậu đọc kỹ ẩn ý trong tin nhắn trả lời của anh ấy thì anh ấy đang khéo léo từ chối lời mời đấy.",
+    "pron": "READ between the LINES (nhấn 'read' và 'lines')"
+   },
+   {
+    "phrase": "take the hint",
+    "core": "take the hint",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ˌteɪk ðə ˈhɪnt/",
+    "en": "To understand an indirect clue about what someone wants and act on it.",
+    "vi": "Hiểu ý ngầm, bắt được tín hiệu gợi ý khéo.",
+    "upgrade": {
+     "basic": "He understood my indirect signal.",
+     "better": "She checked her watch twice, so I took the hint and wrapped up the chat."
+    },
+    "ex": "He kept yawning at eleven p.m., so I took the hint and called my Grab home.",
+    "exVi": "Cậu ấy cứ ngáp liên tục lúc mười một giờ đêm nên mình hiểu ý và gọi Grab về luôn.",
+    "pron": "TAKE the HINT (nhấn rõ 'take' và 'hint')"
+   },
+   {
+    "phrase": "soften the blow",
+    "core": "soften the blow",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌsɒfn ðə ˈbləʊ/",
+    "en": "To make bad news, criticism, or a refusal less harsh or upsetting.",
+    "vi": "Làm dịu cú sốc, nói giảm nói tránh cho đỡ sốc khi báo tin xấu hoặc chê.",
+    "upgrade": {
+     "basic": "She tried to make the rejection sound nicer.",
+     "better": "He praised our research first to soften the blow before cutting the budget."
+    },
+    "ex": "The recruiter offered detailed CV advice to soften the blow of the rejection email.",
+    "exVi": "Nhà tuyển dụng đã góp ý CV rất chi tiết để làm dịu cảm giác hụt hẫng của email từ chối.",
+    "pron": "SOFten the BLOW (âm 't' trong 'soften' là âm câm /ˈsɒfn/)"
+   },
+   {
+    "phrase": "take it at face value",
+    "core": "face value",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/ˌteɪk ɪt ət ˌfeɪs ˈvæljuː/",
+    "en": "To accept what someone says literally without questioning whether there is another meaning.",
+    "vi": "Tin theo nghĩa đen, nhìn bề nổi mà không nghi ngờ ẩn ý.",
+    "upgrade": {
+     "basic": "Don't believe the literal words only.",
+     "better": "Never take a supplier's first verbal lead-time promise at face value."
+    },
+    "ex": "When a British colleague says 'interesting idea', don't always take it at face value.",
+    "exVi": "Khi một đồng nghiệp người Anh nói 'ý tưởng thú vị đấy', đừng lúc nào cũng hiểu theo nghĩa đen.",
+    "pron": "take‿it‿at FACE VAlue (nối nhanh 'take it at')"
+   },
+   {
+    "phrase": "put it diplomatically",
+    "core": "put it diplomatically",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌpʊt ɪt ˌdɪpləˈmætɪkli/",
+    "en": "To express a sensitive or critical point in a tactful, polite way that avoids offending anyone.",
+    "vi": "Nói một cách ngoại giao, khéo léo để giữ thể diện cho đối phương.",
+    "upgrade": {
+     "basic": "To say it politely without being rude.",
+     "better": "To put it diplomatically, their delivery record hasn't met our expectations lately."
+    },
+    "ex": "She put it diplomatically by calling the old warehouse layout 'ready for modernization'.",
+    "exVi": "Cô ấy nói rất ngoại giao khi gọi cách bố trí kho cũ là 'đã sẵn sàng để hiện đại hóa'.",
+    "pron": "put‿it diploMAtically (nhấn âm tiết 'MA' trong 'diplomatically')"
+   },
+   {
+    "phrase": "if I'm reading this right",
+    "core": "reading this right",
+    "bucket": "marker",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ɪf aɪm ˈriːdɪŋ ðɪs raɪt/",
+    "en": "Used to gently check whether you have correctly interpreted an indirect comment or situation.",
+    "vi": "Nếu mình hiểu đúng ẩn ý/tình hình này thì...",
+    "upgrade": {
+     "basic": "Do you actually mean that you disagree?",
+     "better": "If I'm reading this right, you'd rather hold off signing until Legal reviews Clause 8."
+    },
+    "ex": "If I'm reading this right, the client wants a lower MOQ before committing to a yearly contract.",
+    "exVi": "Nếu em đọc đúng tình hình thì khách hàng muốn giảm MOQ trước khi cam kết hợp đồng năm.",
+    "pron": "if‿I'm READing this RIGHT (nhấn 'reading' và 'right')"
+   },
+   {
+    "phrase": "the short answer is",
+    "core": "short answer",
+    "bucket": "marker",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/ðə ˌʃɔːt ˈɑːnsər ɪz/",
+    "en": "Used to give a crisp, 10-second direct conclusion before offering longer details if needed.",
+    "vi": "Câu trả lời ngắn gọn là...",
+    "upgrade": {
+     "basic": "Shortly speaking, yes we can do it.",
+     "better": "The short answer is yes—we can ship by Friday if customs documents arrive today."
+    },
+    "ex": "The short answer is we're staying on budget, though air freight ate into our contingency.",
+    "exVi": "Câu trả lời ngắn gọn là ta vẫn nằm trong ngân sách, dù cước hàng không có ăn bớt quỹ dự phòng.",
+    "pron": "the SHORT ANswer‿is (nối âm /r/ của 'answer' sang 'is')"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "play it by ear",
+    "core": "play it by ear",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/ˌpleɪ ɪt baɪ ˈɪə(r)/",
+    "en": "To decide what to do as a situation develops, often also used politely to avoid committing right away.",
+    "vi": "Tùy cơ ứng biến, để xem tình hình rồi tính (hay dùng để trì hoãn khéo).",
+    "upgrade": {
+     "basic": "Let's decide later depending on what happens.",
+     "better": "With storm warnings near Da Nang, let's play it by ear on Sunday's outdoor trip."
+    },
+    "ex": "We don't know when the client meeting ends, so let's play it by ear for dinner.",
+    "exVi": "Mình chưa biết buổi gặp khách mấy giờ xong nên tối nay cứ tùy tình hình rồi tính ăn gì nhé.",
+    "pron": "PLAY‿it by EAR (nối nhẹ /j/ giữa 'play' và 'it')",
+    "context": "Khi ai đó muốn trì hoãn hoặc né tránh cam kết chắc chắn trong giao tiếp đời sống"
+   },
+   {
+    "phrase": "sugarcoat the truth",
+    "core": "sugarcoat",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ˌʃʊɡəkəʊt ðə ˈtruːθ/",
+    "en": "To make an unpleasant fact sound nicer or less serious than it really is.",
+    "vi": "Bọc đường sự thật, nói giảm quá mức để che bớt tin xấu.",
+    "upgrade": {
+     "basic": "Don't try to hide the bad part.",
+     "better": "I won't sugarcoat the truth—our Q2 on-time delivery dropped to eighty-two percent."
+    },
+    "ex": "Good mentors never sugarcoat the truth when reviewing your mock interview.",
+    "exVi": "Những người hướng dẫn giỏi không bao giờ bọc đường sự thật khi nhận xét buổi phỏng vấn thử của bạn.",
+    "pron": "SHUgarcoat the TRUTH (nhấn âm đầu 'SHU' và 'TRUTH')",
+    "context": "Khi ai đó nói giảm nói tránh quá mức để làm nhẹ tin xấu"
+   },
+   {
+    "phrase": "strike the right tone",
+    "core": "right tone",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌstraɪk ðə raɪt ˈtəʊn/",
+    "en": "To choose a style and level of formality that fits your audience and situation perfectly.",
+    "vi": "Bắt đúng giọng điệu và văn phong phù hợp với đối tượng nghe.",
+    "upgrade": {
+     "basic": "Use the right polite style for the boss.",
+     "better": "Her follow-up email struck the right tone—firm on the deadline yet warm and respectful."
+    },
+    "ex": "Switching from chat slang to a boardroom briefing requires striking the right tone instantly.",
+    "exVi": "Chuyển từ ngôn ngữ tán gẫu sang báo cáo phòng họp đòi hỏi bắt đúng văn phong ngay lập tức.",
+    "pron": "STRIKE the RIGHT TONE (nhấn rõ 'strike', 'right', 'tone')",
+    "context": "Khi cần chỉnh văn phong từ thân mật sang trang trọng tùy người nghe"
+   },
+   {
+    "phrase": "fair enough",
+    "core": "fair enough",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/ˌfeər ɪˈnʌf/",
+    "en": "Used to show you accept someone's reason, boundary, or refusal without hard feelings.",
+    "vi": "Nghe cũng hợp lý thôi, dễ hiểu mà (tỏ thái độ thoải mái, không giận dỗi).",
+    "upgrade": {
+     "basic": "Okay, I accept your reason.",
+     "better": "Fair enough—if your team is at capacity this week, let's move the audit to Monday."
+    },
+    "ex": "Fair enough, I'd skip the gym too after spending two hours stuck in Binh Thanh traffic.",
+    "exVi": "Cũng dễ hiểu thôi, tớ mà kẹt xe hai tiếng ở Bình Thạnh xong thì tớ cũng nghỉ tập gym luôn.",
+    "pron": "FAIR‿eNOUGH (nối /r/ của 'fair' sang 'enough')",
+    "context": "Khi tiếp nhận lời từ chối hoặc góp ý thẳng thắn một cách thoải mái, không giận dỗi"
+   },
+   {
+    "phrase": "give the elevator pitch",
+    "core": "elevator pitch",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˌɡɪv ði ˈelɪveɪtə pɪtʃ/",
+    "en": "To present the core value of an idea or update in 10 to 30 seconds while someone is busy.",
+    "vi": "Trình bày bản tóm gọn siêu nhanh (như 10–30 giây đi thang máy).",
+    "upgrade": {
+     "basic": "Explain your idea very quickly.",
+     "better": "Prepare to give the elevator pitch for your internship project during interviews."
+    },
+    "ex": "Always keep a thirty-second version ready in case a director asks you to give the elevator pitch.",
+    "exVi": "Luôn thủ sẵn một phiên bản ba mươi giây phòng khi giám đốc bảo bạn trình bày nhanh trong thang máy.",
+    "pron": "give the‿ElEvator PITCH ('the' đọc /ði/ trước nguyên âm)",
+    "context": "Khi cần tóm gọn toàn bộ đề xuất trong 10–30 giây cho sếp bận rộn"
+   }
+  ],
+  "listenTraps": [
+   "Bẫy nói giảm nói tránh kiểu Anh — Hedging (Baseline): Câu 'That's certainly an ambitious timeline' và 'I'm not entirely convinced' dùng từ nhấn nhẹ vào 'CERtainly' và 'enTIREly'. Ý thật không phải khen ngợi mà là 'Kế hoạch này bất khả thi, cần thu gọn lại'.",
+   "Bẫy ngữ điệu mỉa mai — Sarcasm (Friction & Curveball): Trong 'sounds like a lovely way to kiss my weekends goodbye' (Quốc) và 'bold choice hiding the ocean freight surcharge' (Đức), từ tích cực ('lovely', 'bold') được kéo dài âm điệu kèm tương phản rõ với vế tiêu cực ngay sau đó ('kiss weekends goodbye', 'tiny grey footnote'). Hãy nghe ngữ điệu kéo dài và ngữ cảnh trái ngược thay vì tin nghĩa đen của tính từ.",
+   "Bẫy chuyển độ dài & văn phong tức thì (Curveball): Khi ông Tanaka nói 'We have ten seconds' rồi đột ngột đổi sang 'give me the full forty-five-second version', người nghe phải bắt tín hiệu thời lượng để đổi từ 1 câu chốt kết quả sang cấu trúc 3 tầng (so sánh → con số → hành động tiếp theo) trong văn phong trang trọng."
+  ],
+  "questions": [
+   "Trong biến thể Baseline, Claire thực sự muốn nói điều gì sau cụm 'an ambitious timeline' và Châu đã đề xuất chỉnh kế hoạch ra sao? (Claire cho rằng đổi 12 NCC trong 3 tuần là không khả thi; Châu thu gọn lại chỉ thí điểm 3 NCC chi tiêu lớn nhất trong tháng này và để 9 bên còn lại sang quý sau.)",
+   "Trong biến thể Friction, vì sao Châu không ép Quốc tham gia nữa mà vẫn giữ được sự thoải mái giữa hai người bạn? (Châu nhận ra giọng mỉa mai nhẹ của Quốc là dấu hiệu mệt mỏi thật sự, chấp nhận ranh giới không ép làm cùng và chỉ nhờ góp ý nhẹ 5 phút cho danh sách hàng.)",
+   "Trong biến thể Curveball, lời đùa của Đức trong thang máy đã giúp Châu ghi điểm thế nào trước Giám đốc Tài chính Tanaka? (Châu nhận ra việc để nhỏ phụ phí cước biển dễ gây hiểu lầm, nên đã chủ động đưa phụ phí cước biển ngay vào câu trả lời 10 giây và giải trình minh bạch toàn bộ landed cost trong bản 45 giây.)"
+  ]
+ }
+]

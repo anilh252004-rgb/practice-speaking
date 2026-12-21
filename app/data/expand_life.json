@@ -1,0 +1,2567 @@
+[
+ {
+  "code": "E01",
+  "area": "Đời sống",
+  "topic": "Nhà ở & cộng đồng",
+  "titleVi": "Tranh chấp tiền cọc khi trả nhà thuê",
+  "titleEn": "Disputing a Rental Deposit Deduction",
+  "level": "B2",
+  "format": "roleplay",
+  "register": "Neutral",
+  "goal": "Thương lượng lấy lại tiền cọc thuê nhà một cách bình tĩnh và có lý lẽ, phân biệt rõ hao mòn tự nhiên với hư hỏng do người thuê gây ra, đồng thời yêu cầu bảng kê chi phí minh bạch bằng văn bản.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Nghiệm thu trả căn hộ studio tại Bình Thạnh",
+    "setting": "Linh bàn giao lại căn hộ dịch vụ ở quận Bình Thạnh sau một năm thuê. Quản lý tòa nhà Claire muốn trừ một phần tiền cọc vì vết trầy nhẹ trên tường và bản lề tủ bếp bị lỏng.",
+    "tension": "Claire đánh đồng hao mòn thông thường trong quá trình sử dụng với lỗi làm hỏng tài sản cần bồi thường.",
+    "lines": [
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "Thanks for meeting me on time, Linh. Overall the studio looks tidy, though I did notice a few scuff marks near the desk and a loose kitchen cabinet hinge. We'll need to withhold part of the deposit for repainting and repairs.",
+      "vi": "Cảm ơn Linh đã đến đúng giờ nhé. Nhìn chung căn studio khá gọn gàng, nhưng chị thấy có vài vết trầy gần bàn làm việc và bản lề tủ bếp bị lỏng. Bên chị sẽ phải giữ lại một phần tiền cọc để sơn lại và sửa chữa."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Hold on, Claire. To be fair, I've lived here for twelve months, and a couple of light scuffs behind a chair are surely just fair wear and tear, aren't they?",
+      "vi": "Khoan đã chị Claire. Công bằng mà nói, em ở đây mười hai tháng rồi, vài vết xước nhẹ sau ghế rõ ràng chỉ là hao mòn tự nhiên thôi, đúng không chị?"
+     },
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "The landlord is quite picky about the paintwork before the next tenant moves in. Our contractor usually charges around three million dong to touch up a wall and tighten fittings.",
+      "vi": "Chủ nhà khá kỹ tính chuyện nước sơn trước khi khách mới dọn vào. Thợ bên chị thường lấy khoảng ba triệu đồng để dặm lại tường và siết lại phụ kiện."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Three million seems awfully steep for a tiny touch-up. I'd actually raised a concern about that cabinet hinge back in March—I still have the Zalo screenshot showing your maintenance team never came.",
+      "vi": "Ba triệu có vẻ quá cao cho một chỗ dặm sơn nhỏ xíu. Thật ra em đã báo về cái bản lề tủ đó từ hồi tháng Ba rồi—em vẫn còn ảnh chụp Zalo cho thấy đội kỹ thuật bên chị chưa hề ghé."
+     },
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "Oh, right—let me check our ticket log. If you flagged it earlier, obviously we shouldn't bill you for the hinge.",
+      "vi": "Ồ, vậy à—để chị kiểm tra lại sổ ghi nhận yêu cầu. Nếu em báo trước đó rồi thì đương nhiên bên chị không tính phí bản lề cho em."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "I appreciate that. And before you withhold the deposit for any painting, could you please send me an itemised breakdown from the contractor and put it in writing?",
+      "vi": "Em cảm ơn chị. Còn trước khi chị giữ lại tiền cọc cho bất kỳ hạng mục sơn sửa nào, chị có thể gửi giúp em bảng kê chi tiết từng khoản từ thợ và xác nhận bằng văn bản được không ạ?"
+     },
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "That's reasonable. Let me speak to the landlord this afternoon and email you the quote along with the move-in photos we took last year.",
+      "vi": "Yêu cầu đó hợp lý. Để chiều nay chị trao đổi với chủ nhà rồi gửi email báo giá kèm ảnh chụp lúc nhận nhà năm ngoái cho em."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Sounds good. Once we agree on any actual damage, I'd like the remaining deposit transferred within five working days as stated in our lease.",
+      "vi": "Dạ được chị. Sau khi hai bên thống nhất phần hư hỏng thực tế nếu có, em muốn nhận lại phần cọc còn lại trong vòng năm ngày làm việc đúng như hợp đồng thuê."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Bị gây khó dễ phút chót kèm phản ánh từ hàng xóm",
+    "setting": "Linh đã gọi xe Grab tải chở đồ sắp rời đi trong 15 phút nữa, thì chủ nhà David bất ngờ đòi giữ nửa tiền cọc vì cho rằng hàng xóm tầng dưới từng phàn nàn tiếng ồn và đòi phí vệ sinh sâu.",
+    "tension": "Áp lực thời gian gấp gáp, chủ nhà đưa ra lý do mơ hồ và tìm cách câu giờ không trả cọc ngay.",
+    "lines": [
+     {
+      "sp": "David",
+      "role": "Chủ nhà",
+      "text": "Before you head off, Linh, I'm only returning half of your deposit today. The neighbour downstairs complained twice about noise last month, plus the sofa needs deep cleaning.",
+      "vi": "Trước khi em đi nhé Linh, anh chỉ hoàn lại một nửa tiền cọc hôm nay thôi. Hàng xóm tầng dưới phàn nàn hai lần về tiếng ồn tháng trước, cộng thêm ghế sofa cần giặt hấp chuyên sâu."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Hang on, David—my Grab driver is waiting downstairs, and this is the first I'm hearing about any noise complaint. You can't just withhold the deposit over something you never raised with me.",
+      "vi": "Khoan đã anh David—tài xế Grab của em đang đợi dưới sảnh, và đây là lần đầu tiên em nghe vụ phàn nàn tiếng ồn luôn đấy. Anh không thể cứ thế giữ tiền cọc vì chuyện anh chưa từng nhắc với em."
+     },
+     {
+      "sp": "David",
+      "role": "Chủ nhà",
+      "text": "Well, I didn't want to make a fuss while you were still here, and the building management gave me a hard time about it.",
+      "vi": "Thì anh không muốn làm ầm lên khi em còn ở đây, mà ban quản lý tòa nhà cứ làm khó anh chuyện đó mãi."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Look, I understand you had to deal with management, and to be fair, I did have friends over once for my graduation dinner. Still, our lease has no fine for a single unrecorded complaint—it honestly feels like you're giving me the runaround.",
+      "vi": "Nghe này, em hiểu anh phải làm việc với ban quản lý, và công bằng mà nói em đúng là có mời bạn đến ăn tối mừng tốt nghiệp một lần. Dù vậy, hợp đồng không hề có điều khoản phạt cho một phản ánh không biên bản—thật sự em thấy anh đang cố tình làm khó em."
+     },
+     {
+      "sp": "David",
+      "role": "Chủ nhà",
+      "text": "Don't take that tone with me. Look, the sofa cushion has a coffee ring too. That's not fair wear and tear.",
+      "vi": "Đừng nói kiểu đó với anh. Nhìn đi, đệm sofa còn có một vệt cà phê nữa kìa. Cái đó không phải hao mòn tự nhiên đâu."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Fair enough on the coffee stain—I'll happily cover professional sofa cleaning, which costs about five hundred thousand dong. What I won't accept is losing six million without an itemised breakdown.",
+      "vi": "Vệt cà phê thì em nhận—em sẵn sàng trả tiền giặt sofa chuyên nghiệp, hết tầm năm trăm nghìn đồng thôi. Điều em không chấp nhận là mất sáu triệu mà không có bảng kê chi tiết."
+     },
+     {
+      "sp": "David",
+      "role": "Chủ nhà",
+      "text": "Alright, fine. Give me until tomorrow noon to get a cleaner's receipt, and I'll wire the rest.",
+      "vi": "Thôi được rồi. Cho anh tới trưa mai lấy hóa đơn thợ giặt rồi anh chuyển khoản phần còn lại."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Please put it in writing right now on the handover sheet—only the verified sofa cleaning fee deducted, balance transferred by noon tomorrow—then I'll sign and hand over the keycards.",
+      "vi": "Anh vui lòng ghi rõ bằng văn bản ngay bây giờ lên biên bản bàn giao—chỉ trừ phí giặt sofa có hóa đơn, phần còn lại chuyển trước trưa mai—rồi em ký và bàn giao thẻ từ."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Bất ngờ đổi chủ nhà giữa lúc đang đòi cọc",
+    "setting": "Linh gọi video với quản lý Claire để chốt ngày hoàn tiền cọc sau khi đã trả phòng được một tuần.",
+    "tension": "Trách nhiệm trả cọc bị đùn đẩy giữa chủ cũ và chủ mới, kèm cáo buộc hư hại do rò rỉ nước.",
+    "twist": "Giữa cuộc gọi, Claire tiết lộ chủ nhà vừa bán căn hộ tuần trước và chủ mới phát hiện vết ố nước dưới bồn rửa—một sự cố ống nước mà Linh từng báo cách đây ba tháng.",
+    "lines": [
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "Hi Linh, thanks for hopping on the call. I know we promised your deposit back today, but something unexpected just came up on our end.",
+      "vi": "Chào Linh, cảm ơn em đã vào cuộc gọi. Chị biết bên chị hẹn hoàn cọc hôm nay, nhưng phía chị vừa phát sinh một chuyện bất ngờ."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Uh-oh, what happened? We already signed the clean handover sheet last Friday.",
+      "vi": "Ôi, có chuyện gì thế chị? Mình đã ký biên bản bàn giao không vấn đề gì từ thứ Sáu tuần trước rồi mà."
+     },
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "Well, the previous owner actually finalised selling the unit last week. The new buyer sent his own inspector yesterday, found water staining under the kitchen sink, and now neither owner wants to release your deposit until it's settled.",
+      "vi": "Chuyện là chủ cũ thực ra vừa hoàn tất bán căn hộ tuần trước. Người mua mới hôm qua cho thợ kiểm tra riêng, phát hiện vết ố nước dưới bồn rửa bếp, nên giờ chẳng chủ nào chịu nhả tiền cọc cho em tới khi giải quyết xong."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "Wait a second—are you telling me my deposit is stuck because of a sale I wasn't even notified about? And I specifically raised a concern about a slow drip under that sink three months ago!",
+      "vi": "Khoan đã—chị đang nói tiền cọc của em bị kẹt vì một thương vụ mua bán mà em thậm chí không được thông báo sao? Mà em đã đặc biệt báo về vụ rỉ nước nhẹ dưới bồn rửa đó cách đây ba tháng rồi!"
+     },
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "I know it sounds like we're giving you the runaround, Linh. The new owner is claiming the dampness warped the wooden shelf underneath.",
+      "vi": "Chị biết nghe cứ như bên chị đang đùn đẩy vòng vo vậy Linh. Chủ mới đang nói là chỗ ẩm làm cong ván gỗ phía dưới."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "To be fair to both of us, my contract is with the previous landlord, not the new buyer. Plus, a hidden pipe leak I reported in time is structural maintenance, not tenant damage—and certainly not grounds to withhold the deposit.",
+      "vi": "Công bằng cho cả hai bên nhé chị, hợp đồng của em ký với chủ cũ chứ không phải chủ mới. Hơn nữa, rò rỉ đường ống âm tường mà em đã báo kịp thời thuộc bảo trì kết cấu, không phải lỗi người thuê—và chắc chắn không phải lý do để giữ cọc."
+     },
+     {
+      "sp": "Claire",
+      "role": "Quản lý căn hộ",
+      "text": "You've got a solid point, especially if you still have those dated photos and messages. Forward them to me right after this call.",
+      "vi": "Em nói rất có lý, nhất là nếu em vẫn còn ảnh chụp và tin nhắn có ngày giờ. Gửi chuyển tiếp cho chị ngay sau cuộc gọi này nhé."
+     },
+     {
+      "sp": "Linh",
+      "role": "Người thuê nhà",
+      "text": "I'll email them within ten minutes. Please also put it in writing by five o'clock today who holds legal responsibility for my refund, along with an itemised breakdown if anyone still disputes it.",
+      "vi": "Em sẽ gửi email trong mười phút nữa. Chị cũng vui lòng xác nhận bằng văn bản trước năm giờ chiều nay xem ai chịu trách nhiệm pháp lý hoàn cọc cho em, kèm bảng kê chi tiết nếu vẫn có ai tranh chấp nhé."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Quản lý căn hộ / chủ nhà tại TP.HCM, muốn giữ lại một phần tiền cọc sau khi bạn trả phòng",
+   "userRole": "Người thuê căn hộ sắp trả phòng, cần bảo vệ quyền lợi lấy lại tiền cọc công bằng",
+   "brief": "Bạn vừa kết thúc hợp đồng thuê căn hộ một năm và đang làm thủ tục nhận lại 2 tháng tiền cọc. Chủ nhà viện nhiều lý do (vết trầy tường, bản lề lỏng, hàng xóm phàn nàn) để trừ tiền không rõ ràng. Hãy giữ thái độ bình tĩnh, viện dẫn bằng chứng và chốt phương án hoàn cọc bằng văn bản.",
+   "opening": "Thanks for coming in for the checkout inspection. Everything looks mostly fine, except for a few marks on the walls and the loose kitchen hinge—so I'll have to deduct three million dong from your deposit.",
+   "hiddenConstraints": [
+    "Baseline: AI ban đầu nhất quyết đòi trừ 3 triệu đồng và chỉ chịu giảm khi người học nêu rõ khái niệm hao mòn tự nhiên và đòi bảng kê chi tiết.",
+    "Friction: AI chỉ còn 5 phút trước cuộc hẹn tiếp theo, liên tục thúc giục ký biên bản ngay và đổ thêm lỗi tiếng ồn hàng xóm chưa từng có biên bản.",
+    "Curveball: Ở lượt thứ 3, AI bất ngờ thông báo chủ cũ vừa bán nhà nên không chịu giải ngân cọc cho tới khi xử lý vết thấm nước dưới bồn rửa."
+   ],
+   "mustUse": [
+    "fair wear and tear",
+    "itemised breakdown",
+    "put it in writing"
+   ],
+   "successCriteria": "Người học giữ thái độ chuyên nghiệp (không đôi co gay gắt), bác bỏ khoản trừ vô lý bằng lập luận/bằng chứng cụ thể, dùng đúng ít nhất 2 cụm mục tiêu và chốt được mốc thời gian hoàn cọc có xác nhận văn bản."
+  },
+  "formatTask": {
+   "instructions": "Thực hành đóng vai theo 4 bước cốt lõi dưới đây để giữ thế chủ động khi tranh chấp tiền cọc:",
+   "items": [
+    "Bước 1 — Ghi nhận ngắn gọn và tách bạch: thừa nhận thiện chí kiểm tra phòng, nhưng tách rõ phần hao mòn tự nhiên (fair wear and tear) khỏi hư hỏng do lỗi người dùng.",
+    "Bước 2 — Đưa bằng chứng có mốc thời gian: viện dẫn ảnh chụp lúc nhận nhà, tin nhắn Zalo/email đã báo hỏng trước đó hoặc điều khoản hợp đồng thuê.",
+    "Bước 3 — Yêu cầu minh bạch chi phí: không đồng ý con số ước lượng miệng; đề nghị bảng kê chi tiết từ thợ (itemised breakdown) và chỉ trả phần mình thực sự gây ra.",
+    "Bước 4 — Chốt bằng văn bản và hạn chuyển khoản: đề nghị ghi rõ số tiền hoàn lại và ngày chuyển khoản vào biên bản bàn giao hoặc email trước khi ký."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "fair wear and tear",
+    "core": "wear and tear",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/feə weər ənd teə/",
+    "en": "normal damage or ageing that happens to property through ordinary everyday use",
+    "vi": "hao mòn tự nhiên trong quá trình sử dụng bình thường",
+    "upgrade": {
+     "basic": "normal old marks from living here",
+     "better": "fair wear and tear over a twelve-month lease"
+    },
+    "ex": "Minor fading on the curtains after two years counts as fair wear and tear, not tenant negligence.",
+    "exVi": "Rèm cửa hơi bạc màu sau hai năm được tính là hao mòn tự nhiên, không phải lỗi bất cẩn của người thuê.",
+    "pron": "fair WEAR‿and TEAR (âm /r/ nối nhẹ trong Anh-Anh khi liền nguyên âm: wear‿and)"
+   },
+   {
+    "phrase": "withhold the deposit",
+    "core": "withhold",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/wɪðˈhəʊld ðə dɪˈpɒzɪt/",
+    "en": "to refuse to return part or all of a security deposit",
+    "vi": "giữ lại tiền cọc (không hoàn trả)",
+    "upgrade": {
+     "basic": "keep my deposit money",
+     "better": "withhold the deposit without clear justification"
+    },
+    "ex": "A landlord cannot legally withhold the deposit simply because they want to renovate the flat.",
+    "exVi": "Chủ nhà không thể hợp pháp giữ lại tiền cọc chỉ vì muốn sửa sang lại căn hộ.",
+    "pron": "withHOLD the dePOsit (trọng âm rơi vào âm tiết hai ở cả hai từ)"
+   },
+   {
+    "phrase": "itemised breakdown",
+    "core": "breakdown",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˈaɪtəmaɪzd ˈbreɪkdaʊn/",
+    "en": "a detailed list showing the exact cost of each individual item or repair",
+    "vi": "bảng kê chi tiết từng hạng mục chi phí",
+    "upgrade": {
+     "basic": "a list of all prices",
+     "better": "an itemised breakdown of the repair costs"
+    },
+    "ex": "Before approving any contractor invoice, our procurement team always asks for an itemised breakdown.",
+    "exVi": "Trước khi duyệt hóa đơn nhà thầu, đội thu mua của chúng tôi luôn yêu cầu bảng kê chi tiết từng khoản.",
+    "pron": "Itemised BREAKdown (giảm nhẹ đuôi -ed thành /d/ nối sang /b/)"
+   },
+   {
+    "phrase": "put it in writing",
+    "core": "in writing",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/pʊt ɪt ɪn ˈraɪtɪŋ/",
+    "en": "to write down an agreement or promise officially so there is proof",
+    "vi": "xác nhận bằng văn bản (email, tin nhắn chính thức, biên bản)",
+    "upgrade": {
+     "basic": "write it down on paper",
+     "better": "put it in writing so both sides have a clear record"
+    },
+    "ex": "Verbal promises are easy to forget, so make sure the agent puts the fee waiver in writing.",
+    "exVi": "Lời hứa miệng rất dễ quên, nên hãy đảm bảo môi giới xác nhận việc miễn phí bằng văn bản.",
+    "pron": "put‿it‿in WRIting (nối liền put-it-in nhanh, nhấn mạnh WRI-)"
+   },
+   {
+    "phrase": "raise a concern",
+    "core": "concern",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/reɪz ə kənˈsɜːn/",
+    "en": "to bring up a worry or problem so that it can be addressed",
+    "vi": "nêu vấn đề đáng lo ngại / phản ánh sự cố để xử lý",
+    "upgrade": {
+     "basic": "tell someone about a problem",
+     "better": "raise a concern early on so it's documented"
+    },
+    "ex": "Several residents raised a concern about the broken basement gate at last night's building meeting.",
+    "exVi": "Nhiều cư dân đã nêu lo ngại về cổng tầng hầm bị hỏng trong cuộc họp tòa nhà tối qua.",
+    "pron": "raise‿a conCERN (nối /z/ sang /ə/, nhấn âm CERN)"
+   },
+   {
+    "phrase": "give someone the runaround",
+    "core": "runaround",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/ɡɪv ˈsʌmwʌn ðə ˈrʌnəraʊnd/",
+    "en": "to avoid answering or helping someone directly by making excuses or sending them to different people",
+    "vi": "đùn đẩy vòng vo, câu giờ làm khó",
+    "upgrade": {
+     "basic": "waste my time and not answer directly",
+     "better": "give me the runaround instead of addressing the issue"
+    },
+    "ex": "After three calls to the internet provider, I felt like customer support was just giving me the runaround.",
+    "exVi": "Sau ba cuộc gọi cho nhà mạng, tôi thấy bộ phận hỗ trợ cứ đùn đẩy vòng vo mãi.",
+    "pron": "give someone the RUNaround (nhấn mạnh âm RUN, đọc lướt -around)"
+   },
+   {
+    "phrase": "to be fair",
+    "core": "to be fair",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/tə bi feə/",
+    "en": "used to introduce a balanced point or acknowledge the other side before giving your own view",
+    "vi": "công bằng mà nói / nói đi cũng phải nói lại",
+    "upgrade": {
+     "basic": "actually, I think",
+     "better": "to be fair, I see your point, though..."
+    },
+    "ex": "To be fair, the building security guards are always helpful, even when the management office is slow.",
+    "exVi": "Công bằng mà nói, bảo vệ tòa nhà lúc nào cũng nhiệt tình, dù ban quản lý xử lý hơi chậm.",
+    "pron": "tə be FAIR (đọc lướt 'to' thành /tə/, nhấn vào FAIR)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "keep the noise down",
+    "core": "keep",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/kiːp ðə nɔɪz daʊn/",
+    "en": "to make less noise, especially out of consideration for others",
+    "vi": "giữ trật tự, giảm bớt tiếng ồn",
+    "upgrade": {
+     "basic": "be quiet please",
+     "better": "would you mind keeping the noise down after ten?"
+    },
+    "ex": "We politely asked the flat next door to keep the noise down because we had an early presentation.",
+    "exVi": "Chúng tôi lịch sự nhờ căn hộ bên cạnh giảm tiếng ồn vì sáng hôm sau có buổi thuyết trình sớm.",
+    "pron": "keep the NOISE down (nhấn NOISE và DOWN)",
+    "context": "Nhắc nhở hàng xóm hoặc giao tiếp nội quy chung cư"
+   },
+   {
+    "phrase": "chase up a repair",
+    "core": "chase up",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/tʃeɪs ʌp ə rɪˈpeə/",
+    "en": "to contact someone again to make sure a promised repair actually gets done",
+    "vi": "giục / theo sát tiến độ sửa chữa",
+    "upgrade": {
+     "basic": "ask again about fixing it",
+     "better": "chase up the air-conditioning repair before the weekend"
+    },
+    "ex": "I had to chase up the plumbing repair twice before the technician finally showed up on Thursday.",
+    "exVi": "Tôi phải giục vụ sửa ống nước hai lần thì thợ mới chịu xuất hiện vào thứ Năm.",
+    "pron": "chase‿UP‿a rePAIR (nối âm liên tiếp chase-up-a)",
+    "context": "Đôn đốc ban quản lý hoặc thợ sửa đồ hỏng trong nhà thuê"
+   },
+   {
+    "phrase": "split the utility bills",
+    "core": "split",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/splɪt ðə juːˈtɪləti bɪlz/",
+    "en": "to divide the cost of electricity, water, and internet among flatmates",
+    "vi": "chia tiền điện nước, internet với bạn cùng phòng",
+    "upgrade": {
+     "basic": "share the electricity and water money",
+     "better": "split the utility bills evenly every month"
+    },
+    "ex": "My flatmate and I split the utility bills fifty-fifty and log everything in a shared spreadsheet.",
+    "exVi": "Tôi và bạn cùng phòng chia đôi tiền điện nước rồi ghi hết vào một bảng tính dùng chung.",
+    "pron": "split the uTIlity BILLS (nhấn TI và BILLS)",
+    "context": "Thỏa thuận tài chính khi ở ghép căn hộ"
+   },
+   {
+    "phrase": "sort out the paperwork",
+    "core": "sort out",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/sɔːt aʊt ðə ˈpeɪpəwɜːk/",
+    "en": "to deal with and finish official forms, contracts, or documents",
+    "vi": "lo liệu / xử lý xong giấy tờ thủ tục",
+    "upgrade": {
+     "basic": "finish all the documents",
+     "better": "sort out the residency paperwork as soon as we move in"
+    },
+    "ex": "It only took an hour at the ward office to sort out the temporary residence paperwork.",
+    "exVi": "Chỉ mất một tiếng ở công an phường là lo xong giấy tờ đăng ký tạm trú.",
+    "pron": "sort‿OUT the PAperwork (nối /t/ sang /aʊ/)",
+    "context": "Làm thủ tục tạm trú, hợp đồng điện nước hoặc bàn giao chìa khóa"
+   },
+   {
+    "phrase": "on the bright side",
+    "core": "bright side",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/ɒn ðə ˈbraɪt saɪd/",
+    "en": "used to point out a positive aspect of an otherwise annoying situation",
+    "vi": "nhìn theo mặt tích cực thì / may mà...",
+    "upgrade": {
+     "basic": "the good thing is",
+     "better": "on the bright side, my new flat is ten minutes closer to work"
+    },
+    "ex": "Moving in the rainy season was exhausting, but on the bright side, the rent is way lower.",
+    "exVi": "Chuyển nhà giữa mùa mưa mệt thật, nhưng nhìn theo mặt tích cực thì tiền thuê rẻ hơn hẳn.",
+    "pron": "on the BRIGHT side (t nối nhẹ với s: brigh-side, nhấn BRIGHT)",
+    "context": "Tự trấn an hoặc chuyển hướng tích cực khi gặp rắc rối chuyển nhà"
+   }
+  ],
+  "listenTraps": [
+   "Câu 'Three million seems awfully steep' (Baseline): 'awfully' không có nghĩa là 'tệ hại' mà mang nghĩa nhấn mạnh 'rất, quá mức' (= very expensive). Người nghe B1 dễ hiểu nhầm sang nghĩa tiêu cực chung chung.",
+   "Câu 'I'd actually raised a concern' (Baseline): 'I'd' (= I had) nói lướt rất nhanh sát âm /aɪd/, dễ nghe thành 'I actually raised'. Chú ý động từ quá khứ phân từ 'raised' và ngữ cảnh 'back in March' để nhận ra thì quá khứ hoàn thành.",
+   "Câu 'Don't take that tone with me' (Friction): âm /t/ cuối 'Don't' bị nuốt trước /t/ của 'take' (/dəʊn teɪk/), đồng thời ngữ điệu xuống gắt ở 'tone' báo hiệu chủ nhà đang bực mình — cần hạ giọng mềm lại trước khi tiếp tục lập luận."
+  ],
+  "questions": [
+   "Ở kịch bản Baseline, tại sao Claire đồng ý không tính phí sửa bản lề tủ bếp cho Linh? (Vì Linh có ảnh chụp tin nhắn Zalo chứng minh đã báo lỗi từ tháng Ba nhưng đội kỹ thuật không đến sửa.)",
+   "Ở kịch bản Friction, Linh chấp nhận thanh toán khoản phí nào và bác bỏ khoản nào? (Linh đồng ý trả khoảng 500.000 đồng tiền giặt vết cà phê trên sofa có hóa đơn, nhưng bác bỏ khoản phạt 6 triệu vì phản ánh tiếng ồn không có biên bản.)",
+   "Trong tình huống Curveball, lý do pháp lý nào giúp Linh không phải chịu trách nhiệm cho vết ố nước dưới bồn rửa? (Hợp đồng của Linh ký với chủ cũ, và sự cố rò rỉ đường ống âm tường đã được Linh báo từ 3 tháng trước nên thuộc bảo trì kết cấu.)"
+  ]
+ },
+ {
+  "code": "E02",
+  "area": "Đời sống",
+  "topic": "Sức khỏe & tinh thần",
+  "titleVi": "Mô tả triệu chứng, hỏi thuốc và bảo hiểm sức khỏe",
+  "titleEn": "Describing Symptoms, Medication & Health Coverage",
+  "level": "B1+",
+  "format": "errorspot",
+  "register": "Neutral",
+  "goal": "Diễn đạt triệu chứng sức khỏe và tình trạng mất ngủ do căng thẳng một cách chính xác, hỏi rõ cách dùng thuốc với dược sĩ và làm việc rành mạch với tổng đài bảo hiểm y tế.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Khám triệu chứng mất ngủ và đau đầu căng thẳng tại phòng khám quốc tế",
+    "setting": "Khoa đến phòng khám quốc tế ở Quận 1 vì hai tuần liền mất ngủ do áp lực tìm việc, kèm đau đầu âm ỉ và hơi trào ngược dạ dày.",
+    "tension": "Khoa cần mô tả đúng triệu chứng mà không dịch từng từ từ tiếng Việt, đồng thời hỏi rõ chi phí có được bảo lãnh viện phí hay không.",
+    "lines": [
+     {
+      "sp": "Dr. Patel",
+      "role": "Bác sĩ đa khoa",
+      "text": "Good morning, Khoa. What brings you in today? Are you feeling like you've come down with something?",
+      "vi": "Chào buổi sáng Khoa. Hôm nay có chuyện gì khiến bạn tới khám vậy? Bạn thấy mình như sắp bị ốm hay nhiễm bệnh gì à?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Bệnh nhân",
+      "text": "Not a cold or fever, Doctor. For the past two weeks I've had trouble sleeping—I keep waking up around three in the morning with a dull headache behind my eyes.",
+      "vi": "Không phải cảm hay sốt đâu bác sĩ. Hai tuần nay tôi khó ngủ lắm—cứ tầm ba giờ sáng là tỉnh giấc với cơn đau đầu âm ỉ sau hốc mắt."
+     },
+     {
+      "sp": "Dr. Patel",
+      "role": "Bác sĩ đa khoa",
+      "text": "That sounds exhausting. Have you been under extra stress lately, or noticing any stomach discomfort as well?",
+      "vi": "Nghe mệt mỏi thật. Gần đây bạn có chịu thêm áp lực gì không, hay có thấy khó chịu vùng dạ dày không?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Bệnh nhân",
+      "text": "Come to think of it, yes—I've been preparing for back-to-back job interviews, drinking way too much iced coffee, and getting mild heartburn at night.",
+      "vi": "Nghĩ lại thì đúng thật—tôi đang ôn cho mấy buổi phỏng vấn xin việc liên tiếp, uống quá nhiều cà phê đá, và tối hay bị ợ nóng nhẹ."
+     },
+     {
+      "sp": "Dr. Patel",
+      "role": "Bác sĩ đa khoa",
+      "text": "Right, stress and late caffeine are a classic combination. I'd avoid sleeping pills for now and start with magnesium plus a gentle antacid. Some over-the-counter medication can help, too.",
+      "vi": "Đúng rồi, căng thẳng cộng với uống cà phê muộn là bộ đôi kinh điển luôn. Hiện tại tôi tránh kê thuốc ngủ mà sẽ bắt đầu bằng magie kèm thuốc trung hòa axit nhẹ. Một vài loại thuốc không kê đơn cũng hỗ trợ được."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Bệnh nhân",
+      "text": "That's a relief—I really can't afford to feel groggy during my interview on Thursday. Also, does your clinic offer direct billing with my private health insurer?",
+      "vi": "Nghe vậy nhẹ cả người—tôi thật sự không thể để đầu óc lờ đờ trong buổi phỏng vấn thứ Năm được. À, phòng khám mình có hỗ trợ bảo lãnh viện phí trực tiếp với bảo hiểm sức khỏe tư nhân của tôi không ạ?"
+     },
+     {
+      "sp": "Dr. Patel",
+      "role": "Bác sĩ đa khoa",
+      "text": "Yes, reception handles direct billing for most major insurers. Just ask them to check your card before you pay, and try cutting caffeine after two p.m.",
+      "vi": "Có đấy, quầy lễ tân làm bảo lãnh trực tiếp cho hầu hết hãng bảo hiểm lớn. Bạn cứ nhờ họ kiểm tra thẻ trước khi thanh toán, và thử ngưng uống cà phê sau hai giờ chiều nhé."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Bệnh nhân",
+      "text": "Will do. Thanks so much for explaining everything so clearly, Doctor.",
+      "vi": "Tôi sẽ làm theo. Cảm ơn bác sĩ đã giải thích mọi thứ rất rõ ràng ạ."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Hỏi liều dùng thuốc tại nhà thuốc đông khách",
+    "setting": "Khoa ra quầy thuốc gần phòng khám để mua thuốc dạ dày và thuốc giảm đau không kê đơn; hàng người phía sau khá dài khiến dược sĩ Hannah nói rất nhanh.",
+    "tension": "Dược sĩ vội vàng, Khoa nghe nhầm hướng dẫn uống trước hay sau ăn và lo ngại tác dụng phụ gây buồn ngủ.",
+    "lines": [
+     {
+      "sp": "Hannah",
+      "role": "Dược sĩ",
+      "text": "Next please! Hi, here's the acid reducer and the mild painkiller. Take one acid tablet first thing on an empty stomach, and the painkiller only with meals—next?",
+      "vi": "Mời người tiếp theo ạ! Chào anh, đây là thuốc giảm axit và thuốc giảm đau nhẹ. Uống một viên dạ dày đầu tiên lúc bụng đói, còn thuốc giảm đau chỉ uống kèm bữa ăn—người tiếp theo?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Khách mua thuốc",
+      "text": "Sorry to hold up the line for thirty seconds, but could you slow down just a bit? Did you say to take both on an empty stomach?",
+      "vi": "Xin lỗi làm chậm hàng ba mươi giây, nhưng chị nói chậm lại một chút được không ạ? Chị vừa nói uống cả hai loại lúc bụng đói sao?"
+     },
+     {
+      "sp": "Hannah",
+      "role": "Dược sĩ",
+      "text": "Oh, good catch—definitely not both! Only the stomach tablet goes on an empty stomach, thirty minutes before breakfast. The painkiller will irritate your stomach if you haven't eaten.",
+      "vi": "Ồ, anh hỏi lại rất đúng—tuyệt đối không uống cả hai cùng lúc bụng đói nhé! Chỉ viên dạ dày mới uống lúc đói, trước bữa sáng ba mươi phút. Thuốc giảm đau sẽ gây xót dạ dày nếu anh chưa ăn gì."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Khách mua thuốc",
+      "text": "Got it, thanks for clarifying. And will either of these cause drowsiness? I've already had trouble sleeping, so I don't want anything that makes me foggy in the afternoon.",
+      "vi": "Tôi hiểu rồi, cảm ơn chị đã nói rõ. Với lại có loại nào trong hai loại này gây buồn ngủ không chị? Tôi vốn đã khó ngủ rồi nên không muốn thuốc gì làm đầu óc mơ màng buổi chiều đâu."
+     },
+     {
+      "sp": "Hannah",
+      "role": "Dược sĩ",
+      "text": "Neither is sedating, so you're safe there. Are you taking any other over-the-counter medication, like herbal sleep teas or cold tablets?",
+      "vi": "Cả hai đều không gây buồn ngủ nên anh yên tâm. Anh có đang dùng thêm loại thuốc không kê đơn nào khác, như trà ngủ thảo dược hay thuốc cảm không?"
+     },
+     {
+      "sp": "Khoa",
+      "role": "Khách mua thuốc",
+      "text": "Come to think of it, I took a decongestant yesterday because I thought I might be coming down with something.",
+      "vi": "Nghĩ lại thì hôm qua tôi có uống một viên thông mũi vì tưởng mình sắp bị cảm."
+     },
+     {
+      "sp": "Hannah",
+      "role": "Dược sĩ",
+      "text": "Ah! Some decongestants actually act like stimulants and wreck your sleep. Skip that tonight, and I'll scribble the exact times right on the boxes for you.",
+      "vi": "À! Một số thuốc thông mũi thực ra có tác dụng kích thích và phá giấc ngủ đấy. Tối nay anh ngưng viên đó nhé, để tôi ghi nhanh giờ uống chính xác ngay lên vỏ hộp cho anh."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Tổng đài bảo hiểm từ chối bảo lãnh vì thời gian chờ và mã bệnh",
+    "setting": "Khoa gọi đường dây nóng bảo hiểm sức khỏe để hỏi về thủ tục thanh toán trực tiếp cho lần tái khám chuyên khoa giấc ngủ sắp tới.",
+    "tension": "Khách hàng mới mua bảo hiểm chưa hiểu hết điều khoản loại trừ và mã hóa đơn của phòng khám.",
+    "twist": "Giữa cuộc gọi, nhân viên Rachel thông báo hợp đồng có thời gian chờ 30 ngày cho bệnh lý liên quan đến căng thẳng, đồng thời phòng khám lần trước lại xuất hóa đơn theo mã kiểm tra dự phòng không được chi trả.",
+    "lines": [
+     {
+      "sp": "Rachel",
+      "role": "Nhân viên tổng đài bảo hiểm",
+      "text": "Thanks for holding, Khoa. I've pulled up your policy for next week's sleep consultation, and I'm afraid we can't approve direct billing just yet.",
+      "vi": "Cảm ơn anh đã chờ máy nhé Khoa. Tôi vừa mở hồ sơ hợp đồng của anh cho buổi khám giấc ngủ tuần tới, nhưng rất tiếc bên tôi chưa duyệt bảo lãnh viện phí trực tiếp được."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Người tham gia bảo hiểm",
+      "text": "Wait, really? The clinic reception told me my plan was in-network. Is it a coverage limit issue?",
+      "vi": "Khoan đã, thật sao chị? Lễ tân phòng khám nói gói của tôi nằm trong hệ thống liên kết mà. Do vấn đề hạn mức chi trả à?"
+     },
+     {
+      "sp": "Rachel",
+      "role": "Nhân viên tổng đài bảo hiểm",
+      "text": "Actually, two snags popped up. First, your policy started three weeks ago, and non-emergency stress consultations fall under a thirty-day waiting period. Second, last week's clinic coded your visit as a routine preventive check-up, which isn't covered.",
+      "vi": "Thật ra có hai trục trặc nảy sinh. Thứ nhất, hợp đồng của anh mới hiệu lực ba tuần, còn khám liên quan căng thẳng không khẩn cấp thuộc diện thời gian chờ ba mươi ngày. Thứ hai, phòng khám tuần trước lại mã hóa lượt khám của anh là kiểm tra dự phòng định kỳ, mục này không được chi trả."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Người tham gia bảo hiểm",
+      "text": "Hold on—that doesn't sound right. I didn't go in for a routine check-up; I went in because I've had trouble sleeping and persistent headaches, which are real symptoms.",
+      "vi": "Khoan đã—nghe không đúng lắm chị ơi. Tôi không hề đi khám sức khỏe định kỳ; tôi đi khám vì mất ngủ kéo dài và đau đầu liên tục, đó là triệu chứng bệnh thật sự mà."
+     },
+     {
+      "sp": "Rachel",
+      "role": "Nhân viên tổng đài bảo hiểm",
+      "text": "I hear you, and if the doctor updates the medical report with the diagnostic code for tension headaches and acid reflux, you can submit a reimbursement claim for last week's bill.",
+      "vi": "Tôi hiểu ý anh, và nếu bác sĩ cập nhật lại bệnh án với mã chẩn đoán đau đầu căng thẳng và trào ngược dạ dày thì anh có thể nộp hồ sơ hoàn tiền cho hóa đơn tuần trước."
+     },
+     {
+      "sp": "Khoa",
+      "role": "Người tham gia bảo hiểm",
+      "text": "Okay, that helps a lot. And for next week's appointment—come to think of it, if I push it back by ten days so it's past the waiting period, will direct billing go through?",
+      "vi": "Được rồi, thông tin đó rất hữu ích. Còn lịch hẹn tuần tới—nghĩ lại thì nếu tôi dời lại mười ngày để qua thời gian chờ, bảo lãnh trực tiếp có được duyệt không chị?"
+     },
+     {
+      "sp": "Rachel",
+      "role": "Nhân viên tổng đài bảo hiểm",
+      "text": "As long as it's billed as a symptomatic consultation and not an excluded mental-health therapy session, yes. I'll email you the exact claim checklist so you don't get caught out again.",
+      "vi": "Miễn là xuất hóa đơn theo diện khám triệu chứng chứ không phải buổi trị liệu tâm lý thuộc diện loại trừ thì có nhé anh. Tôi sẽ gửi email danh sách giấy tờ hoàn tiền chính xác để anh không bị vướng nữa."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Bác sĩ đa khoa hoặc dược sĩ tại phòng khám quốc tế ở TP.HCM",
+   "userRole": "Bệnh nhân đang bị mất ngủ do căng thẳng, đau đầu và muốn hỏi rõ về thuốc cũng như bảo hiểm",
+   "brief": "Hai tuần nay bạn bị mất ngủ, đau đầu âm ỉ và hơi ợ nóng vì căng thẳng chuẩn bị phỏng vấn xin việc. Hãy mô tả triệu chứng tự nhiên bằng tiếng Anh, hỏi kỹ cách dùng thuốc để không bị buồn ngủ ban ngày và kiểm tra quyền lợi bảo hiểm.",
+   "opening": "Hello! Have a seat. You mentioned at reception that you haven't been feeling your best lately—what kind of symptoms have you been having?",
+   "hiddenConstraints": [
+    "Baseline: AI ban đầu tưởng người học bị cảm cúm thông thường và đề nghị kê thuốc ngủ nhẹ; người học phải làm rõ triệu chứng do căng thẳng và từ chối thuốc gây buồn ngủ.",
+    "Friction: AI đóng vai dược sĩ đang có hàng dài khách đợi, nói rất nhanh gộp chung liều dùng hai loại thuốc khiến người học phải ngắt lời khéo để xác nhận lại.",
+    "Curveball: Ở lượt thứ 3, AI báo gói bảo hiểm vẫn đang trong thời gian chờ 30 ngày và hóa đơn tuần trước bị ghi nhầm mã khám định kỳ."
+   ],
+   "mustUse": [
+    "have trouble sleeping",
+    "take on an empty stomach",
+    "direct billing"
+   ],
+   "successCriteria": "Người học mô tả triệu chứng đúng collocation (không dùng lỗi dịch từng chữ như 'eat medicine' hay 'sick in head'), hỏi xác nhận rõ thời điểm uống thuốc và xử lý gọn vấn đề bảo hiểm."
+  },
+  "formatTask": {
+   "instructions": "Tìm lỗi sai về kết hợp từ (collocation), văn phong hoặc cách diễn đạt mơ hồ trong 5 câu tiếng Anh thường gặp khi đi khám bệnh/hỏi bảo hiểm, sau đó tập đọc to cả 2 cách sửa tự nhiên hơn:",
+   "items": [
+    {
+     "wrong": "I have to eat two medicines every morning before breakfast.",
+     "fix1": "I have to take two tablets every morning on an empty stomach.",
+     "fix2": "I'm supposed to take two pills first thing before breakfast.",
+     "why": "Trong tiếng Anh không nói 'eat medicine' và 'medicine' là danh từ không đếm được ở nghĩa thuốc uống; dùng 'take medication/tablets/pills' kết hợp với 'on an empty stomach'."
+    },
+    {
+     "wrong": "Last week I did a health check-up because my sleep was very bad.",
+     "fix1": "Last week I had a check-up because I've been having trouble sleeping.",
+     "fix2": "I went for a medical check-up last week as my sleep has been really poor.",
+     "why": "Collocation chuẩn là 'have / go for a check-up' (không dùng 'do a check-up'), và 'have trouble sleeping' tự nhiên hơn 'my sleep was very bad'."
+    },
+    {
+     "wrong": "Hey Doctor, give me some strong pills that don't make me sleepy.",
+     "fix1": "Doctor, could you recommend a non-drowsy option?",
+     "fix2": "Is there anything effective that won't cause drowsiness during the day?",
+     "why": "Câu gốc dùng mệnh lệnh 'Hey Doctor, give me...' quá suồng sã và hơi bất lịch sự; đổi sang câu hỏi lịch sự kèm cụm chuẩn 'non-drowsy' hoặc 'cause drowsiness'."
+    },
+    {
+     "wrong": "My stomach feels weird and my head hurts sometimes recently.",
+     "fix1": "I've been getting mild heartburn at night and a dull headache behind my eyes.",
+     "fix2": "For the past two weeks, I've had intermittent headaches and some stomach discomfort after meals.",
+     "why": "Câu gốc quá mơ hồ ('weird', 'sometimes'), khiến bác sĩ khó chẩn đoán; nên nêu rõ tính chất cơn đau (dull/throbbing), vị trí, thời điểm và khoảng thời gian kéo dài."
+    },
+    {
+     "wrong": "Does my insurance pay directly for this bill or I must pay first?",
+     "fix1": "Does your clinic offer direct billing, or do I need to pay upfront and submit a claim?",
+     "fix2": "Is this covered under direct billing, or will it be a pay-and-claim visit?",
+     "why": "Thiếu trợ động từ ở vế sau ('or do I need to...') và thiếu thuật ngữ bảo hiểm chuẩn: 'direct billing' (bảo lãnh trực tiếp) đối lập với 'pay upfront and submit a claim' (trả trước rồi nộp hồ sơ hoàn tiền)."
+    }
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "come down with something",
+    "core": "come down with",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/kʌm daʊn wɪð ˈsʌmθɪŋ/",
+    "en": "to start to suffer from a mild illness such as a cold or flu",
+    "vi": "bắt đầu chớm bệnh / sắp bị cảm ốm",
+    "upgrade": {
+     "basic": "start getting sick",
+     "better": "feel like I'm coming down with something"
+    },
+    "ex": "My throat feels scratchy today—I hope I'm not coming down with the flu right before my trip.",
+    "exVi": "Hôm nay cổ họng tôi hơi rát—hy vọng không bị chớm cúm ngay trước chuyến đi.",
+    "pron": "come DOWN with something (nhấn DOWN, đọc lướt 'with' thành /wɪð/)"
+   },
+   {
+    "phrase": "have trouble sleeping",
+    "core": "trouble sleeping",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/hæv ˈtrʌbl ˈsliːpɪŋ/",
+    "en": "to find it difficult to fall asleep or stay asleep",
+    "vi": "khó ngủ / mất ngủ",
+    "upgrade": {
+     "basic": "cannot sleep well",
+     "better": "have trouble sleeping whenever work piles up"
+    },
+    "ex": "She's been having trouble sleeping ever since her team switched to night-shift coordination with Europe.",
+    "exVi": "Cô ấy bị khó ngủ từ hồi nhóm chuyển sang làm ca tối để phối hợp với đầu châu Âu.",
+    "pron": "have TROUble SLEEping (nhấn TROU- và SLEE-)"
+   },
+   {
+    "phrase": "take on an empty stomach",
+    "core": "empty stomach",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/teɪk ɒn ən ˈempti ˈstʌmək/",
+    "en": "to swallow medicine or drink something before eating any food",
+    "vi": "uống lúc bụng đói (trước khi ăn)",
+    "upgrade": {
+     "basic": "drink before eating food",
+     "better": "take the tablet on an empty stomach thirty minutes before breakfast"
+    },
+    "ex": "Never take strong anti-inflammatory painkillers on an empty stomach, or you'll get stomach pain.",
+    "exVi": "Đừng bao giờ uống thuốc giảm đau kháng viêm mạnh lúc bụng đói, không là đau dạ dày đấy.",
+    "pron": "take‿on‿an EMPty STOMach (nối take-on-an mượt, nhấn EMP- và STOM-)"
+   },
+   {
+    "phrase": "over-the-counter medication",
+    "core": "over-the-counter",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˌəʊvə ðə ˈkaʊntə ˌmedɪˈkeɪʃn/",
+    "en": "medicine that you can buy at a pharmacy without a doctor's prescription",
+    "vi": "thuốc không kê đơn (mua trực tiếp tại quầy)",
+    "upgrade": {
+     "basic": "normal pharmacy medicine without doctor paper",
+     "better": "over-the-counter medication for mild allergies"
+    },
+    "ex": "For a mild tension headache, over-the-counter medication is usually enough.",
+    "exVi": "Với cơn đau đầu căng thẳng nhẹ, thuốc không kê đơn thường là đủ rồi.",
+    "pron": "over-the-COUNter mediCAtion (nhấn COUN- và CA-)"
+   },
+   {
+    "phrase": "direct billing",
+    "core": "direct billing",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/daɪˈrekt ˈbɪlɪŋ/",
+    "en": "an arrangement where a hospital or clinic bills your insurance company directly instead of making you pay first",
+    "vi": "bảo lãnh viện phí trực tiếp",
+    "upgrade": {
+     "basic": "insurance pays the hospital directly",
+     "better": "confirm whether the clinic supports direct billing"
+    },
+    "ex": "One great perk of the company health plan is direct billing at most private clinics in Ho Chi Minh City.",
+    "exVi": "Một quyền lợi rất hay của gói bảo hiểm công ty là bảo lãnh viện phí trực tiếp ở hầu hết phòng khám tư tại TP.HCM.",
+    "pron": "diRECT BILLing (cũng đọc được /dəˈrekt/)"
+   },
+   {
+    "phrase": "waiting period",
+    "core": "waiting period",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˈweɪtɪŋ ˈpɪəriəd/",
+    "en": "a set length of time after a policy starts before certain benefits can be claimed",
+    "vi": "thời gian chờ (trong hợp đồng bảo hiểm)",
+    "upgrade": {
+     "basic": "days you must wait before using insurance",
+     "better": "check if the treatment is subject to a thirty-day waiting period"
+    },
+    "ex": "Dental benefits under this policy only kick in after a six-month waiting period.",
+    "exVi": "Quyền lợi nha khoa trong hợp đồng này chỉ bắt đầu có hiệu lực sau thời gian chờ sáu tháng.",
+    "pron": "WAIting PEriod (nhấn WAI- và PE-)"
+   },
+   {
+    "phrase": "come to think of it",
+    "core": "come to think of it",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/kʌm tə ˈθɪŋk əv ɪt/",
+    "en": "used when you suddenly remember or realise something relevant while speaking",
+    "vi": "nghĩ lại thì / nhắc mới nhớ là",
+    "upgrade": {
+     "basic": "oh, I just remembered",
+     "better": "come to think of it, the headaches started right after I increased my coffee intake"
+    },
+    "ex": "Come to think of it, I haven't booked my annual health check since I graduated.",
+    "exVi": "Nghĩ lại thì từ lúc ra trường tới giờ tôi chưa đặt lịch khám sức khỏe tổng quát lần nào.",
+    "pron": "come tə THINK‿əv‿it (lướt 'to' và 'of', nối think-of-it)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "burn the candle at both ends",
+    "core": "both ends",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/bɜːn ðə ˈkændl ət bəʊθ endz/",
+    "en": "to work or stay active from early morning until late at night without enough rest",
+    "vi": "vắt kiệt sức, cày cuốc sáng sớm tới tối khuya",
+    "upgrade": {
+     "basic": "work too hard day and night",
+     "better": "stop burning the candle at both ends before you burn out"
+    },
+    "ex": "Taking an evening Excel course while working overtime means you're burning the candle at both ends.",
+    "exVi": "Vừa học lớp Excel buổi tối vừa tăng ca là bạn đang vắt kiệt sức mình đấy.",
+    "pron": "burn the CANdle‿at both ENDS",
+    "context": "Nói về tình trạng làm việc, học tập quá tải dẫn đến kiệt sức"
+   },
+   {
+    "phrase": "call in sick",
+    "core": "call in",
+    "bucket": "work",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/kɔːl ɪn sɪk/",
+    "en": "to phone or message your workplace to say you cannot come to work because you are ill",
+    "vi": "báo nghỉ ốm với công ty / sếp",
+    "upgrade": {
+     "basic": "tell my boss I am sick and can't go to work",
+     "better": "call in sick early so the team can cover my urgent emails"
+    },
+    "ex": "If your fever doesn't drop by tomorrow morning, just call in sick and get some proper rest.",
+    "exVi": "Nếu sáng mai sốt không hạ thì cứ báo nghỉ ốm rồi nghỉ ngơi cho đàng hoàng đi.",
+    "pron": "call‿IN SICK (nối /l/ sang /ɪ/)",
+    "context": "Xin nghỉ ốm với quản lý hoặc bộ phận nhân sự"
+   },
+   {
+    "phrase": "now that you mention it",
+    "core": "mention it",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/naʊ ðət juː ˈmenʃn ɪt/",
+    "en": "used when someone's comment reminds you of a detail you had forgotten",
+    "vi": "nghe bạn/bác sĩ nhắc tôi mới nhớ ra",
+    "upgrade": {
+     "basic": "yes, you reminded me",
+     "better": "now that you mention it, I did switch to a new brand of coffee last week"
+    },
+    "ex": "Now that you mention it, my neck has felt really stiff since I started working on my laptop in bed.",
+    "exVi": "Nghe anh nhắc tôi mới để ý, cổ tôi cứng đơ từ hồi hay ngồi làm laptop trên giường.",
+    "pron": "now ðət you MENtion‿it (đọc lướt 'that', nối mention-it)",
+    "context": "Chợt nhớ ra chi tiết triệu chứng hoặc thói quen khi bác sĩ hỏi thăm"
+   },
+   {
+    "phrase": "for what it's worth",
+    "core": "worth",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/fə wɒt ɪts wɜːθ/",
+    "en": "used before giving advice or an opinion modestly, without forcing the listener to agree",
+    "vi": "không biết có giúp ích được không, nhưng theo mình thì...",
+    "upgrade": {
+     "basic": "this is my small advice",
+     "better": "for what it's worth, putting your phone outside the bedroom really helps"
+    },
+    "ex": "For what it's worth, a twenty-minute walk around the park after dinner fixed my insomnia.",
+    "exVi": "Không biết có hợp với bạn không, nhưng đi bộ hai mươi phút quanh công viên sau bữa tối đã chữa khỏi chứng mất ngủ của mình.",
+    "pron": "fə WHAT‿it's WORTH (lướt 'for' thành /fə/, nhấn WHAT và WORTH)",
+    "context": "Góp ý nhẹ nhàng về sức khỏe hoặc cân bằng công việc cho bạn bè, đồng nghiệp"
+   }
+  ],
+  "listenTraps": [
+   "Câu 'What brings you in today?' (Baseline): câu mở đầu chuẩn của bác sĩ nghĩa là 'Hôm nay bạn có vấn đề gì cần khám?', không phải hỏi phương tiện đi lại; 'brings you' hay nối âm thành /brɪŋz juː/.",
+   "Câu 'Take one acid tablet first thing on an empty stomach' (Friction): cụm 'first thing' (= ngay khi vừa ngủ dậy) dễ bị bỏ sót khi dược sĩ nói nhanh; nếu nghe không rõ cần yêu cầu nhắc lại ngay.",
+   "Câu 'so you don't get caught out again' (Curveball): 'caught out' (/kɔːt aʊt/, nối âm /kɔː taʊt/) mang nghĩa bị bất ngờ dính bẫy quy định/thiếu giấy tờ, không phải nghĩa đen 'bị bắt ngoài trời'."
+  ],
+  "questions": [
+   "Bác sĩ Patel cho rằng hai nguyên nhân chính nào gây ra tình trạng mất ngủ và ợ nóng của Khoa? (Áp lực phỏng vấn liên tiếp và uống quá nhiều cà phê đá, nhất là uống muộn.)",
+   "Dược sĩ Hannah phát hiện loại thuốc nào mà Khoa uống hôm trước có thể phá giấc ngủ? (Viên thuốc thông mũi — decongestant — có chứa chất kích thích nhẹ.)",
+   "Để được bảo hiểm chi trả cho cả hóa đơn cũ lẫn lịch khám mới, Khoa cần làm hai việc gì? (Nhờ phòng khám cập nhật mã chẩn đoán bệnh án để nộp hoàn tiền hóa đơn cũ, và dời lịch khám mới lại 10 ngày để qua thời gian chờ 30 ngày.)"
+  ]
+ },
+ {
+  "code": "E03",
+  "area": "Đời sống",
+  "topic": "Di chuyển & du lịch",
+  "titleVi": "Trễ chuyến nối, thất lạc hành lý và đòi bồi thường",
+  "titleEn": "Missed Connections, Lost Luggage & Compensation",
+  "level": "B2",
+  "format": "negotiation",
+  "register": "Formal",
+  "goal": "Đàm phán dứt khoát nhưng lịch sự với hãng hàng không và khách sạn khi bị trễ chuyến nối hoặc thất lạc hành lý, biết cách chốt vé bay kế tiếp, voucher khách sạn và khoản hoàn trả chi phí phát sinh.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Lỡ chuyến bay nối và thất lạc vali tại quầy trung chuyển",
+    "setting": "Trang lỡ chuyến bay nối về TP.HCM do máy bay chặng trước gặp sự cố kỹ thuật, lại thêm vali ký gửi đựng đồ đi phỏng vấn sáng thứ Hai không kịp chuyển sang máy bay mới.",
+    "tension": "Nhân viên quầy trung chuyển Kenji ban đầu chỉ đề nghị đặt lại chuyến sáng hôm sau mà chưa đề cập khách sạn và tiền mua đồ thiết yếu.",
+    "lines": [
+     {
+      "sp": "Kenji",
+      "role": "Nhân viên quầy trung chuyển hãng bay",
+      "text": "Good evening, Ms. Trang. I'm sorry about the mechanical delay on your incoming flight. Since you missed your connecting flight to Ho Chi Minh City, we've rebooked you on tomorrow's eight a.m. departure.",
+      "vi": "Chào buổi tối chị Trang. Tôi rất tiếc về sự cố kỹ thuật làm trễ chuyến bay đến của chị. Vì chị bị lỡ chuyến bay nối về TP.HCM, chúng tôi đã đặt lại cho chị chuyến khởi hành tám giờ sáng mai."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "Thank you for rebooking me so quickly, Kenji. Since the delay was within the airline's control, I'd appreciate it if you could confirm whether the airline will put me up for the night near the airport.",
+      "vi": "Cảm ơn anh đã đổi vé nhanh chóng nhé Kenji. Vì sự chậm trễ này thuộc trách nhiệm của hãng, tôi rất cảm kích nếu anh xác nhận giúp hãng có bố trí chỗ nghỉ qua đêm gần sân bay cho tôi không."
+     },
+     {
+      "sp": "Kenji",
+      "role": "Nhân viên quầy trung chuyển hãng bay",
+      "text": "Yes, of course—we can issue a hotel voucher plus a dinner voucher right away. Let me just print those for you.",
+      "vi": "Dạ tất nhiên rồi—chúng tôi có thể cấp voucher khách sạn kèm voucher ăn tối ngay lập tức. Để tôi in ra cho chị."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "There's one more issue: the baggage tracker shows my checked suitcase didn't make the transfer. All my toiletries and my interview outfit for Monday morning are inside.",
+      "vi": "Còn một vấn đề nữa anh ạ: hệ thống theo dõi hành lý báo vali ký gửi của tôi chưa được chuyển sang. Toàn bộ đồ vệ sinh cá nhân và trang phục đi phỏng vấn sáng thứ Hai của tôi đều ở trong đó."
+     },
+     {
+      "sp": "Kenji",
+      "role": "Nhân viên quầy trung chuyển hãng bay",
+      "text": "Let me log a Property Irregularity Report immediately. Normally we reimburse reasonable out-of-pocket expenses once you submit receipts—up to seventy-five US dollars.",
+      "vi": "Để tôi lập biên bản bất thường hành lý ngay. Thông thường chúng tôi hoàn trả các chi phí thiết yếu phát sinh hợp lý khi chị nộp hóa đơn—tối đa bảy mươi lăm đô la Mỹ."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "Seventy-five dollars barely covers basic toiletries, let alone a proper blazer and shirt if my bag doesn't arrive before Monday. Could we meet halfway and authorise a higher emergency allowance, or at least confirm in writing that workwear receipts will be honoured?",
+      "vi": "Bảy mươi lăm đô chỉ vừa đủ đồ dùng cơ bản, chưa kể áo khoác lịch sự và sơ mi nếu vali chưa về kịp trước thứ Hai. Mình có thể đi đến mức trung dung, phê duyệt hạn mức khẩn cấp cao hơn, hoặc ít nhất xác nhận bằng văn bản rằng hóa đơn mua trang phục đi làm sẽ được thanh toán không?"
+     },
+     {
+      "sp": "Kenji",
+      "role": "Nhân viên quầy trung chuyển hãng bay",
+      "text": "I can't override the standard cash limit at this desk, but I can note your urgent work requirement on the claim file so customer relations can approve up to one hundred fifty dollars if the bag is delayed past twenty-four hours.",
+      "vi": "Tại quầy này tôi không thể vượt hạn mức tiền mặt tiêu chuẩn, nhưng tôi có thể ghi chú yêu cầu công việc gấp của chị vào hồ sơ bồi thường để bộ phận chăm sóc khách hàng duyệt tối đa một trăm năm mươi đô nếu hành lý trễ quá hai mươi bốn tiếng."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "That's fair—please hand me the written reference number and the email address to claim compensation, if it comes to that.",
+      "vi": "Vậy cũng hợp lý—anh vui lòng đưa giúp tôi mã số hồ sơ bằng văn bản và địa chỉ email để yêu cầu bồi thường, phòng trường hợp cần tới."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Đổi phòng khách sạn đối tác ồn ào lúc nửa đêm",
+    "setting": "Sau khi bị trễ chuyến 5 tiếng và nhận voucher khách sạn của hãng bay, Trang nhận phòng lúc gần nửa đêm nhưng phòng nồng mùi thuốc lá và nằm sát thang máy rất ồn.",
+    "tension": "Giám sát lễ tân Owen ban đầu từ chối đổi phòng vì lý do 'voucher của hãng bay chỉ áp dụng hạng phòng tiêu chuẩn'.",
+    "lines": [
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "Excuse me, Owen—I just walked into room 402, and it smells strongly of cigarette smoke, plus the elevator chimes right outside the wall. I'd appreciate it if you could move me to a quiet non-smoking room.",
+      "vi": "Xin lỗi anh Owen—tôi vừa vào phòng 402 mà mùi khói thuốc nồng quá, cộng thêm tiếng chuông thang máy vang ngay sát tường. Tôi rất cảm kích nếu anh đổi giúp tôi sang phòng không hút thuốc yên tĩnh hơn."
+     },
+     {
+      "sp": "Owen",
+      "role": "Giám sát lễ tân khách sạn",
+      "text": "I'm sorry about that, Ms. Trang, but airline-voucher guests are allocated to our standard block on the fourth floor, and that floor is completely full tonight.",
+      "vi": "Tôi rất tiếc chị Trang ạ, nhưng khách dùng voucher hãng hàng không được xếp vào khu phòng tiêu chuẩn ở tầng bốn, mà tầng đó tối nay kín hết rồi."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "I appreciate you have room blocks to manage, Owen, yet I've been travelling for fourteen hours after missing a connecting flight. Being put up for the night in a smoky room I can't sleep in defeats the whole point.",
+      "vi": "Tôi hiểu anh phải quản lý phân khu phòng, nhưng tôi đã di chuyển mười bốn tiếng liền sau khi lỡ chuyến bay nối rồi. Được bố trí ngủ qua đêm trong một căn phòng đầy mùi thuốc không tài nào chợp mắt được thì còn ý nghĩa gì nữa."
+     },
+     {
+      "sp": "Owen",
+      "role": "Giám sát lễ tân khách sạn",
+      "text": "The only non-smoking rooms left are deluxe rooms on the ninth floor, and the airline contract doesn't cover that rate difference.",
+      "vi": "Những phòng không hút thuốc duy nhất còn trống là hạng deluxe ở tầng chín, mà hợp đồng với hãng bay không bao gồm phần chênh lệch giá đó."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "I'm not asking for luxury—I just need clean air and five hours of sleep before an eight a.m. flight. If it comes to that, I can call the airline duty desk right now to authorise the room switch, or could we meet halfway and you waive the upgrade fee given the smoke odour?",
+      "vi": "Tôi không đòi hỏi sang trọng đâu—tôi chỉ cần không khí sạch và năm tiếng ngủ trước chuyến bay tám giờ sáng. Nếu bắt buộc phải vậy, tôi có thể gọi ngay bàn trực hãng bay để họ duyệt đổi phòng, hoặc mình tìm giải pháp dung hòa là anh miễn phí nâng hạng vì phòng cũ bị ám mùi thuốc được không?"
+     },
+     {
+      "sp": "Owen",
+      "role": "Giám sát lễ tân khách sạn",
+      "text": "Hold on—no need to call the airline at midnight. Let me check room 914; if housekeeping has cleared it, I'll move you at no extra charge.",
+      "vi": "Khoan đã—không cần gọi hãng bay lúc nửa đêm đâu chị. Để tôi kiểm tra phòng 914; nếu buồng phòng đã dọn xong, tôi sẽ chuyển chị lên đó miễn phí."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "Thank you so much, Owen. And does my voucher still include the early breakfast box before my six-thirty shuttle?",
+      "vi": "Cảm ơn anh Owen nhiều lắm. À, voucher của tôi vẫn bao gồm hộp ăn sáng sớm trước chuyến xe trung chuyển sáu rưỡi sáng chứ ạ?"
+     },
+     {
+      "sp": "Owen",
+      "role": "Giám sát lễ tân khách sạn",
+      "text": "Yes, I'll mark it down right now so it's waiting at the desk when you check out.",
+      "vi": "Có chị ạ, tôi ghi chú ngay bây giờ để hộp ăn sáng sẵn sàng ở quầy lúc chị trả phòng."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Vali bị chuyển nhầm sang Bangkok đúng lúc sắp đi tỉnh",
+    "setting": "Sau 36 tiếng về tới TP.HCM, Trang gọi cho chuyên viên chăm sóc khách hàng Elena để chốt khoản bồi thường hành lý trễ.",
+    "tension": "Trang đã phải tự bỏ tiền mua đồ đi phỏng vấn và sắp có chuyến đi khảo sát cảng ở Bình Dương/Vũng Tàu vào sáng mai.",
+    "twist": "Giữa cuộc gọi, Elena phát hiện chiếc vali bị gắn nhầm thẻ hành lý sang Bangkok và phải 48 tiếng nữa mới về tới Tân Sơn Nhất, buộc Trang đàm phán tăng mức bồi thường và giao tận nơi miễn phí.",
+    "lines": [
+     {
+      "sp": "Elena",
+      "role": "Chuyên viên chăm sóc khách hàng hãng bay",
+      "text": "Good afternoon, Ms. Trang. I'm calling regarding your delayed baggage claim—I can confirm we've approved your ninety-dollar receipt for essential clothing.",
+      "vi": "Chào buổi chiều chị Trang. Tôi gọi về hồ sơ hành lý đến chậm của chị—tôi xác nhận chúng tôi đã duyệt hóa đơn chín mươi đô cho trang phục thiết yếu của chị."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "Thanks, Elena. That's a relief—could you tell me what time the courier is dropping my suitcase off in Binh Thanh today?",
+      "vi": "Cảm ơn chị Elena. Nghe vậy nhẹ cả người—chị cho tôi biết mấy giờ hôm nay bên giao hàng mang vali tới Bình Thạnh được không?"
+     },
+     {
+      "sp": "Elena",
+      "role": "Chuyên viên chăm sóc khách hàng hãng bay",
+      "text": "Well, that's the tricky part. The latest scan just came through—your bag was accidentally misrouted to Bangkok instead of Tan Son Nhat, so it won't arrive for another forty-eight hours.",
+      "vi": "Chà, đó mới là phần rắc rối đây chị. Lượt quét mới nhất vừa cập nhật—vali của chị bị chuyển nhầm tuyến sang Bangkok thay vì Tân Sơn Nhất, nên phải bốn mươi tám tiếng nữa mới về tới."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "Another forty-eight hours? That makes nearly four days without my luggage—and I'm leaving for a two-day site visit in Binh Duong tomorrow morning. I'll have to buy another set of work clothes and a laptop charger.",
+      "vi": "Thêm bốn mươi tám tiếng nữa sao? Thế là gần bốn ngày không có hành lý rồi—mà sáng mai tôi lại đi khảo sát thực tế hai ngày ở Bình Dương. Tôi sẽ phải mua thêm một bộ đồ đi làm và cục sạc laptop nữa."
+     },
+     {
+      "sp": "Elena",
+      "role": "Chuyên viên chăm sóc khách hàng hãng bay",
+      "text": "I completely understand how frustrating this is. We can extend your out-of-pocket expenses allowance to one hundred eighty dollars total, provided you keep itemised receipts.",
+      "vi": "Tôi hoàn toàn hiểu chị bực mình thế nào. Chúng tôi có thể nâng tổng hạn mức hoàn trả chi phí phát sinh lên một trăm tám mươi đô, miễn là chị giữ hóa đơn chi tiết."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "That covers the clothes, thank you—though I'd appreciate it if you could also arrange direct courier delivery to my address in Binh Duong or hold it securely until I'm back on Thursday, plus offer a travel voucher for the disruption.",
+      "vi": "Mức đó đủ phần quần áo rồi, cảm ơn chị—nhưng tôi rất cảm kích nếu chị sắp xếp giao chuyển phát thẳng tới địa chỉ của tôi ở Bình Dương hoặc lưu giữ an toàn tới khi tôi về hôm thứ Năm, cộng thêm một voucher bay cho sự bất tiện này."
+     },
+     {
+      "sp": "Elena",
+      "role": "Chuyên viên chăm sóc khách hàng hãng bay",
+      "text": "We can definitely send it via courier to Binh Duong at our expense once it clears customs, and I can add a fifty-dollar flight credit to your account as a goodwill gesture.",
+      "vi": "Chúng tôi chắc chắn có thể gửi chuyển phát tới Bình Dương bằng chi phí của hãng ngay khi thông quan, và tôi có thể cộng thêm voucher bay năm mươi đô vào tài khoản của chị như một thiện chí xin lỗi."
+     },
+     {
+      "sp": "Trang",
+      "role": "Hành khách",
+      "text": "I'll accept that. Please email me the updated claim compensation summary today so both the expanded limit and the delivery address are locked in.",
+      "vi": "Tôi đồng ý phương án đó. Chị vui lòng gửi email bản tóm tắt bồi thường cập nhật trong hôm nay để chốt cả hạn mức mở rộng lẫn địa chỉ giao hàng nhé."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Nhân viên quầy trung chuyển / chăm sóc khách hàng hãng hàng không hoặc giám sát lễ tân khách sạn",
+   "userRole": "Hành khách vừa bị lỡ chuyến bay nối về TP.HCM và thất lạc hành lý ký gửi ngay trước lịch phỏng vấn quan trọng",
+   "brief": "Chuyến bay bị trễ do lỗi kỹ thuật của hãng khiến bạn lỡ chuyến nối và thất lạc vali. Nhân viên hãng ban đầu chỉ muốn đặt lại vé ngày hôm sau và đưa mức hỗ trợ rất thấp. Hãy đàm phán bình tĩnh, chắc chắn để lấy được khách sạn đạt chuẩn, hoàn trả chi phí phát sinh hợp lý và xác nhận văn bản.",
+   "opening": "Good evening. I see your inbound flight was delayed, so we've moved you to tomorrow morning's flight at eight a.m. Here is your new boarding pass—is there anything else?",
+   "hiddenConstraints": [
+    "Baseline: AI sẽ không chủ động đề nghị voucher khách sạn và hạn mức mua đồ thiết yếu trừ khi người học yêu cầu rõ và viện dẫn lỗi kỹ thuật thuộc trách nhiệm hãng bay.",
+    "Friction: AI đóng vai lễ tân khách sạn khăng khăng chỉ có phòng hút thuốc gần thang máy cho khách voucher hãng bay, chỉ chịu nâng lên phòng không hút thuốc khi người học đề cập việc gọi bàn trực hãng bay.",
+    "Curveball: Ở lượt thứ 3, AI báo vali bị lạc sang Bangkok thêm 48 tiếng nữa, buộc người học đàm phán nâng mức bồi thường và đổi địa chỉ giao hàng sang Bình Dương."
+   ],
+   "mustUse": [
+    "I'd appreciate it if you could",
+    "out-of-pocket expenses",
+    "meet someone halfway"
+   ],
+   "successCriteria": "Người học đạt tối thiểu mục tiêu (phòng nghỉ đạt chuẩn + xác nhận hoàn trả chi phí thiết yếu bằng văn bản), không bỏ qua giới hạn rút lui và biết dùng ngôn ngữ đàm phán trang trọng.",
+   "negotiation": {
+    "target": "Vé bay chuyến sớm nhất sáng mai + voucher khách sạn không hút thuốc kèm bữa ăn + hoàn trả chi phí phát sinh tối thiểu 150 USD có mã hồ sơ văn bản.",
+    "walkaway": "Không chấp nhận tự bỏ tiền túi trả khách sạn, không ở phòng nồng mùi thuốc lá và không rời quầy nếu chưa có số hồ sơ bồi thường bằng văn bản.",
+    "concessions": [
+     "Chấp nhận bay chuyến 8 giờ sáng thay vì đòi chuyển sang hãng khác ngay trong đêm nếu có khách sạn gần sân bay.",
+     "Chấp nhận nộp hóa đơn chi tiết để hoàn tiền sau thay vì đòi nhận toàn bộ tiền mặt tại quầy.",
+     "Đồng ý nhận voucher bay (flight credit) cho phần thiện chí xin lỗi nếu toàn bộ chi phí thiết yếu thực tế và phí giao vali tận nơi được hãng chi trả đủ."
+    ]
+   }
+  },
+  "formatTask": {
+   "instructions": "Luyện dùng 4 nước đi đàm phán chuẩn trang trọng dưới đây theo đúng trình tự: Xác lập trách nhiệm → Đề xuất yêu cầu → Nhượng bộ có điều kiện → Chốt văn bản:",
+   "items": [
+    "Since the delay was within the airline's control, I'd appreciate it if you could confirm what accommodation and meal support are included.",
+    "Seventy-five dollars doesn't realistically cover essential workwear—could we meet halfway and authorise a higher limit with itemised receipts?",
+    "I understand your desk has a standard cap; if it comes to that, could we escalate this to the duty supervisor or note the exception on my claim file?",
+    "If you can confirm the expanded reimbursement limit and courier delivery in writing today, I'm happy to accept the flight credit as a goodwill gesture."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "miss a connecting flight",
+    "core": "connecting flight",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/mɪs ə kəˈnektɪŋ flaɪt/",
+    "en": "to arrive too late to board the next flight in a multi-leg journey",
+    "vi": "lỡ chuyến bay nối (chuyến trung chuyển)",
+    "upgrade": {
+     "basic": "arrive too late for my second plane",
+     "better": "miss a connecting flight due to a knock-on delay"
+    },
+    "ex": "Always leave at least two hours between flights at busy hubs so you don't miss a connecting flight.",
+    "exVi": "Luôn chừa ít nhất hai tiếng giữa các chặng ở sân bay đông đúc để khỏi lỡ chuyến bay nối.",
+    "pron": "miss‿a conNECting FLIGHT (nối miss-a, nhấn NEC và FLIGHT)"
+   },
+   {
+    "phrase": "claim compensation",
+    "core": "claim",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/kleɪm ˌkɒmpenˈseɪʃn/",
+    "en": "to formally ask a company for money or benefits to make up for a loss or inconvenience",
+    "vi": "yêu cầu bồi thường chính thức",
+    "upgrade": {
+     "basic": "ask for payback money",
+     "better": "submit the receipts to claim compensation under airline policy"
+    },
+    "ex": "Passengers delayed by more than four hours on that route are entitled to claim compensation.",
+    "exVi": "Hành khách bị chậm hơn bốn tiếng trên chặng bay đó có quyền yêu cầu bồi thường.",
+    "pron": "CLAIM compenSAtion (nhấn CLAIM và SA)"
+   },
+   {
+    "phrase": "out-of-pocket expenses",
+    "core": "out-of-pocket",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/ˌaʊt əv ˈpɒkɪt ɪkˈspensɪz/",
+    "en": "necessary costs that you pay with your own money and expect to be reimbursed for later",
+    "vi": "chi phí thiết yếu tự bỏ tiền túi (cần được hoàn trả)",
+    "upgrade": {
+     "basic": "money I had to spend myself",
+     "better": "keep all receipts for reasonable out-of-pocket expenses"
+    },
+    "ex": "The company reimbursed all my out-of-pocket expenses from the warehouse audit trip in Hai Phong.",
+    "exVi": "Công ty đã hoàn lại toàn bộ chi phí tự chi của tôi trong chuyến kiểm tra kho ở Hải Phòng.",
+    "pron": "out-əv-POcket‿exPENses (lướt 'of' thành /əv/, nối pocket-expenses)"
+   },
+   {
+    "phrase": "put someone up for the night",
+    "core": "put",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/pʊt ˈsʌmwʌn ʌp fə ðə naɪt/",
+    "en": "to provide a hotel room or place to sleep for someone overnight",
+    "vi": "bố trí chỗ nghỉ qua đêm cho ai đó",
+    "upgrade": {
+     "basic": "give me a hotel to sleep",
+     "better": "put stranded passengers up for the night near the terminal"
+    },
+    "ex": "When the evening flight to Da Nang was cancelled, the airline put everyone up for the night at a nearby hotel.",
+    "exVi": "Khi chuyến bay tối đi Đà Nẵng bị hủy, hãng bay đã bố trí chỗ ngủ qua đêm cho mọi người ở khách sạn gần đó.",
+    "pron": "put someone‿UP fə the NIGHT (nhấn UP và NIGHT)"
+   },
+   {
+    "phrase": "meet someone halfway",
+    "core": "halfway",
+    "bucket": "work",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/miːt ˈsʌmwʌn ˌhɑːfˈweɪ/",
+    "en": "to compromise with someone by each side giving up a little of what they originally wanted",
+    "vi": "nhượng bộ nhau một chút / gặp nhau ở điểm dung hòa",
+    "upgrade": {
+     "basic": "find a middle solution",
+     "better": "meet me halfway on the room rate or baggage allowance"
+    },
+    "ex": "The supplier couldn't cut the unit price by ten per cent, so they offered to meet us halfway at five per cent.",
+    "exVi": "Nhà cung cấp không giảm được mười phần trăm đơn giá, nên họ đề nghị dung hòa ở mức năm phần trăm.",
+    "pron": "meet someone halfWAY (nhấn WAY)"
+   },
+   {
+    "phrase": "I'd appreciate it if you could",
+    "core": "appreciate it if",
+    "bucket": "work",
+    "type": "sentence frame",
+    "tone": "Formal",
+    "ipa": "/aɪd əˈpriːʃieɪt ɪt ɪf juː kʊd/",
+    "en": "a polite yet firm way to make a formal request",
+    "vi": "tôi rất cảm kích nếu anh/chị có thể... (cách yêu cầu lịch sự nhưng dứt khoát)",
+    "upgrade": {
+     "basic": "please do this for me",
+     "better": "I'd appreciate it if you could confirm the delivery window by email"
+    },
+    "ex": "I'd appreciate it if you could send the revised booking reference before five o'clock.",
+    "exVi": "Tôi rất cảm kích nếu chị gửi giúp mã đặt chỗ đã cập nhật trước năm giờ chiều.",
+    "pron": "I'd‿apPREciate‿it‿if you could (nối nhanh appreciate-it-if)"
+   },
+   {
+    "phrase": "if it comes to that",
+    "core": "comes to that",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/ɪf ɪt kʌmz tə ðæt/",
+    "en": "used to refer to an undesirable fallback option that you are prepared to take if necessary",
+    "vi": "nếu bắt buộc phải làm đến mức đó / phòng trường hợp cần tới",
+    "upgrade": {
+     "basic": "if we have no choice",
+     "better": "I can escalate it to the regional office, if it comes to that"
+    },
+    "ex": "I'd prefer to settle this smoothly today, though I'll file a formal complaint with the aviation authority if it comes to that.",
+    "exVi": "Tôi muốn giải quyết êm đẹp hôm nay, nhưng nếu bắt buộc thì tôi sẽ gửi khiếu nại chính thức lên cục hàng không.",
+    "pron": "if‿it COMES tə THAT (nối if-it, lướt 'to', nhấn COMES và THAT)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "travel light",
+    "core": "travel light",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ˈtrævl laɪt/",
+    "en": "to go on a trip taking very little luggage",
+    "vi": "đi du lịch / công tác gọn nhẹ (ít hành lý)",
+    "upgrade": {
+     "basic": "bring only a small bag",
+     "better": "travel light with carry-on luggage only for short domestic trips"
+    },
+    "ex": "For a two-day trip to Hanoi, I always travel light so I can skip the baggage carousel.",
+    "exVi": "Đi Hà Nội hai ngày thì tôi luôn mang gọn nhẹ để khỏi phải chờ băng chuyền hành lý.",
+    "pron": "TRAvel LIGHT (nhấn TRA- và LIGHT)",
+    "context": "Chuẩn bị hành lý xách tay cho chuyến công tác hoặc du lịch ngắn ngày"
+   },
+   {
+    "phrase": "beat the rush hour",
+    "core": "rush hour",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/biːt ðə ˈrʌʃ aʊə/",
+    "en": "to leave early enough to avoid the heaviest traffic of the day",
+    "vi": "đi sớm để tránh giờ cao điểm kẹt xe",
+    "upgrade": {
+     "basic": "avoid heavy traffic time",
+     "better": "leave for Tan Son Nhat at four to beat the rush hour"
+    },
+    "ex": "Let's book a Grab at six-thirty so we beat the rush hour on Cong Hoa Street.",
+    "exVi": "Mình đặt Grab lúc sáu giờ rưỡi để tránh kẹt xe giờ cao điểm trên đường Cộng Hòa nhé.",
+    "pron": "beat the RUSH‿hour (nối /ʃ/ sang /aʊ/, nhấn RUSH)",
+    "context": "Lên giờ ra sân bay hoặc di chuyển nội đô TP.HCM, Hà Nội"
+   },
+   {
+    "phrase": "check in online",
+    "core": "check in",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/tʃek ɪn ˌɒnˈlaɪn/",
+    "en": "to register for a flight via an app or website before arriving at the airport",
+    "vi": "làm thủ tục bay trực tuyến trước qua app/web",
+    "upgrade": {
+     "basic": "do airport registration on phone",
+     "better": "check in online twenty-four hours ahead to pick a window seat"
+    },
+    "ex": "Because I checked in online last night, I walked straight to security without queueing at the counter.",
+    "exVi": "Nhờ làm thủ tục trực tuyến từ tối qua nên tôi đi thẳng vào cửa an ninh mà không phải xếp hàng ở quầy.",
+    "pron": "check‿IN‿onLINE (nối liên tiếp check-in-online)",
+    "context": "Làm thủ tục bay và chọn chỗ ngồi trước giờ khởi hành"
+   },
+   {
+    "phrase": "keep someone posted",
+    "core": "posted",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/kiːp ˈsʌmwʌn ˈpəʊstɪd/",
+    "en": "to regularly give someone the latest updates about a developing situation",
+    "vi": "cập nhật tình hình liên tục cho ai đó",
+    "upgrade": {
+     "basic": "tell me new information later",
+     "better": "keep me posted as soon as the suitcase lands in Ho Chi Minh City"
+    },
+    "ex": "I'll keep you posted on my new arrival time as soon as we board the plane.",
+    "exVi": "Ngay khi lên máy bay mình sẽ cập nhật giờ hạ cánh mới cho bạn nhé.",
+    "pron": "keep someone POSted (nhấn POS-)",
+    "context": "Báo tin chuyến bay trễ hoặc tiến độ giao hành lý cho người nhà, đồng nghiệp"
+   },
+   {
+    "phrase": "all things considered",
+    "core": "all things considered",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/ɔːl θɪŋz kənˈsɪdəd/",
+    "en": "taking every relevant fact and circumstance into account before giving a final judgement",
+    "vi": "xét cho cùng / tính tổng thể mọi mặt thì",
+    "upgrade": {
+     "basic": "after thinking about everything",
+     "better": "all things considered, the airline handled the rerouting pretty well"
+    },
+    "ex": "All things considered, getting a free room upgrade and a flight credit wasn't a bad outcome.",
+    "exVi": "Xét cho cùng thì được nâng hạng phòng miễn phí kèm voucher bay cũng không phải kết quả tệ.",
+    "pron": "all things conSIdered (nhấn SI-)",
+    "context": "Tổng kết, đánh giá lại trải nghiệm chuyến đi sau khi xử lý xong sự cố"
+   }
+  ],
+  "listenTraps": [
+   "Câu 'let alone a proper blazer and shirt' (Baseline): cụm 'let alone' (/let əˈləʊn/, nối âm /le təˈləʊn/) có nghĩa là 'huống chi là / chưa kể đến', dùng để nhấn mạnh điều phía sau còn khó đạt được hơn điều phía trước.",
+   "Câu 'defeats the whole point' (Friction): 'defeat' ở đây không mang nghĩa 'đánh bại' trong thể thao mà nghĩa là 'làm mất hết ý nghĩa / vô tác dụng'.",
+   "Câu 'as a goodwill gesture' (Curveball): 'goodwill' (/ˌɡʊdˈwɪl/) là 'thiện chí' nhằm xoa dịu khách hàng, ngụ ý hãng tặng thêm chứ không mặc nhiên thừa nhận nghĩa vụ pháp lý bồi thường cao hơn."
+  ],
+  "questions": [
+   "Ở kịch bản Baseline, tại sao Trang không hài lòng với hạn mức 75 USD ban đầu của Kenji? (Vì 75 USD chỉ đủ mua đồ vệ sinh cá nhân cơ bản, không đủ mua áo khoác và sơ mi đi phỏng vấn sáng thứ Hai nếu vali chưa về kịp.)",
+   "Ở kịch bản Friction, lập luận nào của Trang khiến Owen lập tức đồng ý chuyển phòng lên tầng 9 miễn phí? (Trang nói nếu cần cô sẽ gọi ngay bàn trực hãng hàng không lúc nửa đêm để xin phê duyệt đổi phòng.)",
+   "Trong tình huống Curveball, kết quả cuối cùng Trang đàm phán được với Elena gồm những gì? (Nâng tổng hạn mức hoàn trả chi phí thiết yếu lên 180 USD, giao vali chuyển phát miễn phí tận nơi tới Bình Dương sau khi thông quan, và tặng thêm voucher bay 50 USD.)"
+  ]
+ },
+ {
+  "code": "E04",
+  "area": "Đời sống",
+  "topic": "Tiêu dùng & giải trí",
+  "titleVi": "Đổi hàng lỗi không hóa đơn với nhân viên và quản lý",
+  "titleEn": "Returning a Faulty Item Without a Receipt",
+  "level": "B2",
+  "format": "multiparty",
+  "register": "Neutral",
+  "goal": "Xử lý khéo léo tình huống giao tiếp ba bên tại cửa hàng (nhân viên giữ nguyên tắc cứng và quản lý linh hoạt), biết dùng chứng từ ngân hàng thay hóa đơn giấy và thương lượng phương án đổi trả công bằng.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Đổi tai nghe lỗi không có hóa đơn giấy tại trung tâm thương mại",
+    "setting": "Nam mang chiếc tai nghe không dây mới mua 10 ngày tại một trung tâm thương mại ở Quận 1 đến đổi vì mic bị rè, nhưng làm mất hóa đơn giấy và chỉ còn sao kê chuyển khoản trên app ngân hàng.",
+    "tension": "Nhân viên bán hàng Liam giữ đúng quy định 'không hóa đơn, không đổi trả', trong khi quản lý Sophie muốn tìm cách hỗ trợ khách.",
+    "lines": [
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Hi there. I bought this wireless headset here ten days ago, and the microphone has been faulty out of the box. I misplaced the paper receipt, though I have the bank transfer record right here on my phone.",
+      "vi": "Chào anh. Tôi mua chiếc tai nghe không dây này ở đây mười ngày trước, nhưng micro bị lỗi ngay từ lúc mới mở hộp. Tôi làm thất lạc hóa đơn giấy rồi, nhưng vẫn còn biên lai chuyển khoản ngân hàng ngay trên điện thoại đây."
+     },
+     {
+      "sp": "Liam",
+      "role": "Nhân viên bán hàng",
+      "text": "I'm afraid store policy is very strict, sir—without the original receipt as proof of purchase, our register won't let me process a refund or a straight exchange.",
+      "vi": "Tôi e là quy định cửa hàng rất nghiêm ngặt ạ—nếu không có hóa đơn gốc làm bằng chứng mua hàng, máy tính tiền không cho tôi làm hoàn tiền hay đổi thẳng đâu."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "With all due respect, Liam, the banking app shows the exact date, time, and your store's merchant name. Surely you can look up the transaction in your system?",
+      "vi": "Tôi tôn trọng quy định của anh nhé Liam, nhưng app ngân hàng hiện rõ ngày giờ chính xác và tên đơn vị chấp nhận thanh toán của cửa hàng mình. Chắc chắn hệ thống bên anh tra lại được giao dịch chứ?"
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Hi, I'm Sophie, the floor manager—sorry to jump in. Liam is right that we normally require a receipt, especially for cash refunds. Could I have a quick look at that transfer timestamp, Nam?",
+      "vi": "Chào anh, tôi là Sophie, quản lý khu vực—xin phép tham gia một chút. Liam nói đúng là bình thường bên tôi yêu cầu hóa đơn, nhất là khi hoàn tiền mặt. Anh cho tôi xem nhanh mốc thời gian chuyển khoản đó được không Nam?"
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Of course—here it is: four-fifteen p.m. on the eleventh, two point four million dong. I'm not even asking for cash back; I just want a working headset.",
+      "vi": "Tất nhiên rồi—đây ạ: bốn giờ mười lăm chiều ngày mười một, hai triệu bốn trăm nghìn đồng. Tôi còn chẳng đòi hoàn tiền mặt; tôi chỉ cần một chiếc tai nghe hoạt động bình thường thôi."
+     },
+     {
+      "sp": "Liam",
+      "role": "Nhân viên bán hàng",
+      "text": "Sophie, if we start bypassing the receipt rule, head office will flag our audit report this month.",
+      "vi": "Chị Sophie, nếu mình bắt đầu bỏ qua quy định hóa đơn, trụ sở chính sẽ đánh dấu cảnh báo báo cáo kiểm toán tháng này đấy."
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Good point, Liam, so let's pull the duplicate invoice from our POS log using that timestamp first. Once it matches the serial number, I'll make an exception and authorise a like-for-like swap.",
+      "vi": "Em nhắc rất đúng Liam, nên mình hãy tra bản sao hóa đơn trên hệ thống POS theo mốc giờ đó trước. Khi khớp số sê-ri rồi, chị sẽ giải quyết ngoại lệ và duyệt đổi ngang sản phẩm mới."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "That sounds completely fair. Thank you both for helping reach a compromise so quickly.",
+      "vi": "Phương án đó hoàn toàn hợp lý. Cảm ơn cả hai anh chị đã hỗ trợ tìm giải pháp dung hòa nhanh chóng như vậy."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Bị nghi ngờ lỗi do người dùng vào tối cuối tuần đông khách",
+    "setting": "Tối thứ Bảy đông khách, Nam mang đôi giày chạy bộ đặt qua Shopee Mall (nhận tại cửa hàng) bị bung đế sau hai lần mang đến khiếu nại.",
+    "tension": "Liam cho rằng đế giày bung do khách đi mưa hoặc dùng sai cách và ngắt lời Nam; Sophie đứng ra hòa giải nhưng ban đầu chỉ chịu cấp voucher mua sắm tại cửa hàng.",
+    "lines": [
+     {
+      "sp": "Liam",
+      "role": "Nhân viên bán hàng",
+      "text": "Look at the dirt on the heel—honestly, this looks like customer misuse, maybe from soaking them in heavy rain. We can't swap worn shoes.",
+      "vi": "Nhìn vết bùn ở gót đi anh—thật tình trông giống lỗi sử dụng của khách, có khi do ngâm nước mưa to. Bên tôi không đổi giày đã mang rồi."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Hang on, let me finish. I wore them twice on a dry indoor treadmill, and the glue came completely loose on the left sole. That's clearly a manufacturing defect, not misuse.",
+      "vi": "Khoan đã, để tôi nói hết đã. Tôi mới mang đúng hai lần trên máy chạy bộ khô ráo trong nhà, mà keo ở đế trái đã bong tuột ra hết. Đó rõ ràng là lỗi sản xuất chứ không phải dùng sai cách."
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Let's lower our voices a touch, everyone—there's a queue behind us. Liam, grab the order number from Nam's app. Nam, I can see the sole seam split cleanly, which does point to weak adhesive.",
+      "vi": "Mọi người hạ giọng một chút nhé—phía sau đang có hàng khách đợi. Liam, em kiểm tra mã đơn hàng trên app của anh Nam đi. Anh Nam, tôi thấy đường keo đế tách phẳng lì, đúng là dấu hiệu keo dán yếu."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Thank you—at least someone's actually looking at the shoe. Here's my order confirmation as proof of purchase. I'd like a full refund or a brand-new pair in size forty-two.",
+      "vi": "Cảm ơn chị—ít nhất cũng có người chịu nhìn kỹ đôi giày. Đây là xác nhận đơn hàng làm bằng chứng mua hàng của tôi. Tôi muốn hoàn tiền đủ hoặc đổi đôi mới nguyên cỡ bốn mươi hai."
+     },
+     {
+      "sp": "Liam",
+      "role": "Nhân viên bán hàng",
+      "text": "I just checked the back—size forty-two is out of stock in this colourway, and online marketplace orders can't be refunded directly from our cash drawer.",
+      "vi": "Tôi vừa kiểm tra kho sau—cỡ bốn mươi hai của màu này hết hàng rồi, mà đơn đặt trên sàn thương mại điện tử không hoàn tiền mặt trực tiếp từ két thu ngân được."
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "In that case, I can offer you store credit for the full amount right now, so you can pick any other running model on the wall.",
+      "vi": "Trong trường hợp này, tôi có thể cấp ngay phiếu mua hàng tại cửa hàng đúng bằng toàn bộ số tiền, để anh chọn bất kỳ mẫu giày chạy nào khác trên kệ."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "With all due respect, store credit locks me into buying something I didn't want. Could we reach a compromise: transfer a size forty-two from your District 7 branch by Tuesday, or process the refund back through the Shopee Mall portal?",
+      "vi": "Tôi rất trân trọng thiện chí của chị, nhưng phiếu mua hàng lại buộc tôi mua thứ mình không cần. Mình tìm phương án dung hòa nhé: điều chuyển đôi cỡ bốn mươi hai từ chi nhánh Quận 7 về trước thứ Ba, hoặc duyệt hoàn tiền lại qua cổng Shopee Mall?"
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Fair enough. Let me call District 7 now—if they have it, we'll courier it to your place free of charge; otherwise I'll approve your platform refund on the spot.",
+      "vi": "Hợp lý đấy. Để tôi gọi Quận 7 ngay—nếu bên đó còn hàng, chúng tôi sẽ chuyển phát miễn phí tới tận nhà anh; còn không thì tôi duyệt hoàn tiền trên sàn ngay tại chỗ."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Sản phẩm đổi bị ngừng sản xuất và lệch số sê-ri vỏ hộp",
+    "setting": "Quản lý Sophie vừa đồng ý đổi mới chiếc tai nghe chống ồn bị lỗi cho Nam ngay tại quầy bảo hành.",
+    "tension": "Hai phía tưởng đã xong việc thì kho hàng phát sinh sự cố ngoài dự kiến khiến Liam nghi ngờ nguồn gốc sản phẩm.",
+    "twist": "Liam kiểm tra kho và báo mẫu tai nghe này đã ngừng sản xuất, cửa hàng chỉ còn đúng một chiếc trưng bày đã mở hộp—chưa hết, số sê-ri trên vỏ hộp Nam mang tới lại không khớp với thân tai nghe.",
+    "lines": [
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Great, we found your purchase record, Nam. Liam, please bring a sealed replacement unit of the Pro-Quiet headphones from the stockroom.",
+      "vi": "Tuyệt rồi, bên tôi đã tìm thấy lịch sử mua hàng của anh Nam. Liam, em lấy giúp một chiếc tai nghe Pro-Quiet nguyên seal trong kho ra đổi cho khách nhé."
+     },
+     {
+      "sp": "Liam",
+      "role": "Nhân viên bán hàng",
+      "text": "Hold everything, Sophie—two problems. First, the Pro-Quiet model is completely out of stock and discontinued; the only one left is our open-box display unit. Second, the serial number on Nam's box doesn't match the headset inside.",
+      "vi": "Khoan đã chị Sophie—có hai vấn đề lớn. Thứ nhất, mẫu Pro-Quiet đã hết sạch hàng và ngừng sản xuất; chiếc duy nhất còn lại là hàng trưng bày đã mở hộp. Thứ hai, số sê-ri trên vỏ hộp anh Nam mang tới không khớp với thân tai nghe bên trong."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Wait a minute—how could the serial numbers not match? I literally bought it from this counter ten days ago and never swapped the box!",
+      "vi": "Khoan đã nào—sao số sê-ri lại không khớp được? Tôi mua thẳng tại quầy này mười ngày trước và chưa bao giờ tráo hộp cả!"
+     },
+     {
+      "sp": "Liam",
+      "role": "Nhân viên bán hàng",
+      "text": "I'm just telling you what the scanner says, sir. Without matching serial numbers, we can't verify it's even the unit we sold you.",
+      "vi": "Tôi chỉ báo đúng những gì máy quét hiện ra thôi anh ạ. Số sê-ri không khớp thì chúng tôi không xác minh nổi đó có phải chiếc mình bán cho anh không."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Hold on—remember when I tested two units at the counter before paying? The staff member must have put the wrong box into my bag! Check which serial number is actually printed on your POS invoice.",
+      "vi": "Chờ đã—có nhớ lúc tôi thử hai chiếc ngay tại quầy trước khi thanh toán không? Chắc nhân viên lúc đó bỏ nhầm hộp vào túi của tôi rồi! Anh kiểm tra xem số sê-ri nào mới thực sự in trên hóa đơn POS của bên anh đi."
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Let me check the screen... Ah! The serial number on the headset itself matches our POS record. That was our mix-up at checkout—my apologies, Nam.",
+      "vi": "Để tôi xem màn hình... À! Số sê-ri trên thân tai nghe khớp đúng với hệ thống POS của mình. Đó là nhầm lẫn bên mình lúc tính tiền—tôi thật sự xin lỗi anh Nam."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "Phew, glad that's cleared up. Still, I paid full price for a new headset that was faulty out of the box, so I don't want a used display model. What can we do?",
+      "vi": "Phù, may quá đã sáng tỏ. Dù vậy, tôi trả nguyên giá cho một chiếc tai nghe mới mà bị lỗi từ lúc mở hộp, nên tôi không muốn lấy máy trưng bày đã qua sử dụng. Mình xử lý thế nào được chị?"
+     },
+     {
+      "sp": "Sophie",
+      "role": "Quản lý cửa hàng",
+      "text": "Since it's discontinued and our mix-up wasted your time, I'll make an exception: you can either take a full refund back to your card, or accept store credit plus a ten per cent discount towards the newer generation model.",
+      "vi": "Vì mẫu này đã ngừng sản xuất và nhầm lẫn bên tôi làm mất thời gian của anh, tôi sẽ xử lý ngoại lệ: anh có thể chọn hoàn đủ tiền về thẻ, hoặc nhận phiếu mua hàng kèm giảm thêm mười phần trăm nếu lên đời mẫu thế hệ mới."
+     },
+     {
+      "sp": "Nam",
+      "role": "Khách hàng",
+      "text": "I appreciate that, Sophie. Let's go with the refund back to my card—and please email me the cancellation slip right away.",
+      "vi": "Cảm ơn thiện chí của chị Sophie. Cho tôi chọn hoàn tiền về thẻ nhé—và chị gửi email biên lai hủy giao dịch giúp tôi ngay luôn ạ."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Cặp nhân viên bán hàng (giữ đúng quy định cứng) và quản lý cửa hàng (linh hoạt hơn) tại trung tâm thương mại TP.HCM",
+   "userRole": "Khách hàng mang sản phẩm bị lỗi đến đổi trả nhưng làm mất hóa đơn giấy",
+   "brief": "Bạn mua một chiếc tai nghe/đôi giày 10 ngày trước nhưng sản phẩm bị lỗi sản xuất, trong khi bạn làm thất lạc hóa đơn giấy và chỉ còn chứng từ chuyển khoản trên app ngân hàng. Bạn phải cùng lúc đối thoại với nhân viên bán hàng cứng nhắc và quản lý cửa hàng để thương lượng đổi mới hoặc hoàn tiền thỏa đáng.",
+   "opening": "[Liam - Nhân viên]: Good afternoon! I see you've brought this headset back, but without the original paper receipt I'm really not allowed to process an exchange. [Sophie - Quản lý]: Hi there, I'm Sophie—let's hear what happened first before we rule anything out.",
+   "hiddenConstraints": [
+    "Baseline: Liam liên tục viện lý do kiểm toán từ trụ sở chính để từ chối; Sophie chỉ chịu tra lại lịch sử POS nếu người học cung cấp được giờ giao dịch và số tiền chính xác từ app ngân hàng.",
+    "Friction: Liam ngắt lời và đổ lỗi cho khách dùng sai cách; Sophie ban đầu chỉ đồng ý cấp store credit, chỉ chịu điều chuyển hàng chi nhánh khác hoặc hoàn tiền khi người học phản biện lịch sự.",
+    "Curveball: Ở lượt thứ 3, Liam báo hết hàng ngừng sản xuất và số sê-ri trên hộp không khớp máy, buộc người học bình tĩnh chỉ ra cách đối chiếu số sê-ri trên thân máy với hóa đơn POS."
+   ],
+   "mustUse": [
+    "proof of purchase",
+    "faulty out of the box",
+    "reach a compromise"
+   ],
+   "successCriteria": "Người học giữ thái độ tôn trọng với cả hai vai AI, không bị cuốn vào tranh cãi cá nhân với nhân viên, dùng bằng chứng khách quan để thuyết phục quản lý xử lý ngoại lệ hoặc hoàn tiền.",
+   "aiRoles": [
+    {
+     "name": "Liam (Nhân viên bán hàng)",
+     "stance": "Bám sát quy định cửa hàng một cách cứng nhắc (không hóa đơn giấy = không đổi trả, lo bị trụ sở chính kiểm toán, hay nghi ngờ lỗi do người dùng)."
+    },
+    {
+     "name": "Sophie (Quản lý cửa hàng)",
+     "stance": "Ưu tiên giữ chân khách hàng và hạ nhiệt căng thẳng, sẵn sàng kiểm tra hệ thống POS và cân nhắc ngoại lệ nhưng ban đầu vẫn ưu tiên giải pháp giữ doanh thu như store credit."
+    }
+   ]
+  },
+  "formatTask": {
+   "instructions": "Trong phiên đóng vai 3 bên (multiparty), hai vai AI sẽ tung ra 4 tình tiết dưới đây để thử phản xạ ứng biến của bạn. Hãy đọc trước để chuẩn bị cách đáp trả điềm tĩnh:",
+   "items": [
+    "Tình tiết 1 (Liam chặn ngay từ đầu): Từ chối xử lý vì thiếu hóa đơn giấy và cảnh báo trụ sở chính sẽ soi lỗi kiểm toán.",
+    "Tình tiết 2 (Liam chuyển hướng trách nhiệm): Nhìn vết bẩn nhỏ bên ngoài và nghi ngờ sản phẩm hỏng do khách đi mưa hoặc sử dụng sai cách.",
+    "Tình tiết 3 (Sophie đề nghị nửa vời): Thừa nhận lỗi sản phẩm nhưng chỉ chịu cấp phiếu mua hàng (store credit) thay vì đổi mới đúng mẫu hoặc hoàn tiền.",
+    "Tình tiết 4 (Cú ngoặt kho hàng & số sê-ri): Báo mẫu cũ đã ngừng sản xuất, chỉ còn hàng trưng bày mở hộp và số sê-ri vỏ hộp bị lệch do nhân viên đóng nhầm lúc mua."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "proof of purchase",
+    "core": "proof of purchase",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/pruːf əv ˈpɜːtʃəs/",
+    "en": "a document or digital record showing that you bought an item, such as a receipt or bank statement",
+    "vi": "bằng chứng mua hàng (hóa đơn, sao kê, xác nhận đơn)",
+    "upgrade": {
+     "basic": "paper showing I bought it",
+     "better": "provide a digital bank record as proof of purchase"
+    },
+    "ex": "Most electronics brands accept an e-invoice or bank transfer slip as valid proof of purchase for warranty claims.",
+    "exVi": "Hầu hết hãng điện tử đều chấp nhận hóa đơn điện tử hoặc biên lai chuyển khoản làm bằng chứng mua hàng hợp lệ khi bảo hành.",
+    "pron": "PROOF‿əv PURchase (lướt 'of' thành /əv/, nhấn PROOF và PUR-)"
+   },
+   {
+    "phrase": "faulty out of the box",
+    "core": "out of the box",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ˈfɔːlti aʊt əv ðə bɒks/",
+    "en": "defective or broken from the moment you first unpack a brand-new product",
+    "vi": "lỗi ngay từ lúc mới đập hộp",
+    "upgrade": {
+     "basic": "broken when I first opened it",
+     "better": "the charger was faulty out of the box, so I shouldn't have to pay for repairs"
+    },
+    "ex": "If a brand-new printer arrives faulty out of the box, the vendor is responsible for an immediate replacement.",
+    "exVi": "Nếu máy in mới tinh bị lỗi ngay từ lúc mở hộp, nhà cung cấp phải có trách nhiệm đổi mới ngay lập tức.",
+    "pron": "FAULty OUT‿əv the BOX (nhấn FAUL-, OUT và BOX)"
+   },
+   {
+    "phrase": "store credit",
+    "core": "store credit",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/stɔː ˈkredɪt/",
+    "en": "an amount of money recorded as a voucher that can only be spent at the same shop instead of a cash refund",
+    "vi": "phiếu / hạn mức mua hàng tại chính cửa hàng đó (thay cho hoàn tiền mặt)",
+    "upgrade": {
+     "basic": "shop money voucher",
+     "better": "decline store credit and politely request a refund to my card"
+    },
+    "ex": "They refused to refund my debit card, so I ended up taking store credit and buying a backpack instead.",
+    "exVi": "Họ không chịu hoàn về thẻ ghi nợ nên cuối cùng tôi đành nhận phiếu mua hàng tại cửa hàng rồi mua cái ba lô thay thế.",
+    "pron": "STORE CREdit (nhấn STORE và CRE-)"
+   },
+   {
+    "phrase": "make an exception",
+    "core": "exception",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/meɪk ən ɪkˈsepʃn/",
+    "en": "to allow someone not to follow a usual rule in a particular case",
+    "vi": "giải quyết ngoại lệ / du di cho trường hợp đặc biệt",
+    "upgrade": {
+     "basic": "break the rule one time for me",
+     "better": "ask whether the manager can make an exception given the circumstances"
+    },
+    "ex": "Normally returns close after seven days, but the manager made an exception because the shipment arrived late.",
+    "exVi": "Bình thường chỉ cho đổi trả trong bảy ngày, nhưng quản lý đã giải quyết ngoại lệ vì kiện hàng giao đến trễ.",
+    "pron": "make‿ən‿exCEPtion (nối make-an-exception, nhấn CEP)"
+   },
+   {
+    "phrase": "out of stock",
+    "core": "out of stock",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/aʊt əv stɒk/",
+    "en": "temporarily unavailable to buy because all units have been sold",
+    "vi": "hết hàng (trong kho / trên kệ)",
+    "upgrade": {
+     "basic": "no more items left to sell",
+     "better": "check if the item is out of stock across all Ho Chi Minh City branches"
+    },
+    "ex": "That popular laptop stand has been out of stock since the double-day sale on Shopee.",
+    "exVi": "Mẫu giá đỡ laptop bán chạy đó hết hàng từ đợt sale ngày đôi trên Shopee tới giờ.",
+    "pron": "OUT‿əv STOCK (nối out-of, lướt 'of', nhấn OUT và STOCK)"
+   },
+   {
+    "phrase": "reach a compromise",
+    "core": "compromise",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/riːtʃ ə ˈkɒmprəmaɪz/",
+    "en": "to arrive at an agreement that both sides can accept after discussing differences",
+    "vi": "đạt được thỏa thuận dung hòa giữa hai bên",
+    "upgrade": {
+     "basic": "agree on a middle answer",
+     "better": "reach a compromise that protects store policy and solves my issue"
+    },
+    "ex": "After ten minutes of discussion, the buyer and the warehouse manager reached a compromise on the delivery schedule.",
+    "exVi": "Sau mười phút trao đổi, nhân viên thu mua và quản lý kho đã đạt được thỏa thuận dung hòa về lịch giao hàng.",
+    "pron": "REACH‿a COMpromise (nhấn REACH và COM-)"
+   },
+   {
+    "phrase": "with all due respect",
+    "core": "due respect",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Formal",
+    "ipa": "/wɪð ɔːl djuː rɪˈspekt/",
+    "en": "a polite formula used right before firmly disagreeing with someone",
+    "vi": "tôi rất tôn trọng anh/chị, nhưng... (mào đầu lịch sự trước khi phản biện thẳng)",
+    "upgrade": {
+     "basic": "sorry, I think you are wrong",
+     "better": "with all due respect, a bank transfer timestamp is verifiable proof"
+    },
+    "ex": "With all due respect, cutting the inspection time in half could lead to costly quality defects.",
+    "exVi": "Tôi rất tôn trọng ý kiến của anh, nhưng cắt giảm một nửa thời gian kiểm tra có thể dẫn tới lỗi chất lượng tốn kém.",
+    "pron": "with ALL DUE reSPECT (nhấn DUE và SPECT, ngữ điệu bình tĩnh kẻo nghe mỉa mai)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "shop around",
+    "core": "shop around",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/ʃɒp əˈraʊnd/",
+    "en": "to compare prices, quality, and policies at several shops before deciding where to buy",
+    "vi": "tham khảo / dạo so sánh giá nhiều nơi trước khi mua",
+    "upgrade": {
+     "basic": "look at prices in many shops",
+     "better": "shop around for better warranty terms before buying a laptop"
+    },
+    "ex": "It pays to shop around before buying office chairs—prices vary wildly between stores.",
+    "exVi": "Chịu khó tham khảo nhiều nơi trước khi mua ghế văn phòng rất đáng công—giá giữa các cửa hàng chênh nhau lớn lắm.",
+    "pron": "shop‿aROUND (nối /p/ sang /ə/, nhấn ROUND)",
+    "context": "So sánh giá và chính sách bảo hành trước khi quyết định mua sắm"
+   },
+   {
+    "phrase": "a complete rip-off",
+    "core": "rip-off",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/ə kəmˈpliːt ˈrɪp ɒf/",
+    "en": "something that costs far more than it is genuinely worth",
+    "vi": "đắt cắt cổ / bị chém giá vô lý",
+    "upgrade": {
+     "basic": "too expensive for bad quality",
+     "better": "paying extra for an extended warranty that excludes battery issues is a complete rip-off"
+    },
+    "ex": "Charging two hundred thousand dong for a bottle of water at the airport lounge felt like a complete rip-off.",
+    "exVi": "Bán chai nước hai trăm nghìn đồng ở khu sân bay nghe đúng kiểu chặt chém luôn.",
+    "pron": "a comPLETE RIP-off (nhấn PLETE và RIP)",
+    "context": "Nhận xét về món đồ hoặc dịch vụ giải trí có giá quá cao so với chất lượng"
+   },
+   {
+    "phrase": "treat yourself to",
+    "core": "treat yourself",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/triːt jɔːˈself tuː/",
+    "en": "to buy or do something special and enjoyable for yourself as a reward",
+    "vi": "tự thưởng cho bản thân một món gì đó",
+    "upgrade": {
+     "basic": "buy a nice gift for myself",
+     "better": "treat yourself to a nice dinner after landing your first job offer"
+    },
+    "ex": "After finishing her final thesis defence, she treated herself to a weekend spa voucher.",
+    "exVi": "Sau khi bảo vệ khóa luận tốt nghiệp xong, cô ấy tự thưởng cho mình một voucher đi spa cuối tuần.",
+    "pron": "TREAT yourself tə (nhấn TREAT, lướt 'to')",
+    "context": "Mua sắm, ăn uống tự thưởng sau khi đạt mục tiêu"
+   },
+   {
+    "phrase": "having said that",
+    "core": "having said that",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/ˈhævɪŋ sed ðæt/",
+    "en": "used to introduce a contrasting point after acknowledging the previous statement",
+    "vi": "nói vậy nhưng / tuy nhiên nói đi cũng phải nói lại",
+    "upgrade": {
+     "basic": "but on the other hand",
+     "better": "I love buying from local stores; having said that, their return policies can be rigid"
+    },
+    "ex": "Online shopping is super convenient; having said that, inspecting the build quality in person still beats photos.",
+    "exVi": "Mua online siêu tiện; nói vậy nhưng cầm tận tay kiểm tra độ hoàn thiện vẫn hơn xem ảnh.",
+    "pron": "HAving SAID that (nhấn HA- và SAID, nghỉ nhịp ngắn sau 'that')",
+    "context": "Đánh giá hai chiều về sản phẩm, trải nghiệm dịch vụ hoặc quy định cửa hàng"
+   },
+   {
+    "phrase": "to be honest",
+    "core": "to be honest",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/tə bi ˈɒnɪst/",
+    "en": "used to express your genuine opinion openly, especially when it is mildly critical",
+    "vi": "nói thật lòng thì / thú thật là",
+    "upgrade": {
+     "basic": "really, I think",
+     "better": "to be honest, I'd rather have a refund than settle for an open-box display item"
+    },
+    "ex": "To be honest, I wasn't expecting the store manager to resolve the exchange in under five minutes.",
+    "exVi": "Nói thật là tôi không ngờ chị quản lý lại giải quyết vụ đổi hàng gọn trong chưa đầy năm phút.",
+    "pron": "tə be HOnest (chữ 'h' câm, lướt 'to' thành /tə/)",
+    "context": "Bày tỏ cảm nhận thật lòng khi nhận xét về sản phẩm hoặc dịch vụ"
+   }
+  ],
+  "listenTraps": [
+   "Câu 'a like-for-like swap' (Baseline): 'like-for-like' (/ˌlaɪk fə ˈlaɪk/) nghĩa là đổi ngang hàng đúng mẫu mã/giá trị tương đương, không liên quan đến động từ 'thích'.",
+   "Câu 'Let's lower our voices a touch' (Friction): 'a touch' (/ə tʌtʃ/) là cách nói mềm (hedging) của người bản xứ nghĩa là 'một chút thôi', giúp quản lý hạ nhiệt bầu không khí mà không khiến khách cảm thấy bị quát.",
+   "Câu 'Hold everything, Sophie' (Curveball): câu cảm thán nói nhanh để dừng ngay thao tác đang làm vì vừa phát hiện tình tiết quan trọng, không có nghĩa là 'cầm mọi thứ lên'."
+  ],
+  "questions": [
+   "Ở kịch bản Baseline, Sophie làm cách nào để vừa hỗ trợ Nam đổi tai nghe vừa không vi phạm quy định kiểm toán mà Liam lo ngại? (Cô dùng mốc giờ và số tiền từ app ngân hàng của Nam để tra bản sao hóa đơn trên hệ thống POS rồi mới đối chiếu số sê-ri.)",
+   "Ở kịch bản Friction, tại sao Nam từ chối phiếu mua hàng tại cửa hàng (store credit) và đưa ra hai lựa chọn nào thay thế? (Vì store credit ép Nam mua thứ không cần; Nam đề nghị điều chuyển đúng cỡ từ chi nhánh Quận 7 hoặc duyệt hoàn tiền qua cổng Shopee Mall.)",
+   "Trong tình huống Curveball, nguyên nhân thực sự khiến số sê-ri vỏ hộp và thân tai nghe không khớp nhau là gì? (Lúc Nam thử hai chiếc tại quầy hôm mua hàng, nhân viên đã bỏ nhầm vỏ hộp vào túi, còn số sê-ri trên thân tai nghe vẫn khớp đúng hóa đơn POS.)"
+  ]
+ },
+ {
+  "code": "E05",
+  "area": "Đời sống",
+  "topic": "Học tập, quan hệ & mạng xã hội",
+  "titleVi": "Từ chối khéo, xử lý hiểu lầm bình luận và ranh giới mạng xã hội",
+  "titleEn": "Declining Politely, Misread Comments & Social Media Boundaries",
+  "level": "B1+",
+  "format": "roleplay",
+  "register": "Informal",
+  "goal": "Từ chối lời mời đi chơi một cách khéo léo không làm mất lòng bạn bè, gỡ hiểu lầm từ bình luận trên mạng xã hội và đặt ranh giới rõ ràng về việc gắn thẻ ảnh cá nhân.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Từ chối đi tăng hai và nhắc bạn đừng gắn thẻ ảnh khi đang tìm việc",
+    "setting": "Sau buổi sinh hoạt câu lạc bộ tiếng Anh cuối tuần ở Quận 3, bạn thân Alex rủ Vy đi hát karaoke khuya và chuẩn bị đăng loạt ảnh chụp dìm lên Instagram gắn thẻ cả nhóm.",
+    "tension": "Vy muốn về sớm để ôn bài phỏng vấn và giữ hình ảnh gọn gàng trên mạng xã hội trong giai đoạn ứng tuyển, nhưng không muốn khiến Alex cụt hứng.",
+    "lines": [
+     {
+      "sp": "Alex",
+      "role": "Bạn trong câu lạc bộ tiếng Anh",
+      "text": "Hey Vy, a bunch of us are heading to karaoke and grabbing late-night noodles in District 3. You're coming, right? Oh, and I'm about to post that hilarious photo of you laughing with your mouth full!",
+      "vi": "Ê Vy, mấy đứa mình sắp đi karaoke rồi ăn mì khuya ở Quận 3 nè. Bà đi cùng nhé? À, tôi sắp đăng tấm ảnh siêu hài chụp bà đang cười tít mắt lúc nhai đầy miệng luôn đây!"
+     },
+     {
+      "sp": "Vy",
+      "role": "Người bạn đang tìm việc",
+      "text": "Oh, that sounds so fun, Alex, but I'm going to have to take a rain check tonight—I've got a mock interview at nine tomorrow and I'm already half asleep.",
+      "vi": "Ôi nghe vui quá Alex ơi, nhưng tối nay mình đành hẹn dịp khác nhé—chín giờ sáng mai mình có buổi phỏng vấn thử rồi mà giờ đã buồn ngủ rũ ra đây."
+     },
+     {
+      "sp": "Alex",
+      "role": "Bạn trong câu lạc bộ tiếng Anh",
+      "text": "Come on, just stay for one hour! You've been studying nonstop all week.",
+      "vi": "Thôi nào, ở lại một tiếng thôi! Bà học không ngừng nghỉ cả tuần rồi còn gì."
+     },
+     {
+      "sp": "Vy",
+      "role": "Người bạn đang tìm việc",
+      "text": "I really appreciate you inviting me, honestly, and let's definitely grab coffee next Friday instead. Also, quick favour—would you mind not tagging me in that candid shot? I'm trying to keep a low profile online while recruiters are checking my profiles.",
+      "vi": "Mình thật sự rất quý chuyện bạn rủ rê, nhưng thứ Sáu tới mình đi cà phê bù chắc chắn luôn nhé. À, nhờ nhỏ một xíu—bạn đừng tag mình vào tấm ảnh chụp lén đó được không? Mình đang muốn giữ hình ảnh kín đáo trên mạng trong lúc nhà tuyển dụng hay soi trang cá nhân."
+     },
+     {
+      "sp": "Alex",
+      "role": "Bạn trong câu lạc bộ tiếng Anh",
+      "text": "Oh! Totally forgot you're actively interviewing—it slipped my mind. No worries at all, I'll just post the nice group selfie instead and leave your tag off the goofy ones.",
+      "vi": "Ồ! Quên khuấy mất là bà đang rải hồ sơ phỏng vấn—đầu óc mình bay đi đâu mất. Không sao hết, vậy mình đăng tấm chụp nhóm đẹp thôi và bỏ tag bà khỏi mấy tấm nhí nhố nhé."
+     },
+     {
+      "sp": "Vy",
+      "role": "Người bạn đang tìm việc",
+      "text": "You're the best, thanks for understanding! Send the funny ones to our private group chat though—I still want to laugh at them.",
+      "vi": "Bạn tuyệt nhất luôn, cảm ơn đã hiểu cho mình nhé! Nhưng nhớ gửi mấy tấm hài đó vào nhóm chat riêng nha—mình vẫn muốn xem để cười."
+     },
+     {
+      "sp": "Alex",
+      "role": "Bạn trong câu lạc bộ tiếng Anh",
+      "text": "Deal! Good luck tomorrow morning, and text me how the mock interview goes.",
+      "vi": "Chốt luôn! Chúc sáng mai thi thử tốt nha, xong nhớ nhắn mình xem phỏng vấn thế nào."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Gỡ hiểu lầm khi bình luận trên LinkedIn bị hiểu thành công kích cá nhân",
+    "setting": "Vy bình luận ngắn trên một bài viết cộng đồng sinh viên rằng một số chương trình Quản trị viên tập sự (MT) hay bị thổi phồng quá mức. Bạn học cũ Jordan—vừa trúng tuyển một chương trình MT—tưởng Vy đang mỉa mai mình nên gọi điện chất vấn khá gay gắt.",
+    "tension": "Jordan đang tự ái và phòng thủ; Vy cần giải thích rõ ý mà không hạ mình quá đà hay châm dầu vào lửa.",
+    "lines": [
+     {
+      "sp": "Jordan",
+      "role": "Bạn học cũ cùng khóa",
+      "text": "Hey Vy, I saw your comment under Minh's post saying graduate programmes are 'mostly hype'. Honestly, that felt like a pretty direct dig at me right after I announced my offer.",
+      "vi": "Chào Vy, mình thấy bình luận của bạn dưới bài của Minh nói các chương trình dành cho sinh viên mới ra trường 'toàn làm màu là chính'. Nói thật là mình thấy như bạn đang đá xéo thẳng mình ngay sau khi mình vừa khoe tin đậu vậy."
+     },
+     {
+      "sp": "Vy",
+      "role": "Người bình luận",
+      "text": "Whoa, Jordan, hold on—I'm really glad you called so we can clear the air. You've definitely taken that the wrong way, though I can see why my wording sounded blunt.",
+      "vi": "Khoan đã Jordan ơi—mình rất mừng là bạn gọi để hai đứa nói rõ cho nhẹ lòng. Bạn chắc chắn đã hiểu nhầm ý mình rồi, dù mình cũng hiểu sao cách viết ngắn gọn của mình nghe hơi thẳng thừng."
+     },
+     {
+      "sp": "Jordan",
+      "role": "Bạn học cũ cùng khóa",
+      "text": "Well, you didn't even like my update yesterday, and then you dropped that comment ten minutes later. What else was I supposed to think?",
+      "vi": "Thì hôm qua bạn còn chẳng thả tim bài cập nhật của mình, xong mười phút sau lại thả cái bình luận đó. Bạn bảo mình còn nghĩ gì khác được nữa?"
+     },
+     {
+      "sp": "Vy",
+      "role": "Người bình luận",
+      "text": "Wait, I hadn't even seen your post yet—it slipped my mind to check my notifications all day yesterday. Minh's thread was about paid 'career bootcamps' pretending to be real management trainee schemes. I wasn't talking about your company at all!",
+      "vi": "Khoan đã, mình còn chưa thấy bài đăng của bạn luôn—hôm qua cả ngày mình quên bẵng không mở thông báo. Bài của Minh đang bàn về mấy khóa 'bootcamp nghề nghiệp' thu phí nhưng giả danh chương trình MT thật. Mình đâu có nói gì tới công ty bạn!"
+     },
+     {
+      "sp": "Jordan",
+      "role": "Bạn học cũ cùng khóa",
+      "text": "Oh... seriously? Reading it back now, I guess I jumped to conclusions because I've been nervous about starting the new role.",
+      "vi": "Ồ... thật hả? Giờ đọc lại chắc mình hơi vội kết luận vì dạo này cũng đang hồi hộp chuyện sắp đi làm chỗ mới."
+     },
+     {
+      "sp": "Vy",
+      "role": "Người bình luận",
+      "text": "Totally understandable—text online loses all tone, and I would never cross the line by mocking a friend's achievement. Let me edit my comment so it's super clear I meant paid scams, and huge congrats on the offer!",
+      "vi": "Hoàn toàn hiểu được mà—chữ viết trên mạng đâu có giọng điệu, và mình không bao giờ đi quá giới hạn bằng cách mỉa mai thành tích của bạn bè đâu. Để mình sửa lại bình luận cho thật rõ ý là đang nói mấy khóa lừa đảo, và chúc mừng bạn cực lớn vì đã đậu nhé!"
+     },
+     {
+      "sp": "Jordan",
+      "role": "Bạn học cũ cùng khóa",
+      "text": "Thanks, Vy—and sorry for coming in so hot on the phone. Coffee's on me next week?",
+      "vi": "Cảm ơn Vy—với xin lỗi vì lúc nãy gọi điện hơi nóng nảy nhé. Tuần sau mình mời cà phê bù nha?"
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Từ chối chuyến đi Đà Lạt nhưng bạn đã lỡ đặt cọc villa và tag story",
+    "setting": "Vy gọi cho cô bạn thân Chloe để khéo léo từ chối chuyến đi Đà Lạt cuối tuần vì đang tiết kiệm chi phí và chuẩn bị cho vòng phỏng vấn thu mua.",
+    "tension": "Vy vừa sợ bạn giận vừa phải giữ vững ngân sách và thời gian cá nhân.",
+    "twist": "Giữa cuộc trò chuyện, Chloe bất ngờ nói mình đã tự ý chuyển cọc villa không hoàn lại tính cả phần của Vy, đồng thời đã đăng story 'Đội hình Đà Lạt!' gắn thẻ công khai tên Vy.",
+    "lines": [
+     {
+      "sp": "Vy",
+      "role": "Người từ chối lời mời",
+      "text": "Hey Chloe, I wanted to give you a heads-up early—I'm going to have to take a rain check on Da Lat this weekend. Money's a bit tight while I'm job hunting, and I just got invited to a second-round interview on Monday.",
+      "vi": "Ê Chloe, mình muốn báo sớm cho bạn khỏi bị động—cuối tuần này mình đành lỡ hẹn chuyến Đà Lạt nhé. Dạo này tìm việc nên ví hơi căng, lại thêm mình vừa nhận thư mời phỏng vấn vòng hai vào sáng thứ Hai."
+     },
+     {
+      "sp": "Chloe",
+      "role": "Bạn thân rủ đi chơi",
+      "text": "Wait, what?! Vy, I already paid a non-refundable villa deposit for five people this morning assuming you were in! Plus I literally just posted a 'Da Lat squad!' Instagram story tagging everyone—including you.",
+      "vi": "Khoan, cái gì cơ?! Vy ơi, sáng nay mình lỡ chuyển cọc villa không hoàn lại cho năm người vì tưởng bà chắc kèo rồi! Cộng thêm mình vừa đăng story Instagram 'Biệt đội Đà Lạt!' tag đủ mọi người—có cả bà nữa."
+     },
+     {
+      "sp": "Vy",
+      "role": "Người từ chối lời mời",
+      "text": "Whoa, Chloe—please don't take this the wrong way, because I love that you always organise trips for us, but I said 'maybe' in the group chat yesterday. Booking my share without checking first kind of crosses the line.",
+      "vi": "Khoan đã Chloe ơi—đừng hiểu sai ý mình nhé, mình rất quý chuyện bạn lúc nào cũng đứng ra tổ chức cho cả nhóm, nhưng hôm qua trong nhóm chat mình chỉ bảo 'để xem đã' thôi mà. Chốt cọc phần mình chưa hỏi trước vậy hơi vượt quá giới hạn rồi."
+     },
+     {
+      "sp": "Chloe",
+      "role": "Bạn thân rủ đi chơi",
+      "text": "Ugh, I thought 'maybe' meant you just needed a little push! Now I'm stuck paying an extra eight hundred thousand dong unless someone else fills your spot.",
+      "vi": "Trời ơi, mình tưởng 'để xem đã' là bà chỉ cần ai đó rủ thêm chút thôi chứ! Giờ mình bị kẹt gánh thêm tám trăm nghìn đồng nếu không tìm được ai thế chỗ bà."
+     },
+     {
+      "sp": "Vy",
+      "role": "Người từ chối lời mời",
+      "text": "I don't want you out of pocket either, so let's clear the air and fix this together. First, would you mind removing my tag from the story right now? I told my parents and my mentor I'm staying in Ho Chi Minh City to prep.",
+      "vi": "Mình cũng không muốn bạn bị thiệt tiền đâu, nên hai đứa nói nhẹ nhàng rồi cùng gỡ nhé. Trước tiên, bạn gỡ tag mình khỏi story ngay giúp được không? Mình đã báo bố mẹ với anh mentor là cuối tuần ở lại TP.HCM ôn phỏng vấn."
+     },
+     {
+      "sp": "Chloe",
+      "role": "Bạn thân rủ đi chơi",
+      "text": "Okay, okay, I'm deleting the tag right now. What about the villa slot, though?",
+      "vi": "Rồi rồi, mình đang xóa tag ngay đây. Nhưng còn suất phòng villa thì sao?"
+     },
+     {
+      "sp": "Vy",
+      "role": "Người từ chối lời mời",
+      "text": "Let me message Lan from our English club—she mentioned wanting a quick getaway. If nobody takes the spot by Thursday, I'll chip in half the deposit to help you out, just promise you'll confirm with me before booking next time.",
+      "vi": "Để mình nhắn Lan bên câu lạc bộ tiếng Anh—hôm trước bạn ấy bảo đang muốn đi đổi gió ngắn ngày. Nếu tới thứ Năm vẫn không ai thế chỗ thì mình góp phụ bạn nửa tiền cọc, nhưng lần sau hứa hỏi xác nhận mình trước khi đặt nhé."
+     },
+     {
+      "sp": "Chloe",
+      "role": "Bạn thân rủ đi chơi",
+      "text": "Deal—that's honestly really decent of you, Vy. And smash that Monday interview!",
+      "vi": "Chốt luôn—thật sự bà quá dễ thương luôn đó Vy. Chúc thứ Hai phỏng vấn cực đỉnh nha!"
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Người bạn thân nhiệt tình (hay rủ đi chơi, thích đăng ảnh tag bạn bè) hoặc bạn học cũ hiểu lầm bình luận trên mạng xã hội",
+   "userRole": "Người trẻ mới ra trường đang ôn phỏng vấn, cần giữ quan hệ tốt nhưng vẫn đặt ranh giới rõ về thời gian, tài chính và hình ảnh cá nhân trên mạng",
+   "brief": "Bạn đang tập trung ôn phỏng vấn nên không thể đi chơi khuya và muốn giữ trang cá nhân chuyên nghiệp. Tuy nhiên bạn thân lại liên tục nài nỉ và chuẩn bị gắn thẻ bạn vào tấm ảnh chụp dìm (hoặc bạn cũ hiểu nhầm bình luận của bạn trên mạng). Hãy từ chối khéo, giải thích rõ ràng và giữ được tình bạn.",
+   "opening": "Hey! Don't even think about going home yet—we're grabbing late-night hotpot in District 3, and I'm about to post that hilarious candid photo of you on Instagram and tag everyone!",
+   "hiddenConstraints": [
+    "Baseline: AI sẽ nài nỉ thêm một lượt ('chỉ đi một tiếng thôi mà') và cố thuyết phục rằng tấm ảnh rất vui; người học phải giữ lập trường êm dịu nhưng dứt khoát và đề xuất hẹn bù.",
+    "Friction: AI hiểu lầm bình luận trên LinkedIn của người học là đá xéo mình và phản ứng gay gắt; người học phải làm dịu cảm xúc trước khi giải thích bối cảnh thật.",
+    "Curveball: Ở lượt thứ 3, AI tiết lộ đã tự ý đặt cọc villa Đà Lạt không hoàn lại tính cả suất của người học và đã đăng story tag tên công khai."
+   ],
+   "mustUse": [
+    "take a rain check",
+    "would you mind not",
+    "clear the air"
+   ],
+   "successCriteria": "Người học từ chối khéo (cảm ơn + lý do thật + hẹn bù), đặt ranh giới mạng xã hội lịch sự không gây gắt, và xử lý được hiểu lầm hoặc tình huống cọc tiền mà không đánh mất quan hệ bạn bè."
+  },
+  "formatTask": {
+   "instructions": "Thực hành 4 bước giao tiếp khéo léo trong quan hệ bạn bè và mạng xã hội để vừa giữ thiện cảm vừa không bị ép vào thế khó:",
+   "items": [
+    "Bước 1 — Đón nhận thiện chí trước khi từ chối: khen lời mời nghe hấp dẫn và cảm ơn bạn đã nhớ đến mình trước khi dùng 'take a rain check'.",
+    "Bước 2 — Đưa lý do ngắn gọn, chân thật và hẹn bù cụ thể: nêu lịch ôn phỏng vấn/ngân sách, kèm đề xuất một mốc hẹn khác (ví dụ cà phê thứ Sáu tới).",
+    "Bước 3 — Đặt ranh giới nhẹ nhàng bằng câu hỏi mở: dùng 'would you mind not tagging me...' thay vì ra lệnh 'don't post that', kèm lý do thực tế (nhà tuyển dụng xem hồ sơ).",
+    "Bước 4 — Hạ nhiệt hiểu lầm và đề xuất hướng gỡ chung: gọi thẳng để 'clear the air', thừa nhận điểm có thể gây hiểu nhầm và chủ động đưa phương án xử lý."
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "take a rain check",
+    "core": "rain check",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/teɪk ə ˈreɪn tʃek/",
+    "en": "to politely decline an invitation now while saying you would like to accept it another time",
+    "vi": "xin phép từ chối khéo hôm nay và hẹn dịp khác",
+    "upgrade": {
+     "basic": "say no today and maybe go next time",
+     "better": "take a rain check on dinner tonight and catch up next Friday"
+    },
+    "ex": "I'm swamped with my CV revisions tonight, so can I take a rain check on the movie?",
+    "exVi": "Tối nay mình ngập đầu với việc sửa CV rồi, cho mình hẹn dịp khác vụ xem phim nhé?",
+    "pron": "take‿a RAIN check (nối take-a, nhấn RAIN)"
+   },
+   {
+    "phrase": "take something the wrong way",
+    "core": "the wrong way",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/teɪk ˈsʌmθɪŋ ðə rɒŋ weɪ/",
+    "en": "to misunderstand a remark and feel offended when no offence was intended",
+    "vi": "hiểu nhầm ý và thấy phật lòng / tự ái",
+    "upgrade": {
+     "basic": "misunderstand my words and get angry",
+     "better": "please don't take this the wrong way, I just prefer not to be tagged"
+    },
+    "ex": "Don't take this the wrong way, but I think your cover letter would read better if it were half a page shorter.",
+    "exVi": "Đừng hiểu sai ý mình nhé, nhưng mình thấy thư xin việc của bạn sẽ hay hơn nếu rút gọn lại nửa trang.",
+    "pron": "take something the WRONG way (nhấn WRONG)"
+   },
+   {
+    "phrase": "cross the line",
+    "core": "cross the line",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/krɒs ðə laɪn/",
+    "en": "to behave in a way that goes beyond what is acceptable or respectful",
+    "vi": "đi quá giới hạn / vượt ranh giới chấp nhận được",
+    "upgrade": {
+     "basic": "go too far and be rude",
+     "better": "sharing private screenshots in a public group definitely crosses the line"
+    },
+    "ex": "Friendly teasing is fine, but posting embarrassing photos without asking really crosses the line.",
+    "exVi": "Trêu đùa thân thiết thì không sao, nhưng đăng ảnh dìm mà chưa hỏi ý kiến thật sự là đi quá giới hạn.",
+    "pron": "CROSS the LINE (nhấn cả CROSS và LINE)"
+   },
+   {
+    "phrase": "keep a low profile",
+    "core": "low profile",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/kiːp ə ləʊ ˈprəʊfaɪl/",
+    "en": "to avoid attracting unnecessary attention to yourself",
+    "vi": "giữ kín tiếng / không gây chú ý ồn ào",
+    "upgrade": {
+     "basic": "stay quiet and not show myself much",
+     "better": "keep a low profile on social media while applying for corporate roles"
+    },
+    "ex": "During her first month at the new company, she chose to keep a low profile and observe how the team worked.",
+    "exVi": "Trong tháng đầu ở công ty mới, cô ấy chọn giữ thái độ kín đáo và quan sát cách cả nhóm vận hành.",
+    "pron": "keep‿a LOW PROfile (nhấn LOW và PRO-)"
+   },
+   {
+    "phrase": "clear the air",
+    "core": "clear the air",
+    "bucket": "work",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/klɪə ði eə/",
+    "en": "to talk openly about a misunderstanding or tension so that bad feelings disappear",
+    "vi": "nói rõ mọi chuyện cho nhẹ lòng / giải tỏa hiểu lầm",
+    "upgrade": {
+     "basic": "talk to stop the awkward feeling",
+     "better": "hop on a quick call to clear the air before things get awkward"
+    },
+    "ex": "After a tense email exchange with a teammate, a five-minute coffee chat really helped clear the air.",
+    "exVi": "Sau vài email căng thẳng với đồng nghiệp, cuộc trò chuyện cà phê năm phút đã giúp giải tỏa hết hiểu lầm.",
+    "pron": "CLEAR the‿AIR (đọc 'the' là /ði/ trước nguyên âm, nối mượt /ði jeə/)"
+   },
+   {
+    "phrase": "would you mind not",
+    "core": "mind not",
+    "bucket": "daily",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/wʊd juː maɪnd nɒt/",
+    "en": "a polite, tactful way to ask someone to stop or avoid doing something (+ -ing)",
+    "vi": "bạn phiền đừng... được không? (nhắc nhở khéo léo, dùng với V-ing)",
+    "upgrade": {
+     "basic": "please don't do that",
+     "better": "would you mind not tagging my full name in that public album?"
+    },
+    "ex": "Would you mind not sharing the draft slides until I've double-checked the shipping figures?",
+    "exVi": "Bạn phiền đừng gửi bản slide nháp ra ngoài cho tới khi mình kiểm tra lại số liệu vận tải nhé?",
+    "pron": "would‿you MIND NOT (hay nối thành /wʊdʒuː maɪnd nɒt/)"
+   },
+   {
+    "phrase": "it slipped my mind",
+    "core": "slipped my mind",
+    "bucket": "marker",
+    "type": "idiom",
+    "tone": "Informal",
+    "ipa": "/ɪt slɪpt maɪ maɪnd/",
+    "en": "used to say casually that you completely forgot something",
+    "vi": "tôi quên khuấy mất / đầu óc lỡ quên bẵng đi",
+    "upgrade": {
+     "basic": "I forgot about it",
+     "better": "sorry, I meant to reply earlier—it completely slipped my mind"
+    },
+    "ex": "I was supposed to RSVP for the alumni talk by noon, and it totally slipped my mind.",
+    "exVi": "Lẽ ra mình phải xác nhận tham dự buổi chia sẻ cựu sinh viên trước trưa, thế mà quên khuấy mất.",
+    "pron": "it SLIPPED my MIND (âm /t/ sau slipped nhẹ, nhấn SLIPPED và MIND)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "catch up properly",
+    "core": "catch up",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/kætʃ ʌp ˈprɒpəli/",
+    "en": "to spend quality time talking with a friend you haven't spoken to in depth for a while",
+    "vi": "ngồi trò chuyện hàn huyên cho đàng hoàng",
+    "upgrade": {
+     "basic": "talk together for a long time",
+     "better": "let's grab lunch next week so we can catch up properly"
+    },
+    "ex": "We only bumped into each other for two minutes at the career fair, so we promised to catch up properly soon.",
+    "exVi": "Tụi mình chỉ chạm mặt nhau đúng hai phút ở ngày hội việc làm nên hẹn sớm ngồi hàn huyên cho đàng hoàng.",
+    "pron": "catch‿UP PROperly (nối /tʃ/ sang /ʌ/)",
+    "context": "Hẹn bù với bạn bè sau khi lỡ từ chối một cuộc vui"
+   },
+   {
+    "phrase": "bail on someone",
+    "core": "bail on",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Informal",
+    "ipa": "/beɪl ɒn ˈsʌmwʌn/",
+    "en": "to cancel plans with someone at the last minute",
+    "vi": "hủy kèo / cho ai đó leo cây phút chót",
+    "upgrade": {
+     "basic": "cancel our plan very late",
+     "better": "I hate to bail on you last minute, but a family errand just came up"
+    },
+    "ex": "I felt terrible bailing on my study group, so I sent my notes over before dinner.",
+    "exVi": "Mình thấy áy náy quá khi phải hủy kèo nhóm học, nên đã gửi sẵn phần ghi chép trước bữa tối.",
+    "pron": "BAIL‿on someone (nối /l/ sang /ɒ/)",
+    "context": "Xin lỗi khéo khi buộc phải hủy hẹn đột xuất"
+   },
+   {
+    "phrase": "set clear boundaries",
+    "core": "boundaries",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/set klɪə ˈbaʊndriz/",
+    "en": "to communicate clearly what behaviour you are and are not comfortable with",
+    "vi": "đặt ra ranh giới rõ ràng (trong công việc và quan hệ)",
+    "upgrade": {
+     "basic": "tell people my personal limits",
+     "better": "set clear boundaries around after-hours messaging and social media tags"
+    },
+    "ex": "Learning to set clear boundaries early helps you stay friendly with colleagues without burning out.",
+    "exVi": "Học cách đặt ranh giới rõ ràng từ sớm giúp bạn giữ hòa khí với đồng nghiệp mà không bị kiệt sức.",
+    "pron": "set CLEAR BOUNdries (nhấn CLEAR và BOUN-)",
+    "context": "Giữ cân bằng giữa thân thiện và quyền riêng tư với bạn bè, đồng nghiệp"
+   },
+   {
+    "phrase": "at the end of the day",
+    "core": "end of the day",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/ət ði end əv ðə deɪ/",
+    "en": "used to summarise the most important fact after considering everything else",
+    "vi": "suy cho cùng thì / rốt cuộc điều quan trọng nhất là",
+    "upgrade": {
+     "basic": "the most important thing is",
+     "better": "at the end of the day, real friends respect your schedule and budget"
+    },
+    "ex": "At the end of the day, landing the right first job matters more than going to every weekend party.",
+    "exVi": "Suy cho cùng thì tìm được công việc đầu tiên phù hợp vẫn quan trọng hơn việc đi đủ mọi buổi tiệc cuối tuần.",
+    "pron": "ət the‿END‿əv the DAY (lướt 'at' và 'of', nối the-end-of)",
+    "context": "Chốt lại điều cốt lõi khi giải thích lựa chọn cá nhân với bạn bè"
+   }
+  ],
+  "listenTraps": [
+   "Câu 'You're coming, right?' (Baseline): câu hỏi đuôi 'right?' lên giọng ở cuối tạo áp lực xã giao nhẹ kiểu 'bà đi chứ hả?'; khi từ chối cần khen thiện chí trước để không nghe cộc lốc.",
+   "Câu 'sorry for coming in so hot on the phone' (Friction): 'come in hot' (/kʌm ɪn hɒt/) là cách nói tự nhiên nghĩa là 'mở lời quá gắt/nóng nảy ngay từ đầu', không liên quan tới thời tiết nóng.",
+   "Câu 'I'll chip in half the deposit' (Curveball): 'chip in' (/tʃɪp ɪn/, nối âm /tʃɪ pɪn/) nghĩa là 'góp chung một phần tiền', rất hay dùng khi chia chi phí nhóm bạn."
+  ],
+  "questions": [
+   "Ở kịch bản Baseline, tại sao Vy nhờ Alex đừng gắn thẻ mình vào tấm ảnh chụp lén? (Vì Vy đang trong giai đoạn phỏng vấn tìm việc và muốn giữ trang cá nhân kín đáo, chuyên nghiệp khi nhà tuyển dụng xem hồ sơ.)",
+   "Ở kịch bản Friction, nguồn cơn khiến Jordan hiểu nhầm bình luận của Vy là gì? (Jordan tưởng cụm 'mostly hype' nhắm vào chương trình MT mình vừa trúng tuyển, trong khi Vy thực ra đang nói về các khóa 'bootcamp' thu phí giả danh MT và còn chưa thấy bài thông báo của Jordan.)",
+   "Trong tình huống Curveball, Vy xử lý ra sao để vừa không đi Đà Lạt vừa không làm Chloe bị gánh toàn bộ khoản cọc? (Vy nhờ Chloe gỡ tag story ngay, đề nghị tìm bạn bên câu lạc bộ tiếng Anh thế chỗ, và hứa góp phụ nửa tiền cọc nếu tới thứ Năm vẫn không ai đi thay.)"
+  ]
+ },
+ {
+  "code": "E06",
+  "area": "Đời sống",
+  "topic": "Tài chính, pháp lý & sự cố",
+  "titleVi": "Trình bày gọn sự cố khóa thẻ và phí ẩn với ngân hàng",
+  "titleEn": "Pitching a Frozen Card & Hidden Fee Case to the Bank",
+  "level": "B2+",
+  "format": "pitch60",
+  "register": "Formal",
+  "goal": "Tóm tắt sự cố tài chính (thẻ bị khóa đột ngột, phí ẩn, giao dịch nghi ngờ) trong vòng 60 giây thật mạch lạc theo khung Bối cảnh → Mốc thời gian → Bằng chứng → Yêu cầu cụ thể khi gọi tổng đài ngân hàng.",
+  "variants": [
+   {
+    "type": "baseline",
+    "titleVi": "Trình bày 60 giây xin mở khóa thẻ và hoàn phí ẩn trên tổng đài",
+    "setting": "Đức gọi đường dây nóng tiếng Anh của một ngân hàng quốc tế tại TP.HCM sau khi thẻ ghi nợ đột ngột bị khóa ngay lúc thanh toán cuốc Grab và khóa học trực tuyến, đồng thời phát hiện khoản phí duy trì thường niên và phí ngoại tệ không rõ ràng.",
+    "tension": "Đức cần trình bày đầy đủ dữ kiện trong dưới một phút để nhân viên Daniel nắm ngay vấn đề mà không phải hỏi đi hỏi lại.",
+    "lines": [
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên tổng đài ngân hàng",
+      "text": "Good morning, thank you for calling MetroBank Vietnam—my name is Daniel. After our quick security check, how can I help you today, Mr. Duc?",
+      "vi": "Chào buổi sáng, cảm ơn anh đã gọi MetroBank Việt Nam—tôi là Daniel. Sau bước xác minh bảo mật nhanh, hôm nay tôi có thể hỗ trợ gì cho anh Đức ạ?"
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Morning, Daniel. To cut a long story short, I'm calling about two linked issues on my debit card ending in four-eight-two-one. First, your system froze my card around nine a.m. right after I paid for a Grab ride and an online Excel course—both legitimate transactions I made myself.",
+      "vi": "Chào buổi sáng Daniel. Nói ngắn gọn thì tôi gọi về hai vấn đề liên quan trên thẻ ghi nợ có bốn số cuối là bốn-tám-hai-một. Thứ nhất, hệ thống bên anh khóa thẻ tôi khoảng chín giờ sáng ngay sau khi tôi thanh toán chuyến Grab và một khóa học Excel trực tuyến—cả hai đều là giao dịch hợp lệ do chính tôi thực hiện."
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên tổng đài ngân hàng",
+      "text": "Understood—I can see the automated security alert on that overseas course merchant. What's the second issue?",
+      "vi": "Tôi hiểu rồi—tôi thấy cảnh báo bảo mật tự động ở giao dịch khóa học nước ngoài đó. Còn vấn đề thứ hai là gì ạ?"
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "While checking my statement, I noticed two hidden fees totalling four hundred fifty thousand dong: an annual fee and a foreign-exchange surcharge. When I opened this graduate account six months ago, the branch confirmed the first year was fee-free.",
+      "vi": "Trong lúc kiểm tra sao kê, tôi phát hiện hai khoản phí ẩn tổng cộng bốn trăm năm mươi nghìn đồng: phí thường niên và phụ phí chuyển đổi ngoại tệ. Khi tôi mở tài khoản sinh viên mới tốt nghiệp cách đây sáu tháng, chi nhánh đã xác nhận năm đầu miễn phí."
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên tổng đài ngân hàng",
+      "text": "Let me verify the promo code on your account profile. Yes, the first-year annual fee definitely shouldn't have posted—that was a system oversight. The foreign-exchange markup, however, applies to all non-VND card payments.",
+      "vi": "Để tôi kiểm tra mã ưu đãi trên hồ sơ tài khoản của anh. Đúng rồi, phí thường niên năm đầu chắc chắn không được thu—đó là lỗi hệ thống. Tuy nhiên khoản phí chuyển đổi ngoại tệ áp dụng cho mọi giao dịch thẻ không phải tiền Việt ạ."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Fair enough on the currency fee, I'll keep that in mind. So just to recap my two requests: please lift the freeze on my card right now, and waive the annual fee with a credit back to my account.",
+      "vi": "Phí ngoại tệ thì tôi ghi nhận. Vậy để tóm gọn lại hai yêu cầu của tôi: vui lòng mở khóa thẻ ngay bây giờ, và miễn khoản phí thường niên kèm hoàn tiền về tài khoản giúp tôi."
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên tổng đài ngân hàng",
+      "text": "Done—your card is active again immediately, and the annual fee reversal will show up within two business days. I'm texting you the case reference number right now.",
+      "vi": "Xong rồi ạ—thẻ của anh đã hoạt động trở lại ngay lập tức, còn khoản hoàn phí thường niên sẽ hiển thị trong vòng hai ngày làm việc. Tôi đang nhắn mã hồ sơ qua tin nhắn cho anh ngay đây."
+     }
+    ]
+   },
+   {
+    "type": "friction",
+    "titleVi": "Bị ngắt lời liên tục vì xác minh và thời hạn tra soát kéo dài",
+    "setting": "Đức gọi điện trên đường đi làm với tín hiệu hơi ồn; nhân viên bộ phận chống gian lận Priya liên tục ngắt lời đòi xác minh và thông báo việc tra soát khoản phí đăng ký app quốc tế có thể mất tới 45 ngày làm việc.",
+    "tension": "Đức cần thẻ hoạt động hôm nay để kịp đóng tiền thuê nhà, còn quy trình tra soát của ngân hàng lại quá chậm.",
+    "lines": [
+     {
+      "sp": "Priya",
+      "role": "Chuyên viên chống gian lận ngân hàng",
+      "text": "Fraud desk, Priya speaking. Before you explain anything, confirm your date of birth, registered email, and the last transfer you made.",
+      "vi": "Bộ phận chống gian lận, tôi là Priya nghe máy. Trước khi anh trình bày bất cứ điều gì, vui lòng xác nhận ngày sinh, email đăng ký và giao dịch chuyển khoản gần nhất."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Sure—all verified on the automated line, and my last transfer was six million dong to my landlord last month. Now, to cut a long story short, I want to dispute a charge of ninety-nine US dollars from an overseas app I never subscribed to—",
+      "vi": "Được rồi—tôi đã xác minh ở tổng đài tự động, còn giao dịch gần nhất là chuyển sáu triệu đồng cho chủ nhà tháng trước. Giờ nói ngắn gọn nhé, tôi muốn khiếu nại một giao dịch chín mươi chín đô la Mỹ từ ứng dụng nước ngoài mà tôi chưa bao giờ đăng ký—"
+     },
+     {
+      "sp": "Priya",
+      "role": "Chuyên viên chống gian lận ngân hàng",
+      "text": "Stop right there—did you ever sign up for a free seven-day trial with that merchant? Because if it rolled over automatically, a dispute can take up to forty-five business days to investigate.",
+      "vi": "Khoan dừng ngay đó ạ—anh đã bao giờ đăng ký dùng thử miễn phí bảy ngày với bên bán đó chưa? Bởi vì nếu nó tự động gia hạn, thủ tục tra soát có thể mất tới bốn mươi lăm ngày làm việc để điều tra."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "No free trial, no account with them at all—and as a matter of fact, your system didn't even send me an OTP SMS before letting it go through. Worse, when I tried to pay my rent transfer this morning, my account access was restricted.",
+      "vi": "Không dùng thử, cũng chẳng hề có tài khoản với bên đó—và thực tế là hệ thống bên chị còn không gửi mã OTP SMS cho tôi trước khi cho giao dịch đi qua. Tệ hơn nữa, sáng nay lúc tôi định chuyển tiền thuê nhà thì quyền giao dịch tài khoản lại bị hạn chế."
+     },
+     {
+      "sp": "Priya",
+      "role": "Chuyên viên chống gian lận ngân hàng",
+      "text": "Right, I see your point. We automatically flagged the transaction after it cleared, which froze your outgoing card payments—though your domestic bank transfer channel should still work once we separate the card hold.",
+      "vi": "Rồi, tôi hiểu ý anh. Bên tôi tự động gắn cờ giao dịch sau khi nó hoàn tất, làm khóa chiều thanh toán thẻ—nhưng kênh chuyển khoản nội địa của anh vẫn chạy bình thường ngay khi tôi tách lệnh khóa thẻ ra."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Thank you—that's the urgent part. Just to recap, can you unlock my domestic transfers today, log my formal dispute for the ninety-nine dollars, and confirm whether I'll receive a provisional credit while it's under review?",
+      "vi": "Cảm ơn chị—đó chính là phần gấp nhất. Để tóm gọn lại nhé, chị có thể mở lại chuyển khoản nội địa hôm nay, ghi nhận khiếu nại chính thức cho khoản chín mươi chín đô, và xác nhận giúp xem tôi có được tạm hoàn hạn mức trong lúc chờ tra soát không?"
+     },
+     {
+      "sp": "Priya",
+      "role": "Chuyên viên chống gian lận ngân hàng",
+      "text": "Yes, I'm restoring domestic transfers right now. Provisional credit isn't automatic on debit cards, so I'll email you the dispute form—sign and return it within forty-eight hours to keep the review moving.",
+      "vi": "Được ạ, tôi đang khôi phục chuyển khoản nội địa ngay đây. Tạm ứng hoàn tiền không áp dụng tự động cho thẻ ghi nợ, nên tôi sẽ gửi email mẫu đơn tra soát—anh ký gửi lại trong bốn mươi tám giờ để hồ sơ được xử lý nhanh nhé."
+     }
+    ]
+   },
+   {
+    "type": "curveball",
+    "titleVi": "Phát hiện thẻ bị lộ thông tin ở nước ngoài buộc phải hủy thẻ khẩn cấp",
+    "setting": "Đức gọi cho chuyên viên xử lý sự cố Daniel để xin mở khóa thẻ và hoàn phí tin nhắn ngân hàng ẩn.",
+    "tension": "Đức sắp đi phỏng vấn xa và đặt phòng khách sạn cần đúng chiếc thẻ này để giữ chỗ.",
+    "twist": "Daniel tra hệ thống nội bộ và phát hiện thẻ bị khóa không phải vì khóa học online, mà do có 3 giao dịch thử trừ tiền trái phép tại London hai tiếng trước—thẻ đã bị lộ thông tin và bắt buộc phải khóa vĩnh viễn để cấp lại.",
+    "lines": [
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Hi Daniel. To cut a long story short, my card was frozen this morning right after I paid an exam fee online, and I also noticed an unexpected SMS-banking fee. Could you unfreeze it quickly? I need it to confirm a hotel booking tonight.",
+      "vi": "Chào Daniel. Nói ngắn gọn thì sáng nay thẻ tôi bị khóa ngay sau khi đóng lệ phí thi trực tuyến, và tôi cũng thấy một khoản phí tin nhắn biến động số dư không rõ trước. Anh mở khóa nhanh giúp tôi được không? Tối nay tôi cần thẻ để xác nhận đặt phòng khách sạn."
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên xử lý sự cố ngân hàng",
+      "text": "Hold on, Mr. Duc—I'm looking at the back-end log, and we didn't freeze your card for the exam fee. Two hours ago, someone attempted three separate transactions in London using your card details.",
+      "vi": "Khoan đã anh Đức—tôi đang xem nhật ký hệ thống nội bộ, và bên tôi không hề khóa thẻ vì lệ phí thi đâu. Hai tiếng trước có ai đó đã thử thực hiện ba giao dịch riêng lẻ tại London bằng thông tin thẻ của anh."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "London? I've never even been to the UK! Did any of those three charges go through?",
+      "vi": "London sao? Tôi còn chưa từng đặt chân tới Anh nữa! Có giao dịch nào trong ba lần đó trừ tiền thành công không anh?"
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên xử lý sự cố ngân hàng",
+      "text": "Luckily our filter flagged the transactions and blocked all three in time. However, because your card number is compromised, we cannot unfreeze it—we have to cancel it permanently and reissue a new card, which takes five working days.",
+      "vi": "May mắn là bộ lọc bên tôi đã gắn cờ giao dịch và chặn kịp cả ba lần. Tuy nhiên, vì số thẻ của anh đã bị lộ, chúng tôi không thể mở lại—bắt buộc phải hủy vĩnh viễn và phát hành lại thẻ mới, mất năm ngày làm việc."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Okay, thank goodness you blocked them—definitely cancel the compromised card right away. My immediate problem is that hotel pre-authorisation tonight: can you issue a virtual card inside the mobile app right now, and waive the replacement fee?",
+      "vi": "Được rồi, may quá bên anh chặn kịp—chắc chắn phải hủy ngay chiếc thẻ bị lộ đó. Vấn đề trước mắt của tôi là khoản tạm giữ phòng khách sạn tối nay: bên anh có thể cấp thẻ ảo ngay trên ứng dụng di động lúc này, đồng thời miễn phí phát hành lại thẻ không?"
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên xử lý sự cố ngân hàng",
+      "text": "Yes, since it's a confirmed fraud block, we'll waive both the replacement fee and that SMS fee you spotted. And I can activate an instant virtual card in your app within ten minutes so your booking isn't affected.",
+      "vi": "Có chứ anh, vì đây là trường hợp khóa do gian lận đã xác nhận, chúng tôi sẽ miễn cả phí cấp lại thẻ lẫn khoản phí SMS anh vừa phát hiện. Ngoài ra tôi có thể kích hoạt thẻ ảo tức thì trên app trong vòng mười phút để không ảnh hưởng việc đặt phòng của anh."
+     },
+     {
+      "sp": "Duc",
+      "role": "Chủ thẻ ngân hàng",
+      "text": "Brilliant—just to recap, the old card is permanently cancelled, my virtual card goes live in ten minutes, the fees are waived, and the physical card arrives at my District 1 branch next week. Could you email that summary for my records?",
+      "vi": "Tuyệt vời—để tóm gọn lại nhé: thẻ cũ bị hủy vĩnh viễn, thẻ ảo hoạt động trong mười phút nữa, các khoản phí được miễn, còn thẻ cứng về chi nhánh Quận 1 tuần sau. Anh gửi email bản tóm tắt đó để tôi lưu hồ sơ được không?"
+     },
+     {
+      "sp": "Daniel",
+      "role": "Chuyên viên xử lý sự cố ngân hàng",
+      "text": "Sending it right now, Mr. Duc. Thanks for staying calm and giving us such clear details.",
+      "vi": "Tôi gửi ngay đây anh Đức. Cảm ơn anh đã giữ bình tĩnh và cung cấp thông tin rất rõ ràng."
+     }
+    ]
+   }
+  ],
+  "roleplay": {
+   "aiRole": "Chuyên viên tổng đài / bộ phận chống gian lận của ngân hàng quốc tế tại TP.HCM",
+   "userRole": "Chủ thẻ có thẻ bị khóa đột ngột và phát hiện khoản phí ẩn / giao dịch lạ",
+   "brief": "Thẻ ngân hàng của bạn đột ngột bị khóa đúng lúc bạn cần thanh toán quan trọng, đồng thời sao kê xuất hiện khoản phí thường niên hoặc giao dịch nước ngoài bất thường. Hãy trình bày toàn bộ sự việc thật gọn gàng trong 60 giây (mốc thời gian, số tiền, bằng chứng, yêu cầu cụ thể) rồi xử lý các phát sinh từ tổng đài.",
+   "opening": "Good morning, MetroBank Vietnam customer support. Your identity is verified—could you briefly walk me through what happened with your card today?",
+   "hiddenConstraints": [
+    "Baseline: AI chỉ xử lý từng yêu cầu một; người học phải tóm tắt đủ cả 2 vấn đề (khóa thẻ + phí ẩn) và chốt mốc hoàn phí trong phần tóm lược cuối.",
+    "Friction: AI cắt ngang để hỏi về gói dùng thử 7 ngày và báo tra soát mất 45 ngày làm việc; người học phải kéo cuộc gọi về lại nhu cầu khẩn cấp là mở kênh chuyển khoản đóng tiền nhà hôm nay.",
+    "Curveball: Ở lượt thứ 3, AI tiết lộ có 3 giao dịch trái phép từ London nên phải hủy thẻ vĩnh viễn 5 ngày mới có thẻ cứng; người học phải nhanh trí hỏi cấp thẻ ảo (virtual card) và miễn phí cấp lại."
+   ],
+   "mustUse": [
+    "to cut a long story short",
+    "waive a fee",
+    "just to recap"
+   ],
+   "successCriteria": "Người học trình bày lượt mở đầu trong khoảng 45–60 giây rõ 4 phần (mở đầu gọn, mốc thời gian + số tiền, bằng chứng/ưu đãi đã cam kết, yêu cầu cụ thể) và chốt được phương án thay thế khi thẻ bị hủy."
+  },
+  "formatTask": {
+   "instructions": "Trình bày sự cố ngân hàng trong đúng 60 giây theo khung 4 phần dưới đây (mỗi phần 10–15 giây), bám sát các mẫu câu tiếng Anh đi kèm:",
+   "items": [
+    "Phần 1 — Mở đầu và gom nhóm vấn đề (10 giây): \"To cut a long story short, I'm calling about two linked issues on my card ending in [4 số cuối].\"",
+    "Phần 2 — Mốc thời gian và con số chính xác (15 giây): \"Around [giờ] this morning, my card was frozen right after a legitimate payment of [số tiền], and I also noticed an unexpected charge of [số tiền].\"",
+    "Phần 3 — Bằng chứng và căn cứ hợp đồng (15 giây): \"As a matter of fact, I never authorised that merchant / the branch confirmed my first year was fee-free when I opened the account.\"",
+    "Phần 4 — Chốt yêu cầu hành động và mốc thời gian (20 giây): \"Just to recap my two requests: could you please lift the freeze / issue a virtual card today and waive the fee, then email me the case reference?\""
+   ]
+  },
+  "lex": [
+   {
+    "phrase": "hidden fees",
+    "core": "hidden fees",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/ˈhɪdn fiːz/",
+    "en": "extra charges that are not clearly stated upfront when you sign up for a service",
+    "vi": "các khoản phí ẩn (không báo rõ từ đầu)",
+    "upgrade": {
+     "basic": "secret extra money they charge",
+     "better": "always check the fee schedule for hidden fees before activating a credit card"
+    },
+    "ex": "The budget airline ticket looked cheap at first, until hidden fees for baggage and seat selection doubled the price.",
+    "exVi": "Vé máy bay giá rẻ lúc đầu nhìn tưởng hời, cho tới khi các khoản phí ẩn hành lý và chọn chỗ làm giá tăng gấp đôi.",
+    "pron": "HIdden FEES (nhấn HI- và FEES)"
+   },
+   {
+    "phrase": "flag a transaction",
+    "core": "flag",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/flæɡ ə trænˈzækʃn/",
+    "en": "to mark a payment as suspicious or unusual so that it is blocked or reviewed",
+    "vi": "gắn cờ cảnh báo một giao dịch đáng ngờ",
+    "upgrade": {
+     "basic": "mark a payment as strange",
+     "better": "the anti-fraud system flagged the overseas transaction automatically"
+    },
+    "ex": "Banks often flag a transaction when your card is suddenly used in another country without a travel notice.",
+    "exVi": "Ngân hàng thường gắn cờ cảnh báo giao dịch khi thẻ của bạn đột ngột quẹt ở nước khác mà chưa báo trước lịch đi.",
+    "pron": "FLAG‿a tranSACtion (nối flag-a, nhấn FLAG và SAC)"
+   },
+   {
+    "phrase": "waive a fee",
+    "core": "waive",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/weɪv ə fiː/",
+    "en": "to officially agree not to charge a fee that normally applies",
+    "vi": "miễn một khoản phí",
+    "upgrade": {
+     "basic": "cancel the fee for me",
+     "better": "politely ask the bank to waive the annual fee as a goodwill gesture"
+    },
+    "ex": "If you maintain a minimum monthly balance, most Vietnamese banks will waive the account maintenance fee.",
+    "exVi": "Nếu duy trì số dư tối thiểu hằng tháng, đa số ngân hàng Việt Nam sẽ miễn phí quản lý tài khoản.",
+    "pron": "WAIVE‿a FEE (nối /v/ sang /ə/, nhấn WAIVE và FEE)"
+   },
+   {
+    "phrase": "dispute a charge",
+    "core": "dispute",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Formal",
+    "ipa": "/dɪˈspjuːt ə tʃɑːdʒ/",
+    "en": "to formally challenge a payment on your statement that you believe is wrong or unauthorised",
+    "vi": "khiếu nại / yêu cầu tra soát một khoản trừ tiền",
+    "upgrade": {
+     "basic": "complain about a wrong payment on my bill",
+     "better": "contact the card issuer immediately to dispute an unauthorised charge"
+    },
+    "ex": "You usually have sixty days from the statement date to dispute a charge on your credit card.",
+    "exVi": "Bạn thường có sáu mươi ngày kể từ ngày sao kê để khiếu nại một khoản trừ tiền trên thẻ tín dụng.",
+    "pron": "disPUTE‿a CHARGE (nhấn PUTE và CHARGE)"
+   },
+   {
+    "phrase": "freeze a card",
+    "core": "freeze",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/friːz ə kɑːd/",
+    "en": "to temporarily block a bank card so no new payments can be made with it",
+    "vi": "khóa tạm thời thẻ ngân hàng",
+    "upgrade": {
+     "basic": "stop my bank card from working",
+     "better": "freeze your card instantly in the banking app if you misplace your wallet"
+    },
+    "ex": "I froze my card in the mobile app the second I realised I'd left my wallet in the taxi.",
+    "exVi": "Tôi khóa tạm thời thẻ ngay trên app ngân hàng vào giây phút nhận ra mình để quên ví trên taxi.",
+    "pron": "FREEZE‿a CARD (nối /z/ sang /ə/, nhấn FREEZE và CARD)"
+   },
+   {
+    "phrase": "to cut a long story short",
+    "core": "long story short",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Informal",
+    "ipa": "/tə kʌt ə lɒŋ ˈstɔːri ʃɔːt/",
+    "en": "used to skip minor details and get straight to the main point of a situation",
+    "vi": "nói ngắn gọn lại thì / tóm tắt nhanh là",
+    "upgrade": {
+     "basic": "to tell you quickly",
+     "better": "to cut a long story short, the payment failed twice yet my balance was deducted"
+    },
+    "ex": "To cut a long story short, the customs form had a typo in the HS code, so our shipment was held for a day.",
+    "exVi": "Nói ngắn gọn thì tờ khai hải quan gõ nhầm một số ở mã HS nên lô hàng bên tôi bị giữ lại một ngày.",
+    "pron": "tə cut‿a LONG STOry SHORT (nối cut-a, nhấn LONG, STO-, SHORT)"
+   },
+   {
+    "phrase": "just to recap",
+    "core": "recap",
+    "bucket": "marker",
+    "type": "sentence frame",
+    "tone": "Neutral",
+    "ipa": "/dʒʌst tə ˈriːkæp/",
+    "en": "used before briefly summarising the key points or actions agreed upon",
+    "vi": "để tóm gọn lại các ý đã chốt thì...",
+    "upgrade": {
+     "basic": "let me say again what we agreed",
+     "better": "just to recap, the card is active now and the refund will clear by Friday"
+    },
+    "ex": "Just to recap before we hang up, you'll send the updated quote by four p.m. today, right?",
+    "exVi": "Để tóm gọn lại trước khi cúp máy nhé, chị sẽ gửi báo giá cập nhật trước bốn giờ chiều nay đúng không ạ?",
+    "pron": "just tə REcap (nuốt nhẹ /t/ của just trước /t/ của to: jus-tə REcap)"
+   }
+  ],
+  "bonus": [
+   {
+    "phrase": "live within your means",
+    "core": "within your means",
+    "bucket": "daily",
+    "type": "idiom",
+    "tone": "Neutral",
+    "ipa": "/lɪv wɪˈðɪn jɔː miːnz/",
+    "en": "to spend no more money than you actually earn or can comfortably afford",
+    "vi": "chi tiêu trong khả năng tài chính của mình",
+    "upgrade": {
+     "basic": "don't spend more money than I have",
+     "better": "tracking monthly expenses in Excel helps fresh graduates live within their means"
+    },
+    "ex": "Even after getting her first salary raise, she made a point of living within her means.",
+    "exVi": "Kể cả sau khi được tăng lương lần đầu, cô ấy vẫn giữ nguyên tắc chi tiêu trong khả năng của mình.",
+    "pron": "LIVE withIN your MEANS (nhấn LIVE, IN và MEANS)",
+    "context": "Quản lý tài chính cá nhân cho người mới đi làm"
+   },
+   {
+    "phrase": "set aside some money",
+    "core": "set aside",
+    "bucket": "daily",
+    "type": "phrasal verb",
+    "tone": "Neutral",
+    "ipa": "/set əˈsaɪd sʌm ˈmʌni/",
+    "en": "to save a specific amount of money for a future goal or emergency",
+    "vi": "để dành / trích riêng ra một khoản tiền",
+    "upgrade": {
+     "basic": "keep some money for later",
+     "better": "set aside some money every month for an emergency fund"
+    },
+    "ex": "I try to set aside some money each month to save up for my CIPS procurement certificate.",
+    "exVi": "Tôi cố gắng trích riêng ra một khoản mỗi tháng để dành học chứng chỉ thu mua CIPS.",
+    "pron": "set‿aSIDE some MOney (nối /t/ sang /ə/, nhấn SIDE và MO-)",
+    "context": "Lập quỹ dự phòng hoặc tiết kiệm cho kế hoạch học tập"
+   },
+   {
+    "phrase": "read the small print",
+    "core": "small print",
+    "bucket": "work",
+    "type": "collocation",
+    "tone": "Neutral",
+    "ipa": "/riːd ðə smɔːl prɪnt/",
+    "en": "to carefully check the detailed terms and conditions of a contract or financial offer",
+    "vi": "đọc kỹ điều khoản chữ nhỏ (trong hợp đồng, mở thẻ)",
+    "upgrade": {
+     "basic": "read all the tiny rules carefully",
+     "better": "always read the small print on cashback cards before signing"
+    },
+    "ex": "If you don't read the small print on a zero-interest instalment plan, you might miss the upfront conversion fee.",
+    "exVi": "Nếu không đọc kỹ điều khoản chữ nhỏ của gói trả góp không lãi suất, bạn rất dễ bỏ sót phí chuyển đổi ban đầu.",
+    "pron": "READ the SMALL PRINT (nhấn READ, SMALL, PRINT)",
+    "context": "Kiểm tra điều khoản hợp đồng tài chính, thẻ tín dụng hoặc hợp đồng mua bán"
+   },
+   {
+    "phrase": "run short of cash",
+    "core": "short of cash",
+    "bucket": "daily",
+    "type": "collocation",
+    "tone": "Informal",
+    "ipa": "/rʌn ʃɔːt əv kæʃ/",
+    "en": "to temporarily have very little available money",
+    "vi": "tạm thời kẹt tiền / thiếu tiền mặt",
+    "upgrade": {
+     "basic": "almost have no money left",
+     "better": "carry a backup card so you don't run short of cash while travelling"
+    },
+    "ex": "Because his main bank card was blocked overnight, he briefly ran short of cash for the airport taxi.",
+    "exVi": "Vì thẻ ngân hàng chính bị khóa qua đêm nên anh ấy tạm thời bị thiếu tiền mặt trả taxi sân bay.",
+    "pron": "run SHORT‿əv CASH (lướt 'of' thành /əv/, nhấn SHORT và CASH)",
+    "context": "Xử lý tình huống thiếu tiền mặt tạm thời khi thẻ gặp sự cố"
+   },
+   {
+    "phrase": "as a matter of fact",
+    "core": "matter of fact",
+    "bucket": "marker",
+    "type": "discourse marker",
+    "tone": "Neutral",
+    "ipa": "/æz ə ˈmætər əv fækt/",
+    "en": "used to introduce an exact detail or fact that strengthens or corrects what was just said",
+    "vi": "thực tế là / thậm chí sự thật là",
+    "upgrade": {
+     "basic": "in truth, actually",
+     "better": "as a matter of fact, no OTP was ever sent to my phone"
+    },
+    "ex": "As a matter of fact, I still have the welcome email confirming the fee waiver in my inbox.",
+    "exVi": "Thực tế là tôi vẫn còn email chào mừng xác nhận miễn phí ngay trong hộp thư đến.",
+    "pron": "as‿a MAtter‿əv FACT (nối mượt, nhấn MA- và FACT)",
+    "context": "Đưa thêm bằng chứng hoặc chi tiết phản biện chính xác khi làm việc với ngân hàng"
+   }
+  ],
+  "listenTraps": [
+   "Câu 'the annual fee definitely shouldn't have posted' (Baseline): 'shouldn't have' đọc lướt thành /ˈʃʊdnt əv/, và động từ 'post' trong tài chính-ngân hàng nghĩa là 'được hạch toán / ghi nợ lên sao kê', không phải 'đăng bài mạng xã hội'.",
+   "Câu 'if it rolled over automatically' (Friction): 'roll over' (/rəʊl ˈəʊvə/, nối /rəʊ ləʊvə/) nghĩa là gói dùng thử tự động gia hạn sang gói trả phí khi hết hạn.",
+   "Câu 'your card number is compromised' (Curveball): 'compromised' (/ˈkɒmprəmaɪzd/) trong bảo mật ngân hàng có nghĩa là 'đã bị lộ / bị đánh cắp dữ liệu', khác hoàn toàn với 'compromise' (= thỏa hiệp) ở bài E04."
+  ],
+  "questions": [
+   "Ở kịch bản Baseline, khoản phí nào Daniel đồng ý hoàn lại cho Đức và khoản phí nào không được miễn? (Daniel đồng ý hoàn phí thường niên do lỗi hệ thống quên áp mã ưu đãi năm đầu, nhưng phí chuyển đổi ngoại tệ vẫn áp dụng cho mọi giao dịch khác tiền Việt.)",
+   "Ở kịch bản Friction, tại sao Đức cần Priya tách riêng lệnh khóa thẻ khỏi tài khoản chuyển khoản nội địa? (Vì Đức cần chuyển tiền thuê nhà ngay trong ngày, trong khi quy trình tra soát giao dịch thẻ 99 USD có thể mất tới 45 ngày làm việc.)",
+   "Trong tình huống Curveball, giải pháp nào giúp Đức vẫn xác nhận được đặt phòng khách sạn tối nay dù thẻ cứng bị hủy vĩnh viễn? (Daniel kích hoạt ngay một thẻ ảo — virtual card — trên ứng dụng ngân hàng trong vòng 10 phút, đồng thời miễn phí cấp lại thẻ cứng và phí SMS.)"
+  ]
+ }
+]

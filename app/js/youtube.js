@@ -401,5 +401,5 @@
     };
   }
 
-  window.PS.youtube = { renderList, renderLesson, cleanup, parseTranscript, videoIdFrom };
+  window.PS.youtube = { renderList, renderLesson, cleanup, translate, parseTranscript, videoIdFrom };
 })();

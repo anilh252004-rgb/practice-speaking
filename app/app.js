@@ -568,6 +568,10 @@
     }
 
     if (tabId === 'cards') {
+      if (lesson.group === 'P' && !(lesson.lex || []).length) {
+        panel.innerHTML = '<div class="content-card"><h3>🎴 Bài này chưa có thẻ từ</h3><p>Ở tab Video, bôi đen từ hoặc cụm bạn muốn học trong lời thoại rồi bấm “Thêm vào thẻ của tôi”.</p></div>';
+        return;
+      }
       const ctrl = window.PS.flashcards.mountLessonCards(panel, lesson, viLesson);
       state.activeCleanup = ctrl.cleanup;
       return;
@@ -672,6 +676,9 @@
       if (parts[1]) window.PS.youtube.renderLesson(main, parts[1]);
       else window.PS.youtube.renderList(main);
       state.activeCleanup = window.PS.youtube.cleanup;
+    } else if (parts[0] === 'lib') {
+      updateActiveNav('lib');
+      window.PS.library.render(main);
     } else if (parts[0] === 'topics') {
       updateActiveNav('topics');
       window.PS.vocab.renderTopics(main, parts[1] || null);
@@ -685,6 +692,20 @@
 
     refreshNavBadge();
     window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  // Bài từ tài liệu riêng (nhóm P, chỉ có trong trình duyệt này)
+  function mergePrivate() {
+    const priv = window.PS.library.buildLessons();
+    Object.keys(state.lessonMap).filter((c) => state.lessonMap[c].group === 'P').forEach((c) => { delete state.lessonMap[c]; });
+    state.lessons = state.lessons.filter((l) => l.group !== 'P').concat(priv.lessons);
+    priv.lessons.forEach((l) => { state.lessonMap[l.code] = l; });
+    Object.assign(state.viData, priv.vi);
+    window.PS.app.lessons = state.lessons;
+    const at = GROUPS_META.findIndex((g) => g.key === 'P');
+    if (at >= 0) GROUPS_META.splice(at, 1);
+    if (priv.lessons.length) GROUPS_META.push({ key: 'P', name: 'Tài liệu riêng', desc: 'Bài tạo từ file của bạn, chỉ lưu trong trình duyệt này' });
+    else if (state.filterGroup === 'P') state.filterGroup = 'ALL';
   }
 
   // ---------- Khởi chạy ứng dụng ----------
@@ -710,7 +731,7 @@
       state.lessons.forEach((l) => {
         state.lessonMap[l.code.toUpperCase()] = l;
       });
-      window.PS.app = { lessons: state.lessons };
+      window.PS.app = { lessons: state.lessons, mergePrivate };
     } catch (err) {
       main.innerHTML = `
         <div class="empty-state">
@@ -739,6 +760,7 @@
       state.viData = {};
     }
 
+    mergePrivate();
     window.addEventListener('hashchange', route);
     route();
   }
